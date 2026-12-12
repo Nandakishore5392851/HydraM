@@ -1,0 +1,10 @@
+# Paired comparisons reported in the paper (difference = first run minus second run, per seed).
+Seq - Step (Stem)|S3_seq_stem_a0.1_s{s}|S3_step_stem_a0.1_s{s}
+Seq - Step (Layer2)|S3_seq_layer2_a0.1_s{s}|S3_step_layer2_a0.1_s{s}
+Seq - FL (Stem)|S3_seq_stem_a0.1_s{s}|S3_fl_a0.1_s{s}
+Seq - FL (Layer2)|S3_seq_layer2_a0.1_s{s}|S3_fl_a0.1_s{s}
+HydraM - FL (Stem)|S3_method_stem_a0.1_s{s}|S3_fl_a0.1_s{s}
+HydraM - FL (Layer2)|S3_method_layer2_a0.1_s{s}|S3_fl_a0.1_s{s}
+HydraM - Seq (Stem)|S3_method_stem_a0.1_s{s}|S3_seq_stem_a0.1_s{s}
+HydraM - Seq (Layer2)|S3_method_layer2_a0.1_s{s}|S3_seq_layer2_a0.1_s{s}
+Untuned: Seq - FL (Layer2)|S3w_seq_layer2_weakA_a0.1_s{s}|S3w_fl_weakA_a0.1_s{s}

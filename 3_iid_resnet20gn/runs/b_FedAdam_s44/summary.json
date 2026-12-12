@@ -1,0 +1,8 @@
+{
+ "final_round": 100,
+ "final_val_acc": 83.02,
+ "final_test_acc": 83.33,
+ "best_val_acc": 83.02,
+ "wall_sec": 1620.0913305282593,
+ "stats": {}
+}

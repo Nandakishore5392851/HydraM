@@ -1,0 +1,7 @@
+# Versions used for the reported runs
+torch==2.13.0
+torchvision==0.28.0
+numpy==2.2.6
+matplotlib==3.10.9
+# Only needed for the FL runs in 1_small_cnn; requires an MPI installation (e.g. Open MPI)
+mpi4py

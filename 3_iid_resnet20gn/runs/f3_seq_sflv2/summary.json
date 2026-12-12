@@ -1,0 +1,13 @@
+{
+ "final_round": 100,
+ "final_val_acc": 88.78,
+ "final_test_acc": 89.13,
+ "best_val_acc": 88.78,
+ "wall_sec": 2470.058200597763,
+ "stats": {
+  "server_clip_fired": 0,
+  "server_steps": 0,
+  "client_clip_fired": 0,
+  "client_steps": 0
+ }
+}

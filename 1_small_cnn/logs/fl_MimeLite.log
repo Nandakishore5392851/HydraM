@@ -1,0 +1,3126 @@
+Process 1 is initializing the server
+Process 3 is initializing the server
+Process 2 is initializing the server
+Process 0 is initializing the server
+Process 4 is initializing the server
+Process 3: Server is successfully initialized
+Process 0: Server is successfully initialized
+Process 2: Server is successfully initialized
+
+Preparing Data
+Process 4: Server is successfully initialized
+Process 1: Server is successfully initialized
+
+Dividing the data among clients
+[46, 12, 7, 5, 5, 5, 5, 5, 5, 5]
+Process 1: Clients are successfully initialized
+
+Process 1: Communication Round 1
+Process 2: Clients are successfully initialized
+
+Process 2: Communication Round 1
+Process 0: Clients are successfully initialized
+
+Process 0: Communication Round 1
+Process 3: Clients are successfully initialized
+
+Process 3: Communication Round 1
+Process 4: Clients are successfully initialized
+
+Process 4: Communication Round 1
+Client 0 completed training, Avg Loss: 2.013702
+Client 0 completed training, Avg Loss: 2.034577
+Client 7 completed training, Avg Loss: 2.013409
+Client 17 completed training, Avg Loss: 2.043267
+Process 1: client_update has completed
+Client 15 completed training, Avg Loss: 1.996189
+Process 0: client_update has completed
+Client 17 completed training, Avg Loss: 2.121657
+Process 2: client_update has completed
+Client 0 completed training, Avg Loss: 2.116813
+Client 0 completed training, Avg Loss: 2.155806
+Client 17 completed training, Avg Loss: 2.125543
+Process 3: client_update has completed
+Client 17 completed training, Avg Loss: 2.129345
+Process 4: client_update has completed
+Process 0: server_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 2
+
+Process 3: Communication Round 2
+
+Process 2: Communication Round 2
+
+Process 4: Communication Round 2
+	Loss: 9.8115   Accuracy: 10.33%
+
+Process 0: Communication Round 2
+Client 16 completed training, Avg Loss: 3.147046
+Client 6 completed training, Avg Loss: 3.283828
+Client 19 completed training, Avg Loss: 3.161704
+Process 1: client_update has completed
+Client 9 completed training, Avg Loss: 3.120803
+Process 0: client_update has completed
+Client 16 completed training, Avg Loss: 3.234156
+Client 16 completed training, Avg Loss: 3.291822
+Client 16 completed training, Avg Loss: 3.310081
+Client 19 completed training, Avg Loss: 3.261417
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 3.286758
+Process 3: client_update has completed
+Client 19 completed training, Avg Loss: 3.271749
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 3
+
+Process 3: Communication Round 3
+
+Process 2: Communication Round 3
+
+Process 4: Communication Round 3
+	Loss: 9.0646   Accuracy: 14.50%
+
+Process 0: Communication Round 3
+Client 3 completed training, Avg Loss: 4.281764
+Client 7 completed training, Avg Loss: 4.247096
+Client 6 completed training, Avg Loss: 4.361582
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 4.207061
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 4.287585
+Client 10 completed training, Avg Loss: 4.249172
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 4.345892
+Client 7 completed training, Avg Loss: 4.371961
+Client 10 completed training, Avg Loss: 4.351190
+Process 4: client_update has completed
+Client 10 completed training, Avg Loss: 4.313830
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 4
+
+Process 3: Communication Round 4
+
+Process 2: Communication Round 4
+
+Process 4: Communication Round 4
+	Loss: 5.0674   Accuracy: 17.52%
+
+Process 0: Communication Round 4
+Client 0 completed training, Avg Loss: 2.983869
+Client 0 completed training, Avg Loss: 3.065749
+Client 0 completed training, Avg Loss: 3.107330
+Client 18 completed training, Avg Loss: 3.170257
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 3.055268
+Process 0: client_update has completed
+Client 0 completed training, Avg Loss: 3.200480
+Client 18 completed training, Avg Loss: 3.171548
+Process 2: client_update has completed
+Client 0 completed training, Avg Loss: 3.195883
+Client 18 completed training, Avg Loss: 3.173115
+Process 3: client_update has completed
+Client 18 completed training, Avg Loss: 3.191015
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 5
+
+Process 1: Communication Round 5
+
+Process 4: Communication Round 5
+
+Process 2: Communication Round 5
+	Loss: 4.3364   Accuracy: 15.77%
+
+Process 0: Communication Round 5
+Client 2 completed training, Avg Loss: 3.433715
+Client 2 completed training, Avg Loss: 3.440221
+Client 1 completed training, Avg Loss: 3.451323
+Client 19 completed training, Avg Loss: 3.486784
+Process 0: client_update has completed
+Client 5 completed training, Avg Loss: 3.402754
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 3.345058
+Process 1: client_update has completed
+Client 2 completed training, Avg Loss: 3.485869
+Client 2 completed training, Avg Loss: 3.483843
+Client 5 completed training, Avg Loss: 3.501831
+Process 3: client_update has completed
+Client 5 completed training, Avg Loss: 3.585304
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 6
+
+Process 3: Communication Round 6
+
+Process 2: Communication Round 6
+
+Process 4: Communication Round 6
+	Loss: 3.1723   Accuracy: 15.72%
+
+Process 0: Communication Round 6
+Client 1 completed training, Avg Loss: 2.628898
+Client 1 completed training, Avg Loss: 2.653894
+Client 1 completed training, Avg Loss: 2.571855
+Client 3 completed training, Avg Loss: 2.706646
+Process 1: client_update has completed
+Client 19 completed training, Avg Loss: 2.626795
+Process 0: client_update has completed
+Client 3 completed training, Avg Loss: 2.676213
+Process 2: client_update has completed
+Client 1 completed training, Avg Loss: 2.613767
+Client 1 completed training, Avg Loss: 2.615968
+Client 3 completed training, Avg Loss: 2.649584
+Process 3: client_update has completed
+Client 3 completed training, Avg Loss: 2.652176
+Process 4: client_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+
+Process 1: Communication Round 7
+
+Process 3: Communication Round 7
+
+Process 2: Communication Round 7
+
+Process 4: Communication Round 7
+	Loss: 2.7948   Accuracy: 15.21%
+
+Process 0: Communication Round 7
+Client 3 completed training, Avg Loss: 2.452116
+Client 10 completed training, Avg Loss: 2.377006
+Client 7 completed training, Avg Loss: 2.563265
+Process 0: client_update has completed
+Client 13 completed training, Avg Loss: 2.408123
+Process 1: client_update has completed
+Client 10 completed training, Avg Loss: 2.448788
+Client 13 completed training, Avg Loss: 2.525975
+Process 2: client_update has completed
+Client 10 completed training, Avg Loss: 2.502729
+Client 10 completed training, Avg Loss: 2.470524
+Client 13 completed training, Avg Loss: 2.488274
+Process 3: client_update has completed
+Client 13 completed training, Avg Loss: 2.501332
+Process 4: client_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 8
+
+Process 3: Communication Round 8
+
+Process 2: Communication Round 8
+
+Process 4: Communication Round 8
+	Loss: 2.2509   Accuracy: 18.56%
+
+Process 0: Communication Round 8
+Client 17 completed training, Avg Loss: 2.118706
+Client 6 completed training, Avg Loss: 2.113491
+Client 18 completed training, Avg Loss: 2.144394
+Process 1: client_update has completed
+Client 13 completed training, Avg Loss: 2.148113
+Process 0: client_update has completed
+Client 17 completed training, Avg Loss: 2.141932
+Client 17 completed training, Avg Loss: 2.111696
+Client 17 completed training, Avg Loss: 2.133024
+Client 18 completed training, Avg Loss: 2.156523
+Process 2: client_update has completed
+Client 18 completed training, Avg Loss: 2.141638
+Process 3: client_update has completed
+Client 18 completed training, Avg Loss: 2.153674
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+
+Process 1: Communication Round 9
+
+Process 3: Communication Round 9
+
+Process 2: Communication Round 9
+
+Process 4: Communication Round 9
+	Loss: 2.3469   Accuracy: 17.64%
+
+Process 0: Communication Round 9
+Client 11 completed training, Avg Loss: 1.958260
+Client 10 completed training, Avg Loss: 2.051680
+Client 19 completed training, Avg Loss: 1.978372
+Process 0: client_update has completed
+Client 17 completed training, Avg Loss: 2.004403
+Process 1: client_update has completed
+Client 11 completed training, Avg Loss: 2.035639
+Client 17 completed training, Avg Loss: 2.014294
+Process 2: client_update has completed
+Client 11 completed training, Avg Loss: 1.995710
+Client 11 completed training, Avg Loss: 2.065390
+Client 17 completed training, Avg Loss: 2.020831
+Process 4: client_update has completed
+Client 17 completed training, Avg Loss: 2.002647
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 10
+
+Process 3: Communication Round 10
+
+Process 2: Communication Round 10
+
+Process 4: Communication Round 10
+	Loss: 2.0770   Accuracy: 22.01%
+
+Process 0: Communication Round 10
+Client 4 completed training, Avg Loss: 2.058354
+Client 4 completed training, Avg Loss: 2.017360
+Client 8 completed training, Avg Loss: 1.872070
+Client 9 completed training, Avg Loss: 2.004448
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.942524
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.981362
+Process 2: client_update has completed
+Client 4 completed training, Avg Loss: 1.986274
+Client 4 completed training, Avg Loss: 2.027689
+Client 9 completed training, Avg Loss: 2.005829
+Process 3: client_update has completed
+Client 9 completed training, Avg Loss: 2.030507
+Process 4: client_update has completed
+Process 0: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 11
+
+Process 3: Communication Round 11
+
+Process 2: Communication Round 11
+
+Process 4: Communication Round 11
+	Loss: 2.2213   Accuracy: 18.86%
+
+Process 0: Communication Round 11
+Client 2 completed training, Avg Loss: 1.935072
+Client 2 completed training, Avg Loss: 1.886654
+Client 0 completed training, Avg Loss: 2.022981
+Client 6 completed training, Avg Loss: 1.917163
+Process 1: client_update has completed
+Client 16 completed training, Avg Loss: 1.982195
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.986430
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.973320
+Client 2 completed training, Avg Loss: 1.995601
+Client 6 completed training, Avg Loss: 1.987958
+Process 3: client_update has completed
+Client 6 completed training, Avg Loss: 1.975081
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 12
+
+Process 3: Communication Round 12
+
+Process 4: Communication Round 12
+
+Process 2: Communication Round 12
+	Loss: 2.0828   Accuracy: 21.60%
+
+Process 0: Communication Round 12
+Client 3 completed training, Avg Loss: 1.992888
+Client 2 completed training, Avg Loss: 1.896134
+Client 3 completed training, Avg Loss: 1.931404
+Client 14 completed training, Avg Loss: 2.003863
+Process 1: client_update has completed
+Client 3 completed training, Avg Loss: 1.908747
+Process 0: client_update has completed
+Client 14 completed training, Avg Loss: 2.026476
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.980037
+Client 3 completed training, Avg Loss: 1.987288
+Client 14 completed training, Avg Loss: 1.938724
+Process 3: client_update has completed
+Client 14 completed training, Avg Loss: 1.984958
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 13
+
+Process 1: Communication Round 13
+
+Process 2: Communication Round 13
+
+Process 4: Communication Round 13
+	Loss: 2.5857   Accuracy: 18.31%
+
+Process 0: Communication Round 13
+Client 3 completed training, Avg Loss: 1.889303
+Client 8 completed training, Avg Loss: 2.038181
+Client 14 completed training, Avg Loss: 1.901058
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.988723
+Process 1: client_update has completed
+Client 8 completed training, Avg Loss: 1.905415
+Client 9 completed training, Avg Loss: 1.953092
+Process 2: client_update has completed
+Client 8 completed training, Avg Loss: 1.972868
+Client 8 completed training, Avg Loss: 1.959356
+Client 9 completed training, Avg Loss: 1.948677
+Process 3: client_update has completed
+Client 9 completed training, Avg Loss: 1.984951
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 14
+
+Process 4: Communication Round 14
+
+Process 1: Communication Round 14
+
+Process 2: Communication Round 14
+	Loss: 2.0893   Accuracy: 21.38%
+
+Process 0: Communication Round 14
+Client 5 completed training, Avg Loss: 1.937164
+Client 2 completed training, Avg Loss: 1.886615
+Client 5 completed training, Avg Loss: 1.903445
+Client 11 completed training, Avg Loss: 1.870768
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.958713
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.947206
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.952285
+Client 5 completed training, Avg Loss: 1.983804
+Client 11 completed training, Avg Loss: 1.988765
+Process 4: client_update has completed
+Client 11 completed training, Avg Loss: 1.924199
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 15
+
+Process 3: Communication Round 15
+
+Process 2: Communication Round 15
+
+Process 4: Communication Round 15
+	Loss: 2.0435   Accuracy: 22.89%
+
+Process 0: Communication Round 15
+Client 14 completed training, Avg Loss: 1.922341
+Client 3 completed training, Avg Loss: 1.844748
+Client 11 completed training, Avg Loss: 1.820252
+Process 0: client_update has completed
+Client 16 completed training, Avg Loss: 1.858410
+Process 1: client_update has completed
+Client 14 completed training, Avg Loss: 1.970343
+Client 16 completed training, Avg Loss: 1.938262
+Process 2: client_update has completed
+Client 14 completed training, Avg Loss: 1.893472
+Client 14 completed training, Avg Loss: 1.939378
+Client 16 completed training, Avg Loss: 1.905002
+Process 3: client_update has completed
+Client 16 completed training, Avg Loss: 1.935744
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 16
+
+Process 3: Communication Round 16
+
+Process 2: Communication Round 16
+
+Process 4: Communication Round 16
+	Loss: 2.0329   Accuracy: 25.20%
+
+Process 0: Communication Round 16
+Client 6 completed training, Avg Loss: 1.822530
+Client 6 completed training, Avg Loss: 1.937840
+Client 11 completed training, Avg Loss: 1.823786
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.932727
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.925986
+Client 11 completed training, Avg Loss: 1.905228
+Process 2: client_update has completed
+Client 6 completed training, Avg Loss: 1.920586
+Client 6 completed training, Avg Loss: 1.915340
+Client 11 completed training, Avg Loss: 1.868507
+Process 3: client_update has completed
+Client 11 completed training, Avg Loss: 1.936850
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 17
+
+Process 1: Communication Round 17
+
+Process 2: Communication Round 17
+
+Process 4: Communication Round 17
+	Loss: 2.1571   Accuracy: 21.98%
+
+Process 0: Communication Round 17
+Client 7 completed training, Avg Loss: 1.888520
+Client 13 completed training, Avg Loss: 1.933389
+Client 14 completed training, Avg Loss: 1.946120
+Process 1: client_update has completed
+Client 19 completed training, Avg Loss: 1.856773
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.925623
+Client 14 completed training, Avg Loss: 1.969826
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 1.976739
+Client 7 completed training, Avg Loss: 1.965746
+Client 14 completed training, Avg Loss: 1.907377
+Process 3: client_update has completed
+Client 14 completed training, Avg Loss: 1.957315
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 18
+
+Process 1: Communication Round 18
+
+Process 2: Communication Round 18
+
+Process 4: Communication Round 18
+	Loss: 2.0774   Accuracy: 22.54%
+
+Process 0: Communication Round 18
+Client 3 completed training, Avg Loss: 1.959728
+Client 3 completed training, Avg Loss: 1.882601
+Client 2 completed training, Avg Loss: 1.825003
+Client 7 completed training, Avg Loss: 1.826226
+Process 1: client_update has completed
+Client 8 completed training, Avg Loss: 1.780500
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.890507
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.940182
+Client 3 completed training, Avg Loss: 1.933450
+Client 7 completed training, Avg Loss: 1.948166
+Process 3: client_update has completed
+Client 7 completed training, Avg Loss: 1.947299
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 19
+
+Process 1: Communication Round 19
+
+Process 4: Communication Round 19
+
+Process 2: Communication Round 19
+	Loss: 2.2830   Accuracy: 19.63%
+
+Process 0: Communication Round 19
+Client 7 completed training, Avg Loss: 1.865484
+Client 10 completed training, Avg Loss: 1.900716
+Client 8 completed training, Avg Loss: 2.004094
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.901739
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.915979
+Client 8 completed training, Avg Loss: 1.867524
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 1.985491
+Client 7 completed training, Avg Loss: 1.972121
+Client 8 completed training, Avg Loss: 1.945826
+Process 3: client_update has completed
+Client 8 completed training, Avg Loss: 1.934570
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 20
+
+Process 3: Communication Round 20
+
+Process 2: Communication Round 20
+
+Process 4: Communication Round 20
+	Loss: 5.4086   Accuracy: 13.78%
+
+Process 0: Communication Round 20
+Client 4 completed training, Avg Loss: 2.132801
+Client 4 completed training, Avg Loss: 2.104278
+Client 0 completed training, Avg Loss: 2.123547
+Client 3 completed training, Avg Loss: 2.012647
+Process 0: client_update has completed
+Client 17 completed training, Avg Loss: 2.052285
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 2.084471
+Process 2: client_update has completed
+Client 4 completed training, Avg Loss: 2.103886
+Client 4 completed training, Avg Loss: 2.105319
+Client 17 completed training, Avg Loss: 2.088266
+Process 3: client_update has completed
+Client 17 completed training, Avg Loss: 2.086724
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 21
+
+Process 3: Communication Round 21
+
+Process 2: Communication Round 21
+
+Process 4: Communication Round 21
+	Loss: 2.4276   Accuracy: 16.30%
+
+Process 0: Communication Round 21
+Client 13 completed training, Avg Loss: 1.860019
+Client 3 completed training, Avg Loss: 1.844697
+Client 14 completed training, Avg Loss: 1.931033
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.938481
+Process 0: client_update has completed
+Client 13 completed training, Avg Loss: 1.975255
+Client 14 completed training, Avg Loss: 1.986579
+Process 2: client_update has completed
+Client 13 completed training, Avg Loss: 1.941782
+Client 13 completed training, Avg Loss: 1.953849
+Client 14 completed training, Avg Loss: 1.927541
+Process 3: client_update has completed
+Client 14 completed training, Avg Loss: 1.965213
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 22
+
+Process 3: Communication Round 22
+
+Process 2: Communication Round 22
+
+Process 4: Communication Round 22
+	Loss: 2.0143   Accuracy: 22.29%
+
+Process 0: Communication Round 22
+Client 4 completed training, Avg Loss: 1.901984
+Client 4 completed training, Avg Loss: 1.913932
+Client 12 completed training, Avg Loss: 1.766932
+Client 19 completed training, Avg Loss: 1.813428
+Process 0: client_update has completed
+Client 19 completed training, Avg Loss: 1.818614
+Process 1: client_update has completed
+Client 4 completed training, Avg Loss: 1.864905
+Client 19 completed training, Avg Loss: 1.862864
+Process 2: client_update has completed
+Client 4 completed training, Avg Loss: 1.892664
+Client 19 completed training, Avg Loss: 1.847475
+Process 3: client_update has completed
+Client 19 completed training, Avg Loss: 1.851495
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+
+Process 1: Communication Round 23
+
+Process 3: Communication Round 23
+
+Process 2: Communication Round 23
+
+Process 4: Communication Round 23
+	Loss: 2.0603   Accuracy: 23.28%
+
+Process 0: Communication Round 23
+Client 2 completed training, Avg Loss: 1.881528
+Client 2 completed training, Avg Loss: 1.765688
+Client 5 completed training, Avg Loss: 1.834589
+Client 13 completed training, Avg Loss: 1.788630
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.874007
+Process 0: client_update has completed
+Client 13 completed training, Avg Loss: 1.889170
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.881446
+Client 2 completed training, Avg Loss: 1.914905
+Client 13 completed training, Avg Loss: 1.892280
+Process 3: client_update has completed
+Client 13 completed training, Avg Loss: 1.886791
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+
+Process 1: Communication Round 24
+
+Process 3: Communication Round 24
+
+Process 2: Communication Round 24
+
+Process 4: Communication Round 24
+	Loss: 2.3246   Accuracy: 23.05%
+
+Process 0: Communication Round 24
+Client 3 completed training, Avg Loss: 1.906080
+Client 3 completed training, Avg Loss: 1.909832
+Client 1 completed training, Avg Loss: 1.833012
+Client 14 completed training, Avg Loss: 1.994146
+Process 1: client_update has completed
+Client 14 completed training, Avg Loss: 1.817517
+Process 0: client_update has completed
+Client 14 completed training, Avg Loss: 1.995782
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.939130
+Client 3 completed training, Avg Loss: 1.970101
+Client 14 completed training, Avg Loss: 1.892579
+Process 3: client_update has completed
+Client 14 completed training, Avg Loss: 1.950002
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+
+Process 3: Communication Round 25
+
+Process 1: Communication Round 25
+
+Process 4: Communication Round 25
+
+Process 2: Communication Round 25
+	Loss: 2.8022   Accuracy: 16.17%
+
+Process 0: Communication Round 25
+Client 15 completed training, Avg Loss: 2.020988
+Client 0 completed training, Avg Loss: 2.010278
+Client 18 completed training, Avg Loss: 1.897729
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.929166
+Process 0: client_update has completed
+Client 15 completed training, Avg Loss: 1.999572
+Client 15 completed training, Avg Loss: 1.950638
+Client 15 completed training, Avg Loss: 1.951351
+Client 18 completed training, Avg Loss: 1.993090
+Process 2: client_update has completed
+Client 18 completed training, Avg Loss: 1.943025
+Process 3: client_update has completed
+Client 18 completed training, Avg Loss: 1.971329
+Process 4: client_update has completed
+Process 0: server_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 26
+
+Process 1: Communication Round 26
+
+Process 2: Communication Round 26
+
+Process 4: Communication Round 26
+	Loss: 2.1430   Accuracy: 22.00%
+
+Process 0: Communication Round 26
+Client 5 completed training, Avg Loss: 1.831517
+Client 5 completed training, Avg Loss: 1.850980
+Client 9 completed training, Avg Loss: 1.815863
+Client 11 completed training, Avg Loss: 1.778048
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.793770
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.851352
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.880050
+Client 5 completed training, Avg Loss: 1.902758
+Client 7 completed training, Avg Loss: 1.930150
+Process 3: client_update has completed
+Client 7 completed training, Avg Loss: 1.915405
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 27
+
+Process 1: Communication Round 27
+
+Process 2: Communication Round 27
+
+Process 4: Communication Round 27
+	Loss: 2.5000   Accuracy: 18.11%
+
+Process 0: Communication Round 27
+Client 5 completed training, Avg Loss: 1.794750
+Client 5 completed training, Avg Loss: 1.866851
+Client 0 completed training, Avg Loss: 1.889924
+Client 10 completed training, Avg Loss: 1.712169
+Process 1: client_update has completed
+Client 1 completed training, Avg Loss: 1.787614
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 1.789507
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.884500
+Client 5 completed training, Avg Loss: 1.859878
+Client 10 completed training, Avg Loss: 1.865683
+Process 4: client_update has completed
+Client 10 completed training, Avg Loss: 1.844193
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 28
+
+Process 3: Communication Round 28
+
+Process 2: Communication Round 28
+
+Process 4: Communication Round 28
+	Loss: 2.0173   Accuracy: 24.52%
+
+Process 0: Communication Round 28
+Client 5 completed training, Avg Loss: 1.750701
+Client 5 completed training, Avg Loss: 1.784170
+Client 6 completed training, Avg Loss: 1.860520
+Client 6 completed training, Avg Loss: 1.712394
+Process 1: client_update has completed
+Client 16 completed training, Avg Loss: 1.754537
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.823061
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.837375
+Client 5 completed training, Avg Loss: 1.806285
+Client 6 completed training, Avg Loss: 1.815153
+Process 3: client_update has completed
+Client 6 completed training, Avg Loss: 1.821311
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 29
+
+Process 3: Communication Round 29
+
+Process 2: Communication Round 29
+
+Process 4: Communication Round 29
+	Loss: 2.2373   Accuracy: 19.73%
+
+Process 0: Communication Round 29
+Client 5 completed training, Avg Loss: 1.713789
+Client 5 completed training, Avg Loss: 1.760244
+Client 5 completed training, Avg Loss: 1.768703
+Client 12 completed training, Avg Loss: 1.795749
+Process 1: client_update has completed
+Client 16 completed training, Avg Loss: 1.739917
+Process 0: client_update has completed
+Client 12 completed training, Avg Loss: 1.742040
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.818088
+Client 5 completed training, Avg Loss: 1.791125
+Client 12 completed training, Avg Loss: 1.806324
+Process 4: client_update has completed
+Client 12 completed training, Avg Loss: 1.796610
+Process 3: client_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 30
+
+Process 3: Communication Round 30
+
+Process 2: Communication Round 30
+
+Process 4: Communication Round 30
+	Loss: 3.1236   Accuracy: 16.42%
+
+Process 0: Communication Round 30
+Client 14 completed training, Avg Loss: 1.974312
+Client 8 completed training, Avg Loss: 1.785366
+Client 19 completed training, Avg Loss: 1.896057
+Process 1: client_update has completed
+Client 11 completed training, Avg Loss: 1.800828
+Process 0: client_update has completed
+Client 14 completed training, Avg Loss: 1.980190
+Client 14 completed training, Avg Loss: 1.873249
+Client 14 completed training, Avg Loss: 1.948134
+Client 19 completed training, Avg Loss: 1.908414
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 1.902491
+Process 3: client_update has completed
+Client 19 completed training, Avg Loss: 1.909025
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 31
+
+Process 3: Communication Round 31
+
+Process 4: Communication Round 31
+
+Process 2: Communication Round 31
+	Loss: 2.8117   Accuracy: 15.02%
+
+Process 0: Communication Round 31
+Client 1 completed training, Avg Loss: 1.827324
+Client 1 completed training, Avg Loss: 1.800354
+Client 5 completed training, Avg Loss: 1.803573
+Client 6 completed training, Avg Loss: 1.773099
+Process 1: client_update has completed
+Client 11 completed training, Avg Loss: 1.705752
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.867526
+Process 2: client_update has completed
+Client 1 completed training, Avg Loss: 1.807662
+Client 1 completed training, Avg Loss: 1.834966
+Client 6 completed training, Avg Loss: 1.848976
+Process 3: client_update has completed
+Client 6 completed training, Avg Loss: 1.849448
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 32
+
+Process 3: Communication Round 32
+
+Process 2: Communication Round 32
+
+Process 4: Communication Round 32
+	Loss: 1.9508   Accuracy: 25.34%
+
+Process 0: Communication Round 32
+Client 12 completed training, Avg Loss: 1.755804
+Client 0 completed training, Avg Loss: 1.792965
+Client 19 completed training, Avg Loss: 1.685776
+Process 0: client_update has completed
+Client 19 completed training, Avg Loss: 1.728396
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.732951
+Client 12 completed training, Avg Loss: 1.790088
+Client 12 completed training, Avg Loss: 1.795552
+Client 19 completed training, Avg Loss: 1.779877
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 1.741286
+Process 3: client_update has completed
+Client 19 completed training, Avg Loss: 1.755168
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 33
+
+Process 3: Communication Round 33
+
+Process 2: Communication Round 33
+
+Process 4: Communication Round 33
+	Loss: 2.0462   Accuracy: 23.36%
+
+Process 0: Communication Round 33
+Client 14 completed training, Avg Loss: 1.792256
+Client 3 completed training, Avg Loss: 1.676864
+Client 16 completed training, Avg Loss: 1.648722
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.773814
+Process 0: client_update has completed
+Client 14 completed training, Avg Loss: 1.796133
+Client 16 completed training, Avg Loss: 1.784441
+Process 2: client_update has completed
+Client 14 completed training, Avg Loss: 1.740886
+Client 14 completed training, Avg Loss: 1.791730
+Client 16 completed training, Avg Loss: 1.774168
+Process 4: client_update has completed
+Client 16 completed training, Avg Loss: 1.763998
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 34
+
+Process 3: Communication Round 34
+
+Process 2: Communication Round 34
+
+Process 4: Communication Round 34
+	Loss: 2.2528   Accuracy: 24.66%
+
+Process 0: Communication Round 34
+Client 3 completed training, Avg Loss: 1.692080
+Client 10 completed training, Avg Loss: 1.634204
+Client 14 completed training, Avg Loss: 1.820166
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.776077
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 1.740012
+Client 14 completed training, Avg Loss: 1.847661
+Process 2: client_update has completed
+Client 10 completed training, Avg Loss: 1.802446
+Client 10 completed training, Avg Loss: 1.826231
+Client 14 completed training, Avg Loss: 1.828734
+Process 4: client_update has completed
+Client 14 completed training, Avg Loss: 1.774975
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 35
+
+Process 1: Communication Round 35
+
+Process 4: Communication Round 35
+
+Process 2: Communication Round 35
+	Loss: 2.1483   Accuracy: 22.51%
+
+Process 0: Communication Round 35
+Client 10 completed training, Avg Loss: 1.607279
+Client 2 completed training, Avg Loss: 1.723943
+Client 19 completed training, Avg Loss: 1.709200
+Process 1: client_update has completed
+Client 8 completed training, Avg Loss: 1.621412
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 1.766456
+Client 10 completed training, Avg Loss: 1.795083
+Client 10 completed training, Avg Loss: 1.815072
+Client 19 completed training, Avg Loss: 1.796230
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 1.762805
+Process 3: client_update has completed
+Client 19 completed training, Avg Loss: 1.770416
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 36
+
+Process 3: Communication Round 36
+
+Process 2: Communication Round 36
+
+Process 4: Communication Round 36
+	Loss: 2.2129   Accuracy: 26.27%
+
+Process 0: Communication Round 36
+Client 8 completed training, Avg Loss: 1.869351
+Client 2 completed training, Avg Loss: 1.648102
+Client 10 completed training, Avg Loss: 1.627516
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.783853
+Process 0: client_update has completed
+Client 8 completed training, Avg Loss: 1.732355
+Client 10 completed training, Avg Loss: 1.733907
+Process 2: client_update has completed
+Client 8 completed training, Avg Loss: 1.835283
+Client 8 completed training, Avg Loss: 1.814996
+Client 10 completed training, Avg Loss: 1.794716
+Process 3: client_update has completed
+Client 10 completed training, Avg Loss: 1.820484
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 37
+
+Process 3: Communication Round 37
+
+Process 2: Communication Round 37
+
+Process 4: Communication Round 37
+	Loss: 2.0948   Accuracy: 22.01%
+
+Process 0: Communication Round 37
+Client 3 completed training, Avg Loss: 1.663546
+Client 7 completed training, Avg Loss: 1.656550
+Client 10 completed training, Avg Loss: 1.753380
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.699344
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.692841
+Client 11 completed training, Avg Loss: 1.754424
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 1.796259
+Client 7 completed training, Avg Loss: 1.804028
+Client 11 completed training, Avg Loss: 1.703871
+Process 3: client_update has completed
+Client 11 completed training, Avg Loss: 1.769278
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 38
+
+Process 3: Communication Round 38
+
+Process 2: Communication Round 38
+
+Process 4: Communication Round 38
+	Loss: 3.8362   Accuracy: 15.76%
+
+Process 0: Communication Round 38
+Client 2 completed training, Avg Loss: 1.781883
+Client 2 completed training, Avg Loss: 1.807715
+Client 15 completed training, Avg Loss: 1.737117
+Client 12 completed training, Avg Loss: 1.803043
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.831339
+Process 0: client_update has completed
+Client 12 completed training, Avg Loss: 1.789343
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.877246
+Client 2 completed training, Avg Loss: 1.922975
+Client 12 completed training, Avg Loss: 1.862816
+Process 3: client_update has completed
+Client 12 completed training, Avg Loss: 1.860296
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 39
+
+Process 1: Communication Round 39
+
+Process 4: Communication Round 39
+
+Process 2: Communication Round 39
+	Loss: 3.1173   Accuracy: 16.68%
+
+Process 0: Communication Round 39
+Client 3 completed training, Avg Loss: 1.775718
+Client 3 completed training, Avg Loss: 1.809872
+Client 5 completed training, Avg Loss: 1.785598
+Client 13 completed training, Avg Loss: 1.739634
+Process 1: client_update has completed
+Client 16 completed training, Avg Loss: 1.775752
+Process 0: client_update has completed
+Client 13 completed training, Avg Loss: 1.806259
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.819036
+Client 3 completed training, Avg Loss: 1.838994
+Client 13 completed training, Avg Loss: 1.812510
+Process 3: client_update has completed
+Client 13 completed training, Avg Loss: 1.812643
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 40
+
+Process 3: Communication Round 40
+
+Process 2: Communication Round 40
+
+Process 4: Communication Round 40
+	Loss: 2.8779   Accuracy: 14.54%
+
+Process 0: Communication Round 40
+Client 3 completed training, Avg Loss: 1.738792
+Client 3 completed training, Avg Loss: 1.805191
+Client 6 completed training, Avg Loss: 1.912452
+Client 19 completed training, Avg Loss: 1.684403
+Process 0: client_update has completed
+Client 15 completed training, Avg Loss: 1.815116
+Process 1: client_update has completed
+Client 15 completed training, Avg Loss: 1.887685
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.832983
+Client 3 completed training, Avg Loss: 1.857296
+Client 15 completed training, Avg Loss: 1.800938
+Process 3: client_update has completed
+Client 15 completed training, Avg Loss: 1.821660
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 41
+
+Process 3: Communication Round 41
+
+Process 4: Communication Round 41
+
+Process 2: Communication Round 41
+	Loss: 2.1599   Accuracy: 22.37%
+
+Process 0: Communication Round 41
+Client 11 completed training, Avg Loss: 1.718043
+Client 16 completed training, Avg Loss: 1.693747
+Client 14 completed training, Avg Loss: 1.767098
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.628802
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.760340
+Client 14 completed training, Avg Loss: 1.802017
+Process 2: client_update has completed
+Client 11 completed training, Avg Loss: 1.784288
+Client 11 completed training, Avg Loss: 1.707744
+Client 14 completed training, Avg Loss: 1.733201
+Process 3: client_update has completed
+Client 14 completed training, Avg Loss: 1.765810
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 42
+
+Process 3: Communication Round 42
+
+Process 2: Communication Round 42
+
+Process 4: Communication Round 42
+	Loss: 1.9950   Accuracy: 24.66%
+
+Process 0: Communication Round 42
+Client 9 completed training, Avg Loss: 1.728688
+Client 1 completed training, Avg Loss: 1.594888
+Client 12 completed training, Avg Loss: 1.674872
+Process 1: client_update has completed
+Client 16 completed training, Avg Loss: 1.634164
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.674754
+Client 12 completed training, Avg Loss: 1.645312
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.684637
+Client 9 completed training, Avg Loss: 1.725911
+Client 12 completed training, Avg Loss: 1.715688
+Process 4: client_update has completed
+Client 12 completed training, Avg Loss: 1.704163
+Process 3: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 43
+
+Process 3: Communication Round 43
+
+Process 2: Communication Round 43
+
+Process 4: Communication Round 43
+	Loss: 1.9409   Accuracy: 27.07%
+
+Process 0: Communication Round 43
+Client 4 completed training, Avg Loss: 1.664980
+Client 3 completed training, Avg Loss: 1.559980
+Client 4 completed training, Avg Loss: 1.708839
+Client 9 completed training, Avg Loss: 1.688704
+Process 1: client_update has completed
+Client 13 completed training, Avg Loss: 1.655120
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.657769
+Process 2: client_update has completed
+Client 4 completed training, Avg Loss: 1.666562
+Client 4 completed training, Avg Loss: 1.697910
+Client 9 completed training, Avg Loss: 1.659756
+Process 3: client_update has completed
+Client 9 completed training, Avg Loss: 1.706660
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 44
+
+Process 3: Communication Round 44
+
+Process 4: Communication Round 44
+
+Process 2: Communication Round 44
+	Loss: 2.5979   Accuracy: 18.68%
+
+Process 0: Communication Round 44
+Client 3 completed training, Avg Loss: 1.591371
+Client 12 completed training, Avg Loss: 1.706370
+Client 18 completed training, Avg Loss: 1.655958
+Process 0: client_update has completed
+Client 15 completed training, Avg Loss: 1.763491
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.658773
+Client 15 completed training, Avg Loss: 1.795493
+Process 2: client_update has completed
+Client 12 completed training, Avg Loss: 1.729099
+Client 12 completed training, Avg Loss: 1.724620
+Client 15 completed training, Avg Loss: 1.692566
+Process 3: client_update has completed
+Client 15 completed training, Avg Loss: 1.718153
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 45
+
+Process 3: Communication Round 45
+
+Process 4: Communication Round 45
+
+Process 2: Communication Round 45
+	Loss: 2.1378   Accuracy: 25.88%
+
+Process 0: Communication Round 45
+Client 0 completed training, Avg Loss: 1.732798
+Client 0 completed training, Avg Loss: 1.632112
+Client 13 completed training, Avg Loss: 1.668479
+Client 12 completed training, Avg Loss: 1.700434
+Process 1: client_update has completed
+Client 14 completed training, Avg Loss: 1.615086
+Process 0: client_update has completed
+Client 12 completed training, Avg Loss: 1.667880
+Process 2: client_update has completed
+Client 0 completed training, Avg Loss: 1.653582
+Client 0 completed training, Avg Loss: 1.730409
+Client 12 completed training, Avg Loss: 1.718318
+Process 3: client_update has completed
+Client 12 completed training, Avg Loss: 1.732892
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 46
+
+Process 3: Communication Round 46
+
+Process 4: Communication Round 46
+
+Process 2: Communication Round 46
+	Loss: 2.8931   Accuracy: 18.21%
+
+Process 0: Communication Round 46
+Client 3 completed training, Avg Loss: 1.667878
+Client 2 completed training, Avg Loss: 1.686283
+Client 3 completed training, Avg Loss: 1.747166
+Client 7 completed training, Avg Loss: 1.663477
+Process 1: client_update has completed
+Client 10 completed training, Avg Loss: 1.718275
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.719142
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.793902
+Client 3 completed training, Avg Loss: 1.823276
+Client 7 completed training, Avg Loss: 1.832993
+Process 3: client_update has completed
+Client 7 completed training, Avg Loss: 1.815041
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 47
+
+Process 3: Communication Round 47
+
+Process 2: Communication Round 47
+
+Process 4: Communication Round 47
+	Loss: 2.3537   Accuracy: 22.94%
+
+Process 0: Communication Round 47
+Client 11 completed training, Avg Loss: 1.746591
+Client 6 completed training, Avg Loss: 1.808034
+Client 18 completed training, Avg Loss: 1.715068
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.636521
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.783317
+Client 11 completed training, Avg Loss: 1.721746
+Client 11 completed training, Avg Loss: 1.789068
+Client 18 completed training, Avg Loss: 1.820522
+Process 2: client_update has completed
+Client 18 completed training, Avg Loss: 1.757544
+Process 3: client_update has completed
+Client 18 completed training, Avg Loss: 1.771146
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 48
+
+Process 3: Communication Round 48
+
+Process 2: Communication Round 48
+
+Process 4: Communication Round 48
+	Loss: 5.1649   Accuracy: 13.07%
+
+Process 0: Communication Round 48
+Client 7 completed training, Avg Loss: 1.604383
+Client 7 completed training, Avg Loss: 1.702685
+Client 16 completed training, Avg Loss: 1.594101
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.616244
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.670039
+Client 16 completed training, Avg Loss: 1.722573
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 1.766238
+Client 7 completed training, Avg Loss: 1.756648
+Client 16 completed training, Avg Loss: 1.701289
+Process 4: client_update has completed
+Client 16 completed training, Avg Loss: 1.717234
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 49
+
+Process 3: Communication Round 49
+
+Process 2: Communication Round 49
+
+Process 4: Communication Round 49
+	Loss: 2.2302   Accuracy: 24.19%
+
+Process 0: Communication Round 49
+Client 11 completed training, Avg Loss: 1.537586
+Client 4 completed training, Avg Loss: 1.711323
+Client 4 completed training, Avg Loss: 1.730397
+Client 13 completed training, Avg Loss: 1.690343
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.596449
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.676465
+Process 2: client_update has completed
+Client 4 completed training, Avg Loss: 1.729639
+Client 4 completed training, Avg Loss: 1.759470
+Client 7 completed training, Avg Loss: 1.771215
+Process 3: client_update has completed
+Client 7 completed training, Avg Loss: 1.777625
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 50
+
+Process 3: Communication Round 50
+
+Process 4: Communication Round 50
+
+Process 2: Communication Round 50
+	Loss: 2.4042   Accuracy: 20.72%
+
+Process 0: Communication Round 50
+Client 2 completed training, Avg Loss: 1.664720
+Client 2 completed training, Avg Loss: 1.709010
+Client 13 completed training, Avg Loss: 1.761398
+Client 6 completed training, Avg Loss: 1.680339
+Process 1: client_update has completed
+Client 16 completed training, Avg Loss: 1.742948
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.781950
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.772482
+Client 2 completed training, Avg Loss: 1.816650
+Client 6 completed training, Avg Loss: 1.751375
+Process 3: client_update has completed
+Client 6 completed training, Avg Loss: 1.772437
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 51
+
+Process 3: Communication Round 51
+
+Process 2: Communication Round 51
+
+Process 4: Communication Round 51
+	Loss: 2.1001   Accuracy: 26.24%
+
+Process 0: Communication Round 51
+Client 0 completed training, Avg Loss: 1.702994
+Client 0 completed training, Avg Loss: 1.632157
+Client 0 completed training, Avg Loss: 1.742773
+Client 9 completed training, Avg Loss: 1.753248
+Process 1: client_update has completed
+Client 6 completed training, Avg Loss: 1.779919
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.683422
+Process 2: client_update has completed
+Client 0 completed training, Avg Loss: 1.665021
+Client 0 completed training, Avg Loss: 1.734606
+Client 9 completed training, Avg Loss: 1.685205
+Process 3: client_update has completed
+Client 9 completed training, Avg Loss: 1.734443
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 52
+
+Process 3: Communication Round 52
+
+Process 2: Communication Round 52
+
+Process 4: Communication Round 52
+	Loss: 2.2278   Accuracy: 21.23%
+
+Process 0: Communication Round 52
+Client 6 completed training, Avg Loss: 1.634285
+Client 9 completed training, Avg Loss: 1.580391
+Client 17 completed training, Avg Loss: 1.689005
+Process 1: client_update has completed
+Client 15 completed training, Avg Loss: 1.596182
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.734802
+Client 17 completed training, Avg Loss: 1.715421
+Process 2: client_update has completed
+Client 6 completed training, Avg Loss: 1.696932
+Client 6 completed training, Avg Loss: 1.709549
+Client 17 completed training, Avg Loss: 1.679573
+Process 4: client_update has completed
+Client 17 completed training, Avg Loss: 1.679174
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 53
+
+Process 1: Communication Round 53
+
+Process 2: Communication Round 53
+
+Process 4: Communication Round 53
+	Loss: 2.0958   Accuracy: 29.61%
+
+Process 0: Communication Round 53
+Client 9 completed training, Avg Loss: 1.809617
+Client 2 completed training, Avg Loss: 1.577650
+Client 19 completed training, Avg Loss: 1.643161
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.682089
+Process 1: client_update has completed
+Client 9 completed training, Avg Loss: 1.713700
+Client 11 completed training, Avg Loss: 1.740397
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.716337
+Client 9 completed training, Avg Loss: 1.764956
+Client 11 completed training, Avg Loss: 1.684900
+Process 3: client_update has completed
+Client 11 completed training, Avg Loss: 1.758412
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 54
+
+Process 3: Communication Round 54
+
+Process 2: Communication Round 54
+
+Process 4: Communication Round 54
+	Loss: 2.2928   Accuracy: 24.42%
+
+Process 0: Communication Round 54
+Client 11 completed training, Avg Loss: 1.650759
+Client 4 completed training, Avg Loss: 1.726786
+Client 13 completed training, Avg Loss: 1.603620
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.641833
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.734155
+Client 13 completed training, Avg Loss: 1.740061
+Process 2: client_update has completed
+Client 11 completed training, Avg Loss: 1.679153
+Client 11 completed training, Avg Loss: 1.757040
+Client 13 completed training, Avg Loss: 1.745548
+Process 4: client_update has completed
+Client 13 completed training, Avg Loss: 1.731179
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+
+Process 1: Communication Round 55
+
+Process 3: Communication Round 55
+
+Process 4: Communication Round 55
+
+Process 2: Communication Round 55
+	Loss: 2.1894   Accuracy: 27.70%
+
+Process 0: Communication Round 55
+Client 9 completed training, Avg Loss: 1.820046
+Client 2 completed training, Avg Loss: 1.600293
+Client 17 completed training, Avg Loss: 1.766049
+Process 1: client_update has completed
+Client 6 completed training, Avg Loss: 1.766100
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.739190
+Client 17 completed training, Avg Loss: 1.797980
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.749635
+Client 9 completed training, Avg Loss: 1.778804
+Client 17 completed training, Avg Loss: 1.751901
+Process 3: client_update has completed
+Client 17 completed training, Avg Loss: 1.748876
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 56
+
+Process 3: Communication Round 56
+
+Process 2: Communication Round 56
+
+Process 4: Communication Round 56
+	Loss: 2.4460   Accuracy: 18.87%
+
+Process 0: Communication Round 56
+Client 14 completed training, Avg Loss: 1.749258
+Client 4 completed training, Avg Loss: 1.690610
+Client 19 completed training, Avg Loss: 1.618818
+Process 1: client_update has completed
+Client 5 completed training, Avg Loss: 1.663766
+Process 0: client_update has completed
+Client 14 completed training, Avg Loss: 1.737823
+Client 14 completed training, Avg Loss: 1.682209
+Client 14 completed training, Avg Loss: 1.724468
+Client 19 completed training, Avg Loss: 1.719258
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 1.685582
+Process 4: client_update has completed
+Client 19 completed training, Avg Loss: 1.671075
+Process 3: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 57
+
+Process 3: Communication Round 57
+
+Process 2: Communication Round 57
+
+Process 4: Communication Round 57
+	Loss: 2.2563   Accuracy: 24.47%
+
+Process 0: Communication Round 57
+Client 10 completed training, Avg Loss: 1.549479
+Client 2 completed training, Avg Loss: 1.596890
+Client 15 completed training, Avg Loss: 1.743839
+Process 1: client_update has completed
+Client 9 completed training, Avg Loss: 1.626194
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 1.728486
+Client 15 completed training, Avg Loss: 1.808199
+Process 2: client_update has completed
+Client 10 completed training, Avg Loss: 1.742683
+Client 10 completed training, Avg Loss: 1.782776
+Client 15 completed training, Avg Loss: 1.740503
+Process 4: client_update has completed
+Client 15 completed training, Avg Loss: 1.705445
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 58
+
+Process 3: Communication Round 58
+
+Process 2: Communication Round 58
+
+Process 4: Communication Round 58
+	Loss: 2.4973   Accuracy: 21.10%
+
+Process 0: Communication Round 58
+Client 11 completed training, Avg Loss: 1.634985
+Client 7 completed training, Avg Loss: 1.651004
+Client 14 completed training, Avg Loss: 1.685138
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.595050
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.676586
+Client 14 completed training, Avg Loss: 1.709423
+Process 2: client_update has completed
+Client 11 completed training, Avg Loss: 1.621906
+Client 11 completed training, Avg Loss: 1.688721
+Client 14 completed training, Avg Loss: 1.683523
+Process 4: client_update has completed
+Client 14 completed training, Avg Loss: 1.645018
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 59
+
+Process 3: Communication Round 59
+
+Process 2: Communication Round 59
+
+Process 4: Communication Round 59
+	Loss: 2.0885   Accuracy: 25.88%
+
+Process 0: Communication Round 59
+Client 5 completed training, Avg Loss: 1.624500
+Client 5 completed training, Avg Loss: 1.702799
+Client 4 completed training, Avg Loss: 1.669269
+Client 6 completed training, Avg Loss: 1.629571
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.611806
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.703955
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.714385
+Client 5 completed training, Avg Loss: 1.677789
+Client 6 completed training, Avg Loss: 1.693192
+Process 3: client_update has completed
+Client 6 completed training, Avg Loss: 1.692192
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 60
+
+Process 3: Communication Round 60
+
+Process 4: Communication Round 60
+
+Process 2: Communication Round 60
+	Loss: 2.0460   Accuracy: 26.76%
+
+Process 0: Communication Round 60
+Client 4 completed training, Avg Loss: 1.644812
+Client 5 completed training, Avg Loss: 1.581829
+Client 4 completed training, Avg Loss: 1.690212
+Client 8 completed training, Avg Loss: 1.758337
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.497927
+Process 0: client_update has completed
+Client 8 completed training, Avg Loss: 1.564903
+Process 2: client_update has completed
+Client 4 completed training, Avg Loss: 1.636388
+Client 4 completed training, Avg Loss: 1.656554
+Client 8 completed training, Avg Loss: 1.669221
+Process 3: client_update has completed
+Client 8 completed training, Avg Loss: 1.632044
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 61
+
+Process 1: Communication Round 61
+
+Process 3: Communication Round 61
+
+Process 2: Communication Round 61
+	Loss: 1.9810   Accuracy: 27.60%
+
+Process 0: Communication Round 61
+Client 3 completed training, Avg Loss: 1.556071
+Client 3 completed training, Avg Loss: 1.543335
+Client 3 completed training, Avg Loss: 1.619975
+Client 6 completed training, Avg Loss: 1.614920
+Process 1: client_update has completed
+Client 13 completed training, Avg Loss: 1.620068
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.685984
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.660800
+Client 3 completed training, Avg Loss: 1.693177
+Client 6 completed training, Avg Loss: 1.654540
+Process 3: client_update has completed
+Client 6 completed training, Avg Loss: 1.655891
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 62
+
+Process 3: Communication Round 62
+
+Process 2: Communication Round 62
+
+Process 4: Communication Round 62
+	Loss: 2.1188   Accuracy: 25.67%
+
+Process 0: Communication Round 62
+Client 6 completed training, Avg Loss: 1.562672
+Client 1 completed training, Avg Loss: 1.523824
+Client 10 completed training, Avg Loss: 1.469751
+Process 1: client_update has completed
+Client 11 completed training, Avg Loss: 1.457645
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.675468
+Client 10 completed training, Avg Loss: 1.597458
+Process 2: client_update has completed
+Client 6 completed training, Avg Loss: 1.637867
+Client 6 completed training, Avg Loss: 1.637518
+Client 10 completed training, Avg Loss: 1.635342
+Process 3: client_update has completed
+Client 10 completed training, Avg Loss: 1.634655
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 63
+
+Process 3: Communication Round 63
+
+Process 2: Communication Round 63
+
+Process 4: Communication Round 63
+	Loss: 2.0336   Accuracy: 28.78%
+
+Process 0: Communication Round 63
+Client 9 completed training, Avg Loss: 1.712569
+Client 1 completed training, Avg Loss: 1.528658
+Client 13 completed training, Avg Loss: 1.558149
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.532501
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.638427
+Client 13 completed training, Avg Loss: 1.679913
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.649561
+Client 9 completed training, Avg Loss: 1.687907
+Client 13 completed training, Avg Loss: 1.666481
+Process 3: client_update has completed
+Client 13 completed training, Avg Loss: 1.679034
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 64
+
+Process 3: Communication Round 64
+
+Process 2: Communication Round 64
+
+Process 4: Communication Round 64
+	Loss: 2.0714   Accuracy: 25.98%
+
+Process 0: Communication Round 64
+Client 9 completed training, Avg Loss: 1.614756
+Client 2 completed training, Avg Loss: 1.534867
+Client 11 completed training, Avg Loss: 1.576058
+Process 1: client_update has completed
+Client 8 completed training, Avg Loss: 1.398994
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.614014
+Client 11 completed training, Avg Loss: 1.637587
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.609548
+Client 9 completed training, Avg Loss: 1.642005
+Client 11 completed training, Avg Loss: 1.576134
+Process 3: client_update has completed
+Client 11 completed training, Avg Loss: 1.653469
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 65
+
+Process 3: Communication Round 65
+
+Process 2: Communication Round 65
+
+Process 4: Communication Round 65
+	Loss: 4.8763   Accuracy: 17.25%
+
+Process 0: Communication Round 65
+Client 8 completed training, Avg Loss: 1.797666
+Client 8 completed training, Avg Loss: 1.528707
+Client 19 completed training, Avg Loss: 1.649425
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.620308
+Process 0: client_update has completed
+Client 8 completed training, Avg Loss: 1.638945
+Client 8 completed training, Avg Loss: 1.729275
+Client 8 completed training, Avg Loss: 1.761599
+Client 19 completed training, Avg Loss: 1.726426
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 1.707141
+Process 4: client_update has completed
+Client 19 completed training, Avg Loss: 1.699519
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 66
+
+Process 1: Communication Round 66
+
+Process 2: Communication Round 66
+
+Process 4: Communication Round 66
+	Loss: 2.3772   Accuracy: 21.43%
+
+Process 0: Communication Round 66
+Client 7 completed training, Avg Loss: 1.534917
+Client 0 completed training, Avg Loss: 1.676731
+Client 8 completed training, Avg Loss: 1.736408
+Process 1: client_update has completed
+Client 15 completed training, Avg Loss: 1.557461
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.574914
+Client 8 completed training, Avg Loss: 1.563710
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 1.706282
+Client 7 completed training, Avg Loss: 1.711168
+Client 8 completed training, Avg Loss: 1.679468
+Process 3: client_update has completed
+Client 8 completed training, Avg Loss: 1.644307
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 67
+
+Process 3: Communication Round 67
+
+Process 4: Communication Round 67
+
+Process 2: Communication Round 67
+	Loss: 1.9524   Accuracy: 30.06%
+
+Process 0: Communication Round 67
+Client 6 completed training, Avg Loss: 1.573250
+Client 6 completed training, Avg Loss: 1.707592
+Client 17 completed training, Avg Loss: 1.594387
+Process 1: client_update has completed
+Client 19 completed training, Avg Loss: 1.504227
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.663861
+Client 17 completed training, Avg Loss: 1.647470
+Process 2: client_update has completed
+Client 6 completed training, Avg Loss: 1.657358
+Client 6 completed training, Avg Loss: 1.654083
+Client 17 completed training, Avg Loss: 1.626185
+Process 4: client_update has completed
+Client 17 completed training, Avg Loss: 1.623974
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 68
+
+Process 1: Communication Round 68
+
+Process 2: Communication Round 68
+
+Process 4: Communication Round 68
+	Loss: 2.3883   Accuracy: 20.18%
+
+Process 0: Communication Round 68
+Client 7 completed training, Avg Loss: 1.545547
+Client 4 completed training, Avg Loss: 1.656560
+Client 12 completed training, Avg Loss: 1.657106
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.566718
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.596724
+Client 12 completed training, Avg Loss: 1.626788
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 1.702088
+Client 7 completed training, Avg Loss: 1.711303
+Client 12 completed training, Avg Loss: 1.673348
+Process 3: client_update has completed
+Client 12 completed training, Avg Loss: 1.680985
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 69
+
+Process 3: Communication Round 69
+
+Process 2: Communication Round 69
+
+Process 4: Communication Round 69
+	Loss: 2.6459   Accuracy: 20.61%
+
+Process 0: Communication Round 69
+Client 12 completed training, Avg Loss: 1.655662
+Client 7 completed training, Avg Loss: 1.716165
+Client 11 completed training, Avg Loss: 1.521450
+Process 0: client_update has completed
+Client 17 completed training, Avg Loss: 1.608128
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.626139
+Client 17 completed training, Avg Loss: 1.697973
+Process 2: client_update has completed
+Client 12 completed training, Avg Loss: 1.687553
+Client 12 completed training, Avg Loss: 1.700194
+Client 17 completed training, Avg Loss: 1.678107
+Process 4: client_update has completed
+Client 17 completed training, Avg Loss: 1.681681
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 70
+
+Process 3: Communication Round 70
+
+Process 2: Communication Round 70
+
+Process 4: Communication Round 70
+	Loss: 2.2655   Accuracy: 22.04%
+
+Process 0: Communication Round 70
+Client 5 completed training, Avg Loss: 1.568698
+Client 5 completed training, Avg Loss: 1.652187
+Client 13 completed training, Avg Loss: 1.608234
+Client 17 completed training, Avg Loss: 1.619697
+Process 1: client_update has completed
+Client 14 completed training, Avg Loss: 1.525454
+Process 0: client_update has completed
+Client 17 completed training, Avg Loss: 1.644693
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.646842
+Client 5 completed training, Avg Loss: 1.683468
+Client 17 completed training, Avg Loss: 1.633713
+Process 4: client_update has completed
+Client 17 completed training, Avg Loss: 1.637845
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 71
+
+Process 3: Communication Round 71
+
+Process 2: Communication Round 71
+
+Process 4: Communication Round 71
+	Loss: 2.1377   Accuracy: 26.92%
+
+Process 0: Communication Round 71
+Client 6 completed training, Avg Loss: 1.666653
+Client 1 completed training, Avg Loss: 1.587025
+Client 19 completed training, Avg Loss: 1.615183
+Process 1: client_update has completed
+Client 13 completed training, Avg Loss: 1.666092
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.727540
+Client 6 completed training, Avg Loss: 1.698253
+Client 6 completed training, Avg Loss: 1.708502
+Client 19 completed training, Avg Loss: 1.691856
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 1.660425
+Process 3: client_update has completed
+Client 19 completed training, Avg Loss: 1.672890
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 72
+
+Process 3: Communication Round 72
+
+Process 2: Communication Round 72
+
+Process 4: Communication Round 72
+	Loss: 1.9280   Accuracy: 26.41%
+
+Process 0: Communication Round 72
+Client 2 completed training, Avg Loss: 1.445058
+Client 3 completed training, Avg Loss: 1.509440
+Client 2 completed training, Avg Loss: 1.575090
+Client 19 completed training, Avg Loss: 1.442444
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 1.394743
+Process 1: client_update has completed
+Client 10 completed training, Avg Loss: 1.562175
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.601653
+Client 2 completed training, Avg Loss: 1.664630
+Client 10 completed training, Avg Loss: 1.606649
+Process 3: client_update has completed
+Client 10 completed training, Avg Loss: 1.612089
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 73
+
+Process 3: Communication Round 73
+
+Process 4: Communication Round 73
+
+Process 2: Communication Round 73
+	Loss: 1.9975   Accuracy: 28.71%
+
+Process 0: Communication Round 73
+Client 8 completed training, Avg Loss: 1.688795
+Client 10 completed training, Avg Loss: 1.547949
+Client 19 completed training, Avg Loss: 1.422322
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.528842
+Process 1: client_update has completed
+Client 8 completed training, Avg Loss: 1.482136
+Client 11 completed training, Avg Loss: 1.601673
+Process 2: client_update has completed
+Client 8 completed training, Avg Loss: 1.582874
+Client 8 completed training, Avg Loss: 1.623624
+Client 11 completed training, Avg Loss: 1.609109
+Process 4: client_update has completed
+Client 11 completed training, Avg Loss: 1.532150
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 74
+
+Process 3: Communication Round 74
+
+Process 2: Communication Round 74
+
+Process 4: Communication Round 74
+	Loss: 2.2670   Accuracy: 23.23%
+
+Process 0: Communication Round 74
+Client 3 completed training, Avg Loss: 1.504347
+Client 9 completed training, Avg Loss: 1.547589
+Client 13 completed training, Avg Loss: 1.548366
+Process 0: client_update has completed
+Client 17 completed training, Avg Loss: 1.553288
+Process 1: client_update has completed
+Client 9 completed training, Avg Loss: 1.594035
+Client 17 completed training, Avg Loss: 1.612029
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.585456
+Client 9 completed training, Avg Loss: 1.616603
+Client 17 completed training, Avg Loss: 1.583913
+Process 4: client_update has completed
+Client 17 completed training, Avg Loss: 1.585559
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 75
+
+Process 4: Communication Round 75
+
+Process 3: Communication Round 75
+
+Process 2: Communication Round 75
+	Loss: 2.6225   Accuracy: 22.55%
+
+Process 0: Communication Round 75
+Client 0 completed training, Avg Loss: 1.668025
+Client 0 completed training, Avg Loss: 1.530800
+Client 6 completed training, Avg Loss: 1.679289
+Client 8 completed training, Avg Loss: 1.773766
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.660254
+Process 0: client_update has completed
+Client 8 completed training, Avg Loss: 1.575454
+Process 2: client_update has completed
+Client 0 completed training, Avg Loss: 1.614725
+Client 0 completed training, Avg Loss: 1.719663
+Client 8 completed training, Avg Loss: 1.710868
+Process 3: client_update has completed
+Client 8 completed training, Avg Loss: 1.672602
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 76
+
+Process 1: Communication Round 76
+
+Process 4: Communication Round 76
+
+Process 2: Communication Round 76
+	Loss: 2.5609   Accuracy: 20.08%
+
+Process 0: Communication Round 76
+Client 3 completed training, Avg Loss: 1.538721
+Client 3 completed training, Avg Loss: 1.658014
+Client 1 completed training, Avg Loss: 1.514045
+Client 12 completed training, Avg Loss: 1.604377
+Process 1: client_update has completed
+Client 13 completed training, Avg Loss: 1.629756
+Process 0: client_update has completed
+Client 12 completed training, Avg Loss: 1.600048
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.669471
+Client 3 completed training, Avg Loss: 1.712689
+Client 12 completed training, Avg Loss: 1.675990
+Process 3: client_update has completed
+Client 12 completed training, Avg Loss: 1.673882
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 77
+
+Process 3: Communication Round 77
+
+Process 2: Communication Round 77
+
+Process 4: Communication Round 77
+	Loss: 2.3742   Accuracy: 24.00%
+
+Process 0: Communication Round 77
+Client 3 completed training, Avg Loss: 1.531130
+Client 3 completed training, Avg Loss: 1.568697
+Client 1 completed training, Avg Loss: 1.502682
+Client 7 completed training, Avg Loss: 1.500577
+Process 1: client_update has completed
+Client 8 completed training, Avg Loss: 1.404007
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.553483
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.632336
+Client 3 completed training, Avg Loss: 1.655618
+Client 7 completed training, Avg Loss: 1.661374
+Process 3: client_update has completed
+Client 7 completed training, Avg Loss: 1.657011
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 78
+
+Process 3: Communication Round 78
+
+Process 2: Communication Round 78
+
+Process 4: Communication Round 78
+	Loss: 2.6918   Accuracy: 19.27%
+
+Process 0: Communication Round 78
+Client 5 completed training, Avg Loss: 1.602984
+Client 5 completed training, Avg Loss: 1.657484
+Client 7 completed training, Avg Loss: 1.609737
+Client 11 completed training, Avg Loss: 1.580355
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.539824
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.670119
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.671700
+Client 5 completed training, Avg Loss: 1.659170
+Client 11 completed training, Avg Loss: 1.681084
+Process 4: client_update has completed
+Client 11 completed training, Avg Loss: 1.603918
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 79
+
+Process 3: Communication Round 79
+
+Process 2: Communication Round 79
+
+Process 4: Communication Round 79
+	Loss: 3.0779   Accuracy: 22.65%
+
+Process 0: Communication Round 79
+Client 2 completed training, Avg Loss: 1.622968
+Client 2 completed training, Avg Loss: 1.471118
+Client 8 completed training, Avg Loss: 1.404372
+Client 10 completed training, Avg Loss: 1.458629
+Process 1: client_update has completed
+Client 13 completed training, Avg Loss: 1.580404
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 1.588311
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.641214
+Client 2 completed training, Avg Loss: 1.686178
+Client 10 completed training, Avg Loss: 1.636309
+Process 3: client_update has completed
+Client 10 completed training, Avg Loss: 1.648298
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+
+Process 1: Communication Round 80
+
+Process 3: Communication Round 80
+
+Process 2: Communication Round 80
+
+Process 4: Communication Round 80
+	Loss: 2.4195   Accuracy: 21.58%
+
+Process 0: Communication Round 80
+Client 8 completed training, Avg Loss: 1.740832
+Client 7 completed training, Avg Loss: 1.646320
+Client 13 completed training, Avg Loss: 1.510817
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.508563
+Process 0: client_update has completed
+Client 8 completed training, Avg Loss: 1.538426
+Client 13 completed training, Avg Loss: 1.632427
+Process 2: client_update has completed
+Client 8 completed training, Avg Loss: 1.660944
+Client 8 completed training, Avg Loss: 1.614134
+Client 13 completed training, Avg Loss: 1.649428
+Process 4: client_update has completed
+Client 13 completed training, Avg Loss: 1.620570
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 81
+
+Process 3: Communication Round 81
+
+Process 2: Communication Round 81
+
+Process 4: Communication Round 81
+	Loss: 2.1590   Accuracy: 27.90%
+
+Process 0: Communication Round 81
+Client 9 completed training, Avg Loss: 1.588975
+Client 10 completed training, Avg Loss: 1.576213
+Client 10 completed training, Avg Loss: 1.486939
+Process 1: client_update has completed
+Client 15 completed training, Avg Loss: 1.530011
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.623012
+Client 10 completed training, Avg Loss: 1.622700
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.622205
+Client 9 completed training, Avg Loss: 1.671192
+Client 10 completed training, Avg Loss: 1.638943
+Process 3: client_update has completed
+Client 10 completed training, Avg Loss: 1.669084
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 82
+
+Process 3: Communication Round 82
+
+Process 2: Communication Round 82
+
+Process 4: Communication Round 82
+	Loss: 1.8576   Accuracy: 31.36%
+
+Process 0: Communication Round 82
+Client 9 completed training, Avg Loss: 1.574565
+Client 2 completed training, Avg Loss: 1.492384
+Client 16 completed training, Avg Loss: 1.438490
+Process 1: client_update has completed
+Client 6 completed training, Avg Loss: 1.650561
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.563861
+Client 16 completed training, Avg Loss: 1.569094
+Process 2: client_update has completed
+Client 9 completed training, Avg Loss: 1.565261
+Client 9 completed training, Avg Loss: 1.604449
+Client 16 completed training, Avg Loss: 1.579800
+Process 3: client_update has completed
+Client 16 completed training, Avg Loss: 1.569542
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 83
+
+Process 3: Communication Round 83
+
+Process 2: Communication Round 83
+
+Process 4: Communication Round 83
+	Loss: 2.0193   Accuracy: 30.29%
+
+Process 0: Communication Round 83
+Client 3 completed training, Avg Loss: 1.434934
+Client 3 completed training, Avg Loss: 1.513401
+Client 16 completed training, Avg Loss: 1.511182
+Client 15 completed training, Avg Loss: 1.552187
+Process 1: client_update has completed
+Client 17 completed training, Avg Loss: 1.392808
+Process 0: client_update has completed
+Client 15 completed training, Avg Loss: 1.640900
+Process 2: client_update has completed
+Client 3 completed training, Avg Loss: 1.582782
+Client 3 completed training, Avg Loss: 1.600556
+Client 15 completed training, Avg Loss: 1.518503
+Process 3: client_update has completed
+Client 15 completed training, Avg Loss: 1.559345
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 84
+
+Process 3: Communication Round 84
+
+Process 2: Communication Round 84
+
+Process 4: Communication Round 84
+	Loss: 2.3143   Accuracy: 22.55%
+
+Process 0: Communication Round 84
+Client 6 completed training, Avg Loss: 1.548404
+Client 17 completed training, Avg Loss: 1.401027
+Client 14 completed training, Avg Loss: 1.618978
+Process 1: client_update has completed
+Client 19 completed training, Avg Loss: 1.364261
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.602724
+Client 14 completed training, Avg Loss: 1.586308
+Process 2: client_update has completed
+Client 6 completed training, Avg Loss: 1.553610
+Client 6 completed training, Avg Loss: 1.559371
+Client 14 completed training, Avg Loss: 1.560966
+Process 4: client_update has completed
+Client 14 completed training, Avg Loss: 1.513385
+Process 3: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 85
+
+Process 3: Communication Round 85
+
+Process 2: Communication Round 85
+
+Process 4: Communication Round 85
+	Loss: 2.1444   Accuracy: 24.45%
+
+Process 0: Communication Round 85
+Client 5 completed training, Avg Loss: 1.472885
+Client 5 completed training, Avg Loss: 1.543287
+Client 1 completed training, Avg Loss: 1.409815
+Client 16 completed training, Avg Loss: 1.383632
+Process 1: client_update has completed
+Client 5 completed training, Avg Loss: 1.470502
+Process 0: client_update has completed
+Client 16 completed training, Avg Loss: 1.530783
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.595166
+Client 5 completed training, Avg Loss: 1.560240
+Client 16 completed training, Avg Loss: 1.528958
+Process 4: client_update has completed
+Client 16 completed training, Avg Loss: 1.551942
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 86
+
+Process 3: Communication Round 86
+
+Process 2: Communication Round 86
+
+Process 4: Communication Round 86
+	Loss: 3.3022   Accuracy: 22.88%
+
+Process 0: Communication Round 86
+Client 2 completed training, Avg Loss: 1.474810
+Client 2 completed training, Avg Loss: 1.562222
+Client 9 completed training, Avg Loss: 1.581347
+Client 19 completed training, Avg Loss: 1.472295
+Process 0: client_update has completed
+Client 13 completed training, Avg Loss: 1.509773
+Process 1: client_update has completed
+Client 13 completed training, Avg Loss: 1.656249
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.669799
+Client 2 completed training, Avg Loss: 1.710968
+Client 13 completed training, Avg Loss: 1.628639
+Process 3: client_update has completed
+Client 13 completed training, Avg Loss: 1.648436
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 87
+
+Process 3: Communication Round 87
+
+Process 2: Communication Round 87
+
+Process 4: Communication Round 87
+	Loss: 2.1688   Accuracy: 25.54%
+
+Process 0: Communication Round 87
+Client 6 completed training, Avg Loss: 1.550349
+Client 0 completed training, Avg Loss: 1.589605
+Client 15 completed training, Avg Loss: 1.553775
+Process 1: client_update has completed
+Client 7 completed training, Avg Loss: 1.555392
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.594739
+Client 15 completed training, Avg Loss: 1.644283
+Process 2: client_update has completed
+Client 6 completed training, Avg Loss: 1.576727
+Client 6 completed training, Avg Loss: 1.564795
+Client 15 completed training, Avg Loss: 1.515475
+Process 3: client_update has completed
+Client 15 completed training, Avg Loss: 1.550475
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 88
+
+Process 3: Communication Round 88
+
+Process 2: Communication Round 88
+
+Process 4: Communication Round 88
+	Loss: 2.4555   Accuracy: 20.26%
+
+Process 0: Communication Round 88
+Client 0 completed training, Avg Loss: 1.510902
+Client 0 completed training, Avg Loss: 1.389326
+Client 13 completed training, Avg Loss: 1.510834
+Client 15 completed training, Avg Loss: 1.479798
+Process 1: client_update has completed
+Client 16 completed training, Avg Loss: 1.462163
+Process 0: client_update has completed
+Client 15 completed training, Avg Loss: 1.622106
+Process 2: client_update has completed
+Client 0 completed training, Avg Loss: 1.465163
+Client 0 completed training, Avg Loss: 1.568037
+Client 15 completed training, Avg Loss: 1.492228
+Process 3: client_update has completed
+Client 15 completed training, Avg Loss: 1.535606
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 89
+
+Process 3: Communication Round 89
+
+Process 2: Communication Round 89
+
+Process 4: Communication Round 89
+	Loss: 2.1672   Accuracy: 27.07%
+
+Process 0: Communication Round 89
+Client 2 completed training, Avg Loss: 1.532240
+Client 2 completed training, Avg Loss: 1.374387
+Client 4 completed training, Avg Loss: 1.569408
+Client 5 completed training, Avg Loss: 1.462116
+Process 1: client_update has completed
+Client 5 completed training, Avg Loss: 1.565528
+Process 2: client_update has completed
+Client 18 completed training, Avg Loss: 1.466700
+Process 0: client_update has completed
+Client 2 completed training, Avg Loss: 1.554441
+Client 2 completed training, Avg Loss: 1.617621
+Client 5 completed training, Avg Loss: 1.594671
+Process 3: client_update has completed
+Client 5 completed training, Avg Loss: 1.553175
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 90
+
+Process 3: Communication Round 90
+
+Process 4: Communication Round 90
+
+Process 2: Communication Round 90
+	Loss: 2.4494   Accuracy: 21.42%
+
+Process 0: Communication Round 90
+Client 11 completed training, Avg Loss: 1.304878
+Client 10 completed training, Avg Loss: 1.313234
+Client 14 completed training, Avg Loss: 1.422379
+Process 0: client_update has completed
+Client 12 completed training, Avg Loss: 1.504434
+Process 1: client_update has completed
+Client 10 completed training, Avg Loss: 1.476787
+Client 12 completed training, Avg Loss: 1.486209
+Process 2: client_update has completed
+Client 10 completed training, Avg Loss: 1.541494
+Client 10 completed training, Avg Loss: 1.549651
+Client 12 completed training, Avg Loss: 1.540303
+Process 3: client_update has completed
+Client 12 completed training, Avg Loss: 1.542479
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 91
+
+Process 3: Communication Round 91
+
+Process 4: Communication Round 91
+
+Process 2: Communication Round 91
+	Loss: 2.0181   Accuracy: 29.54%
+
+Process 0: Communication Round 91
+Client 5 completed training, Avg Loss: 1.444726
+Client 5 completed training, Avg Loss: 1.568017
+Client 2 completed training, Avg Loss: 1.436234
+Client 6 completed training, Avg Loss: 1.529801
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.447111
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.580587
+Process 2: client_update has completed
+Client 5 completed training, Avg Loss: 1.552290
+Client 5 completed training, Avg Loss: 1.586795
+Client 6 completed training, Avg Loss: 1.558545
+Process 4: client_update has completed
+Client 6 completed training, Avg Loss: 1.564369
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 92
+
+Process 3: Communication Round 92
+
+Process 2: Communication Round 92
+
+Process 4: Communication Round 92
+	Loss: 3.5917   Accuracy: 17.87%
+
+Process 0: Communication Round 92
+Client 11 completed training, Avg Loss: 1.510137
+Client 0 completed training, Avg Loss: 1.563444
+Client 15 completed training, Avg Loss: 1.509590
+Process 1: client_update has completed
+Client 8 completed training, Avg Loss: 1.335395
+Process 0: client_update has completed
+Client 11 completed training, Avg Loss: 1.568829
+Client 15 completed training, Avg Loss: 1.632511
+Process 2: client_update has completed
+Client 11 completed training, Avg Loss: 1.511189
+Client 11 completed training, Avg Loss: 1.581855
+Client 15 completed training, Avg Loss: 1.553666
+Process 4: client_update has completed
+Client 15 completed training, Avg Loss: 1.536410
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 93
+
+Process 3: Communication Round 93
+
+Process 2: Communication Round 93
+
+Process 4: Communication Round 93
+	Loss: 2.3633   Accuracy: 23.92%
+
+Process 0: Communication Round 93
+Client 1 completed training, Avg Loss: 1.525131
+Client 1 completed training, Avg Loss: 1.533397
+Client 17 completed training, Avg Loss: 1.517386
+Client 9 completed training, Avg Loss: 1.509365
+Process 1: client_update has completed
+Client 18 completed training, Avg Loss: 1.479590
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.562393
+Process 2: client_update has completed
+Client 1 completed training, Avg Loss: 1.574678
+Client 1 completed training, Avg Loss: 1.596204
+Client 9 completed training, Avg Loss: 1.580382
+Process 3: client_update has completed
+Client 9 completed training, Avg Loss: 1.610177
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 94
+
+Process 3: Communication Round 94
+
+Process 4: Communication Round 94
+
+Process 2: Communication Round 94
+	Loss: 2.6954   Accuracy: 22.98%
+
+Process 0: Communication Round 94
+Client 9 completed training, Avg Loss: 1.560307
+Client 9 completed training, Avg Loss: 1.488011
+Client 19 completed training, Avg Loss: 1.496371
+Process 1: client_update has completed
+Client 10 completed training, Avg Loss: 1.575287
+Process 0: client_update has completed
+Client 9 completed training, Avg Loss: 1.591879
+Client 9 completed training, Avg Loss: 1.615887
+Client 9 completed training, Avg Loss: 1.567054
+Client 19 completed training, Avg Loss: 1.586441
+Process 2: client_update has completed
+Client 19 completed training, Avg Loss: 1.567521
+Process 4: client_update has completed
+Client 19 completed training, Avg Loss: 1.530426
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 95
+
+Process 3: Communication Round 95
+
+Process 2: Communication Round 95
+
+Process 4: Communication Round 95
+	Loss: 2.6787   Accuracy: 23.33%
+
+Process 0: Communication Round 95
+Client 7 completed training, Avg Loss: 1.560538
+Client 9 completed training, Avg Loss: 1.569525
+Client 16 completed training, Avg Loss: 1.592664
+Process 1: client_update has completed
+Client 14 completed training, Avg Loss: 1.603862
+Process 0: client_update has completed
+Client 7 completed training, Avg Loss: 1.629905
+Client 16 completed training, Avg Loss: 1.709489
+Process 2: client_update has completed
+Client 7 completed training, Avg Loss: 1.744440
+Client 7 completed training, Avg Loss: 1.698592
+Client 16 completed training, Avg Loss: 1.680629
+Process 4: client_update has completed
+Client 16 completed training, Avg Loss: 1.676242
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 96
+
+Process 3: Communication Round 96
+
+Process 4: Communication Round 96
+
+Process 2: Communication Round 96
+	Loss: 2.1748   Accuracy: 26.16%
+
+Process 0: Communication Round 96
+Client 6 completed training, Avg Loss: 1.567235
+Client 9 completed training, Avg Loss: 1.433633
+Client 15 completed training, Avg Loss: 1.496789
+Process 1: client_update has completed
+Client 11 completed training, Avg Loss: 1.370235
+Process 0: client_update has completed
+Client 6 completed training, Avg Loss: 1.627026
+Client 15 completed training, Avg Loss: 1.658293
+Process 2: client_update has completed
+Client 6 completed training, Avg Loss: 1.584881
+Client 6 completed training, Avg Loss: 1.585583
+Client 15 completed training, Avg Loss: 1.565234
+Process 4: client_update has completed
+Client 15 completed training, Avg Loss: 1.539110
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 4: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 97
+
+Process 3: Communication Round 97
+
+Process 2: Communication Round 97
+
+Process 4: Communication Round 97
+	Loss: 2.0380   Accuracy: 28.79%
+
+Process 0: Communication Round 97
+Client 2 completed training, Avg Loss: 1.387740
+Client 2 completed training, Avg Loss: 1.495962
+Client 5 completed training, Avg Loss: 1.472995
+Client 11 completed training, Avg Loss: 1.325479
+Process 0: client_update has completed
+Client 12 completed training, Avg Loss: 1.542794
+Process 1: client_update has completed
+Client 12 completed training, Avg Loss: 1.493674
+Process 2: client_update has completed
+Client 2 completed training, Avg Loss: 1.560353
+Client 2 completed training, Avg Loss: 1.619748
+Client 12 completed training, Avg Loss: 1.557454
+Process 3: client_update has completed
+Client 12 completed training, Avg Loss: 1.557342
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 98
+
+Process 4: Communication Round 98
+
+Process 3: Communication Round 98
+
+Process 2: Communication Round 98
+	Loss: 2.3577   Accuracy: 23.63%
+
+Process 0: Communication Round 98
+Client 4 completed training, Avg Loss: 1.565979
+Client 4 completed training, Avg Loss: 1.577429
+Client 4 completed training, Avg Loss: 1.549012
+Client 10 completed training, Avg Loss: 1.333182
+Process 1: client_update has completed
+Client 15 completed training, Avg Loss: 1.408301
+Process 0: client_update has completed
+Client 10 completed training, Avg Loss: 1.505960
+Process 2: client_update has completed
+Client 4 completed training, Avg Loss: 1.540914
+Client 4 completed training, Avg Loss: 1.563240
+Client 10 completed training, Avg Loss: 1.567165
+Process 3: client_update has completed
+Client 10 completed training, Avg Loss: 1.565151
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+
+Process 1: Communication Round 99
+
+Process 3: Communication Round 99
+
+Process 4: Communication Round 99
+
+Process 2: Communication Round 99
+	Loss: 2.4235   Accuracy: 24.70%
+
+Process 0: Communication Round 99
+Client 0 completed training, Avg Loss: 1.581481
+Client 2 completed training, Avg Loss: 1.497131
+Client 0 completed training, Avg Loss: 1.473396
+Client 13 completed training, Avg Loss: 1.512607
+Process 1: client_update has completed
+Client 4 completed training, Avg Loss: 1.571713
+Process 0: client_update has completed
+Client 13 completed training, Avg Loss: 1.600601
+Process 2: client_update has completed
+Client 0 completed training, Avg Loss: 1.547902
+Client 0 completed training, Avg Loss: 1.647139
+Client 13 completed training, Avg Loss: 1.598321
+Process 3: client_update has completed
+Client 13 completed training, Avg Loss: 1.641298
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 100
+
+Process 3: Communication Round 100
+
+Process 2: Communication Round 100
+
+Process 4: Communication Round 100
+	Loss: 3.0290   Accuracy: 19.95%
+
+Process 0: Communication Round 100
+Client 10 completed training, Avg Loss: 1.410645
+Client 8 completed training, Avg Loss: 1.386494
+Client 19 completed training, Avg Loss: 1.473595
+Process 0: client_update has completed
+Client 12 completed training, Avg Loss: 1.557300
+Process 1: client_update has completed
+Client 10 completed training, Avg Loss: 1.613390
+Client 12 completed training, Avg Loss: 1.556479
+Process 2: client_update has completed
+Client 10 completed training, Avg Loss: 1.640283
+Client 10 completed training, Avg Loss: 1.656120
+Client 12 completed training, Avg Loss: 1.620944
+Process 3: client_update has completed
+Client 12 completed training, Avg Loss: 1.640513
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: Execution has completed
+Process 3: Execution has completed
+Process 2: Execution has completed
+Process 4: Execution has completed
+	Loss: 2.0154   Accuracy: 28.68%
+Plots saved successfully
+Process 0: Execution has completed

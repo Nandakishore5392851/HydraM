@@ -1,0 +1,9 @@
+{
+ "lr_fl": 0.1,
+ "lr_sfl": 0.03,
+ "best_agg": "M0.5",
+ "best_head": 2,
+ "best_method": "combo",
+ "best_method_args": "--hydra_groups 5 --hydra_head_units 2 --client_agg FedAvgM --server_lr 1.0 --server_momentum 0.5",
+ "best_method_is_cycle": false
+}

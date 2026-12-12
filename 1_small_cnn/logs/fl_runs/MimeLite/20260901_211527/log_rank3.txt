@@ -1,0 +1,604 @@
+2026-09-01 21:15:27,307:INFO: Process 3 is initializing the server
+2026-09-01 21:15:27,588:INFO: Process 3: Server is successfully initialized
+2026-09-01 21:15:29,935:INFO: Process 3: Clients are successfully initialized
+2026-09-01 21:15:29,935:INFO: 
+Process 3: Communication Round 1
+2026-09-01 21:15:37,115:INFO: Client 0 completed training, Avg Loss: 2.116813
+2026-09-01 21:15:43,236:INFO: Client 17 completed training, Avg Loss: 2.125543
+2026-09-01 21:15:43,237:INFO: Process 3: client_update has completed
+2026-09-01 21:15:43,582:INFO: Process 3: server_update has completed
+2026-09-01 21:15:44,967:INFO: 
+Process 3: Communication Round 2
+2026-09-01 21:15:55,460:INFO: Client 16 completed training, Avg Loss: 3.291822
+2026-09-01 21:16:02,028:INFO: Client 19 completed training, Avg Loss: 3.286758
+2026-09-01 21:16:02,028:INFO: Process 3: client_update has completed
+2026-09-01 21:16:02,085:INFO: Process 3: server_update has completed
+2026-09-01 21:16:03,428:INFO: 
+Process 3: Communication Round 3
+2026-09-01 21:16:13,396:INFO: Client 7 completed training, Avg Loss: 4.345892
+2026-09-01 21:16:19,592:INFO: Client 10 completed training, Avg Loss: 4.313830
+2026-09-01 21:16:19,593:INFO: Process 3: client_update has completed
+2026-09-01 21:16:19,617:INFO: Process 3: server_update has completed
+2026-09-01 21:16:21,036:INFO: 
+Process 3: Communication Round 4
+2026-09-01 21:16:28,908:INFO: Client 0 completed training, Avg Loss: 3.200480
+2026-09-01 21:16:35,355:INFO: Client 18 completed training, Avg Loss: 3.173115
+2026-09-01 21:16:35,356:INFO: Process 3: client_update has completed
+2026-09-01 21:16:35,675:INFO: Process 3: server_update has completed
+2026-09-01 21:16:37,027:INFO: 
+Process 3: Communication Round 5
+2026-09-01 21:16:43,338:INFO: Client 2 completed training, Avg Loss: 3.485869
+2026-09-01 21:16:49,457:INFO: Client 5 completed training, Avg Loss: 3.501831
+2026-09-01 21:16:49,457:INFO: Process 3: client_update has completed
+2026-09-01 21:16:49,782:INFO: Process 3: server_update has completed
+2026-09-01 21:16:51,139:INFO: 
+Process 3: Communication Round 6
+2026-09-01 21:16:57,519:INFO: Client 1 completed training, Avg Loss: 2.613767
+2026-09-01 21:17:01,925:INFO: Client 3 completed training, Avg Loss: 2.649584
+2026-09-01 21:17:01,925:INFO: Process 3: client_update has completed
+2026-09-01 21:17:02,494:INFO: Process 3: server_update has completed
+2026-09-01 21:17:03,828:INFO: 
+Process 3: Communication Round 7
+2026-09-01 21:17:13,845:INFO: Client 10 completed training, Avg Loss: 2.470524
+2026-09-01 21:17:20,001:INFO: Client 13 completed training, Avg Loss: 2.488274
+2026-09-01 21:17:20,001:INFO: Process 3: client_update has completed
+2026-09-01 21:17:20,028:INFO: Process 3: server_update has completed
+2026-09-01 21:17:21,381:INFO: 
+Process 3: Communication Round 8
+2026-09-01 21:17:31,896:INFO: Client 17 completed training, Avg Loss: 2.111696
+2026-09-01 21:17:38,511:INFO: Client 18 completed training, Avg Loss: 2.141638
+2026-09-01 21:17:38,511:INFO: Process 3: client_update has completed
+2026-09-01 21:17:38,538:INFO: Process 3: server_update has completed
+2026-09-01 21:17:39,886:INFO: 
+Process 3: Communication Round 9
+2026-09-01 21:17:49,908:INFO: Client 11 completed training, Avg Loss: 1.995710
+2026-09-01 21:17:55,930:INFO: Client 17 completed training, Avg Loss: 2.002647
+2026-09-01 21:17:55,930:INFO: Process 3: client_update has completed
+2026-09-01 21:17:55,954:INFO: Process 3: server_update has completed
+2026-09-01 21:17:57,291:INFO: 
+Process 3: Communication Round 10
+2026-09-01 21:18:04,602:INFO: Client 4 completed training, Avg Loss: 1.986274
+2026-09-01 21:18:10,713:INFO: Client 9 completed training, Avg Loss: 2.005829
+2026-09-01 21:18:10,714:INFO: Process 3: client_update has completed
+2026-09-01 21:18:11,038:INFO: Process 3: server_update has completed
+2026-09-01 21:18:12,412:INFO: 
+Process 3: Communication Round 11
+2026-09-01 21:18:19,661:INFO: Client 2 completed training, Avg Loss: 1.973320
+2026-09-01 21:18:25,772:INFO: Client 6 completed training, Avg Loss: 1.987958
+2026-09-01 21:18:25,772:INFO: Process 3: client_update has completed
+2026-09-01 21:18:26,094:INFO: Process 3: server_update has completed
+2026-09-01 21:18:27,432:INFO: 
+Process 3: Communication Round 12
+2026-09-01 21:18:34,765:INFO: Client 3 completed training, Avg Loss: 1.980037
+2026-09-01 21:18:40,624:INFO: Client 14 completed training, Avg Loss: 1.938724
+2026-09-01 21:18:40,624:INFO: Process 3: client_update has completed
+2026-09-01 21:18:40,971:INFO: Process 3: server_update has completed
+2026-09-01 21:18:42,306:INFO: 
+Process 3: Communication Round 13
+2026-09-01 21:18:52,346:INFO: Client 8 completed training, Avg Loss: 1.972868
+2026-09-01 21:18:58,453:INFO: Client 9 completed training, Avg Loss: 1.948677
+2026-09-01 21:18:58,453:INFO: Process 3: client_update has completed
+2026-09-01 21:18:58,512:INFO: Process 3: server_update has completed
+2026-09-01 21:18:59,862:INFO: 
+Process 3: Communication Round 14
+2026-09-01 21:19:09,037:INFO: Client 5 completed training, Avg Loss: 1.983804
+2026-09-01 21:19:15,197:INFO: Client 11 completed training, Avg Loss: 1.924199
+2026-09-01 21:19:15,197:INFO: Process 3: client_update has completed
+2026-09-01 21:19:15,222:INFO: Process 3: server_update has completed
+2026-09-01 21:19:16,565:INFO: 
+Process 3: Communication Round 15
+2026-09-01 21:19:26,540:INFO: Client 14 completed training, Avg Loss: 1.893472
+2026-09-01 21:19:32,359:INFO: Client 16 completed training, Avg Loss: 1.905002
+2026-09-01 21:19:32,359:INFO: Process 3: client_update has completed
+2026-09-01 21:19:32,450:INFO: Process 3: server_update has completed
+2026-09-01 21:19:33,854:INFO: 
+Process 3: Communication Round 16
+2026-09-01 21:19:43,874:INFO: Client 6 completed training, Avg Loss: 1.920586
+2026-09-01 21:19:49,973:INFO: Client 11 completed training, Avg Loss: 1.868507
+2026-09-01 21:19:49,973:INFO: Process 3: client_update has completed
+2026-09-01 21:19:50,029:INFO: Process 3: server_update has completed
+2026-09-01 21:19:51,397:INFO: 
+Process 3: Communication Round 17
+2026-09-01 21:20:01,367:INFO: Client 7 completed training, Avg Loss: 1.976739
+2026-09-01 21:20:07,474:INFO: Client 14 completed training, Avg Loss: 1.907377
+2026-09-01 21:20:07,474:INFO: Process 3: client_update has completed
+2026-09-01 21:20:07,531:INFO: Process 3: server_update has completed
+2026-09-01 21:20:08,914:INFO: 
+Process 3: Communication Round 18
+2026-09-01 21:20:16,281:INFO: Client 3 completed training, Avg Loss: 1.940182
+2026-09-01 21:20:22,460:INFO: Client 7 completed training, Avg Loss: 1.948166
+2026-09-01 21:20:22,460:INFO: Process 3: client_update has completed
+2026-09-01 21:20:22,702:INFO: Process 3: server_update has completed
+2026-09-01 21:20:24,024:INFO: 
+Process 3: Communication Round 19
+2026-09-01 21:20:34,089:INFO: Client 7 completed training, Avg Loss: 1.985491
+2026-09-01 21:20:40,247:INFO: Client 8 completed training, Avg Loss: 1.945826
+2026-09-01 21:20:40,247:INFO: Process 3: client_update has completed
+2026-09-01 21:20:40,274:INFO: Process 3: server_update has completed
+2026-09-01 21:20:41,625:INFO: 
+Process 3: Communication Round 20
+2026-09-01 21:20:48,928:INFO: Client 4 completed training, Avg Loss: 2.103886
+2026-09-01 21:20:55,035:INFO: Client 17 completed training, Avg Loss: 2.088266
+2026-09-01 21:20:55,035:INFO: Process 3: client_update has completed
+2026-09-01 21:20:55,353:INFO: Process 3: server_update has completed
+2026-09-01 21:20:56,733:INFO: 
+Process 3: Communication Round 21
+2026-09-01 21:21:06,728:INFO: Client 13 completed training, Avg Loss: 1.953849
+2026-09-01 21:21:12,883:INFO: Client 14 completed training, Avg Loss: 1.927541
+2026-09-01 21:21:12,883:INFO: Process 3: client_update has completed
+2026-09-01 21:21:12,910:INFO: Process 3: server_update has completed
+2026-09-01 21:21:14,272:INFO: 
+Process 3: Communication Round 22
+2026-09-01 21:21:22,130:INFO: Client 4 completed training, Avg Loss: 1.864905
+2026-09-01 21:21:28,622:INFO: Client 19 completed training, Avg Loss: 1.847475
+2026-09-01 21:21:28,622:INFO: Process 3: client_update has completed
+2026-09-01 21:21:28,950:INFO: Process 3: server_update has completed
+2026-09-01 21:21:30,340:INFO: 
+Process 3: Communication Round 23
+2026-09-01 21:21:37,635:INFO: Client 2 completed training, Avg Loss: 1.881446
+2026-09-01 21:21:43,744:INFO: Client 13 completed training, Avg Loss: 1.892280
+2026-09-01 21:21:43,745:INFO: Process 3: client_update has completed
+2026-09-01 21:21:44,019:INFO: Process 3: server_update has completed
+2026-09-01 21:21:45,383:INFO: 
+Process 3: Communication Round 24
+2026-09-01 21:21:52,748:INFO: Client 3 completed training, Avg Loss: 1.939130
+2026-09-01 21:21:58,863:INFO: Client 14 completed training, Avg Loss: 1.892579
+2026-09-01 21:21:58,863:INFO: Process 3: client_update has completed
+2026-09-01 21:21:59,179:INFO: Process 3: server_update has completed
+2026-09-01 21:22:00,546:INFO: 
+Process 3: Communication Round 25
+2026-09-01 21:22:11,094:INFO: Client 15 completed training, Avg Loss: 1.950638
+2026-09-01 21:22:17,637:INFO: Client 18 completed training, Avg Loss: 1.943025
+2026-09-01 21:22:17,637:INFO: Process 3: client_update has completed
+2026-09-01 21:22:17,693:INFO: Process 3: server_update has completed
+2026-09-01 21:22:19,039:INFO: 
+Process 3: Communication Round 26
+2026-09-01 21:22:28,143:INFO: Client 5 completed training, Avg Loss: 1.902758
+2026-09-01 21:22:34,083:INFO: Client 7 completed training, Avg Loss: 1.930150
+2026-09-01 21:22:34,083:INFO: Process 3: client_update has completed
+2026-09-01 21:22:34,159:INFO: Process 3: server_update has completed
+2026-09-01 21:22:35,477:INFO: 
+Process 3: Communication Round 27
+2026-09-01 21:22:44,608:INFO: Client 5 completed training, Avg Loss: 1.884500
+2026-09-01 21:22:50,623:INFO: Client 10 completed training, Avg Loss: 1.844193
+2026-09-01 21:22:50,623:INFO: Process 3: client_update has completed
+2026-09-01 21:22:50,647:INFO: Process 3: server_update has completed
+2026-09-01 21:22:51,997:INFO: 
+Process 3: Communication Round 28
+2026-09-01 21:23:01,043:INFO: Client 5 completed training, Avg Loss: 1.837375
+2026-09-01 21:23:07,139:INFO: Client 6 completed training, Avg Loss: 1.815153
+2026-09-01 21:23:07,139:INFO: Process 3: client_update has completed
+2026-09-01 21:23:07,196:INFO: Process 3: server_update has completed
+2026-09-01 21:23:08,544:INFO: 
+Process 3: Communication Round 29
+2026-09-01 21:23:17,634:INFO: Client 5 completed training, Avg Loss: 1.818088
+2026-09-01 21:23:23,825:INFO: Client 12 completed training, Avg Loss: 1.796610
+2026-09-01 21:23:23,826:INFO: Process 3: client_update has completed
+2026-09-01 21:23:23,851:INFO: Process 3: server_update has completed
+2026-09-01 21:23:25,195:INFO: 
+Process 3: Communication Round 30
+2026-09-01 21:23:35,708:INFO: Client 14 completed training, Avg Loss: 1.873249
+2026-09-01 21:23:42,109:INFO: Client 19 completed training, Avg Loss: 1.902491
+2026-09-01 21:23:42,110:INFO: Process 3: client_update has completed
+2026-09-01 21:23:42,185:INFO: Process 3: server_update has completed
+2026-09-01 21:23:43,539:INFO: 
+Process 3: Communication Round 31
+2026-09-01 21:23:50,865:INFO: Client 1 completed training, Avg Loss: 1.807662
+2026-09-01 21:23:56,963:INFO: Client 6 completed training, Avg Loss: 1.848976
+2026-09-01 21:23:56,963:INFO: Process 3: client_update has completed
+2026-09-01 21:23:57,275:INFO: Process 3: server_update has completed
+2026-09-01 21:23:58,630:INFO: 
+Process 3: Communication Round 32
+2026-09-01 21:24:09,136:INFO: Client 12 completed training, Avg Loss: 1.790088
+2026-09-01 21:24:15,751:INFO: Client 19 completed training, Avg Loss: 1.741286
+2026-09-01 21:24:15,752:INFO: Process 3: client_update has completed
+2026-09-01 21:24:15,778:INFO: Process 3: server_update has completed
+2026-09-01 21:24:17,166:INFO: 
+Process 3: Communication Round 33
+2026-09-01 21:24:27,120:INFO: Client 14 completed training, Avg Loss: 1.740886
+2026-09-01 21:24:33,012:INFO: Client 16 completed training, Avg Loss: 1.763998
+2026-09-01 21:24:33,012:INFO: Process 3: client_update has completed
+2026-09-01 21:24:33,036:INFO: Process 3: server_update has completed
+2026-09-01 21:24:34,413:INFO: 
+Process 3: Communication Round 34
+2026-09-01 21:24:44,388:INFO: Client 10 completed training, Avg Loss: 1.802446
+2026-09-01 21:24:50,579:INFO: Client 14 completed training, Avg Loss: 1.774975
+2026-09-01 21:24:50,579:INFO: Process 3: client_update has completed
+2026-09-01 21:24:50,604:INFO: Process 3: server_update has completed
+2026-09-01 21:24:51,946:INFO: 
+Process 3: Communication Round 35
+2026-09-01 21:25:02,486:INFO: Client 10 completed training, Avg Loss: 1.795083
+2026-09-01 21:25:09,089:INFO: Client 19 completed training, Avg Loss: 1.762805
+2026-09-01 21:25:09,089:INFO: Process 3: client_update has completed
+2026-09-01 21:25:09,116:INFO: Process 3: server_update has completed
+2026-09-01 21:25:10,485:INFO: 
+Process 3: Communication Round 36
+2026-09-01 21:25:20,508:INFO: Client 8 completed training, Avg Loss: 1.835283
+2026-09-01 21:25:26,616:INFO: Client 10 completed training, Avg Loss: 1.794716
+2026-09-01 21:25:26,616:INFO: Process 3: client_update has completed
+2026-09-01 21:25:26,673:INFO: Process 3: server_update has completed
+2026-09-01 21:25:28,043:INFO: 
+Process 3: Communication Round 37
+2026-09-01 21:25:38,035:INFO: Client 7 completed training, Avg Loss: 1.796259
+2026-09-01 21:25:44,134:INFO: Client 11 completed training, Avg Loss: 1.703871
+2026-09-01 21:25:44,134:INFO: Process 3: client_update has completed
+2026-09-01 21:25:44,191:INFO: Process 3: server_update has completed
+2026-09-01 21:25:45,576:INFO: 
+Process 3: Communication Round 38
+2026-09-01 21:25:52,874:INFO: Client 2 completed training, Avg Loss: 1.877246
+2026-09-01 21:25:58,982:INFO: Client 12 completed training, Avg Loss: 1.862816
+2026-09-01 21:25:58,982:INFO: Process 3: client_update has completed
+2026-09-01 21:25:59,307:INFO: Process 3: server_update has completed
+2026-09-01 21:26:00,664:INFO: 
+Process 3: Communication Round 39
+2026-09-01 21:26:08,039:INFO: Client 3 completed training, Avg Loss: 1.819036
+2026-09-01 21:26:14,145:INFO: Client 13 completed training, Avg Loss: 1.812510
+2026-09-01 21:26:14,145:INFO: Process 3: client_update has completed
+2026-09-01 21:26:14,463:INFO: Process 3: server_update has completed
+2026-09-01 21:26:15,836:INFO: 
+Process 3: Communication Round 40
+2026-09-01 21:26:23,195:INFO: Client 3 completed training, Avg Loss: 1.832983
+2026-09-01 21:26:29,303:INFO: Client 15 completed training, Avg Loss: 1.800938
+2026-09-01 21:26:29,303:INFO: Process 3: client_update has completed
+2026-09-01 21:26:29,619:INFO: Process 3: server_update has completed
+2026-09-01 21:26:30,969:INFO: 
+Process 3: Communication Round 41
+2026-09-01 21:26:41,023:INFO: Client 11 completed training, Avg Loss: 1.707744
+2026-09-01 21:26:46,942:INFO: Client 14 completed training, Avg Loss: 1.733201
+2026-09-01 21:26:46,942:INFO: Process 3: client_update has completed
+2026-09-01 21:26:47,015:INFO: Process 3: server_update has completed
+2026-09-01 21:26:48,396:INFO: 
+Process 3: Communication Round 42
+2026-09-01 21:26:58,473:INFO: Client 9 completed training, Avg Loss: 1.684637
+2026-09-01 21:27:04,655:INFO: Client 12 completed training, Avg Loss: 1.704163
+2026-09-01 21:27:04,655:INFO: Process 3: client_update has completed
+2026-09-01 21:27:04,680:INFO: Process 3: server_update has completed
+2026-09-01 21:27:06,054:INFO: 
+Process 3: Communication Round 43
+2026-09-01 21:27:13,345:INFO: Client 4 completed training, Avg Loss: 1.666562
+2026-09-01 21:27:19,448:INFO: Client 9 completed training, Avg Loss: 1.659756
+2026-09-01 21:27:19,448:INFO: Process 3: client_update has completed
+2026-09-01 21:27:19,768:INFO: Process 3: server_update has completed
+2026-09-01 21:27:21,107:INFO: 
+Process 3: Communication Round 44
+2026-09-01 21:27:31,180:INFO: Client 12 completed training, Avg Loss: 1.729099
+2026-09-01 21:27:37,343:INFO: Client 15 completed training, Avg Loss: 1.692566
+2026-09-01 21:27:37,343:INFO: Process 3: client_update has completed
+2026-09-01 21:27:37,370:INFO: Process 3: server_update has completed
+2026-09-01 21:27:38,722:INFO: 
+Process 3: Communication Round 45
+2026-09-01 21:27:46,062:INFO: Client 0 completed training, Avg Loss: 1.653582
+2026-09-01 21:27:52,215:INFO: Client 12 completed training, Avg Loss: 1.718318
+2026-09-01 21:27:52,215:INFO: Process 3: client_update has completed
+2026-09-01 21:27:52,487:INFO: Process 3: server_update has completed
+2026-09-01 21:27:53,859:INFO: 
+Process 3: Communication Round 46
+2026-09-01 21:28:01,204:INFO: Client 3 completed training, Avg Loss: 1.793902
+2026-09-01 21:28:07,295:INFO: Client 7 completed training, Avg Loss: 1.832993
+2026-09-01 21:28:07,295:INFO: Process 3: client_update has completed
+2026-09-01 21:28:07,613:INFO: Process 3: server_update has completed
+2026-09-01 21:28:08,961:INFO: 
+Process 3: Communication Round 47
+2026-09-01 21:28:19,503:INFO: Client 11 completed training, Avg Loss: 1.721746
+2026-09-01 21:28:26,121:INFO: Client 18 completed training, Avg Loss: 1.757544
+2026-09-01 21:28:26,121:INFO: Process 3: client_update has completed
+2026-09-01 21:28:26,150:INFO: Process 3: server_update has completed
+2026-09-01 21:28:27,736:INFO: 
+Process 3: Communication Round 48
+2026-09-01 21:28:37,760:INFO: Client 7 completed training, Avg Loss: 1.766238
+2026-09-01 21:28:43,924:INFO: Client 16 completed training, Avg Loss: 1.717234
+2026-09-01 21:28:43,925:INFO: Process 3: client_update has completed
+2026-09-01 21:28:43,949:INFO: Process 3: server_update has completed
+2026-09-01 21:28:45,369:INFO: 
+Process 3: Communication Round 49
+2026-09-01 21:28:52,638:INFO: Client 4 completed training, Avg Loss: 1.729639
+2026-09-01 21:28:58,749:INFO: Client 7 completed training, Avg Loss: 1.771215
+2026-09-01 21:28:58,749:INFO: Process 3: client_update has completed
+2026-09-01 21:28:59,064:INFO: Process 3: server_update has completed
+2026-09-01 21:29:00,397:INFO: 
+Process 3: Communication Round 50
+2026-09-01 21:29:07,682:INFO: Client 2 completed training, Avg Loss: 1.772482
+2026-09-01 21:29:13,784:INFO: Client 6 completed training, Avg Loss: 1.751375
+2026-09-01 21:29:13,784:INFO: Process 3: client_update has completed
+2026-09-01 21:29:14,106:INFO: Process 3: server_update has completed
+2026-09-01 21:29:15,486:INFO: 
+Process 3: Communication Round 51
+2026-09-01 21:29:22,891:INFO: Client 0 completed training, Avg Loss: 1.665021
+2026-09-01 21:29:28,995:INFO: Client 9 completed training, Avg Loss: 1.685205
+2026-09-01 21:29:28,995:INFO: Process 3: client_update has completed
+2026-09-01 21:29:29,249:INFO: Process 3: server_update has completed
+2026-09-01 21:29:30,570:INFO: 
+Process 3: Communication Round 52
+2026-09-01 21:29:40,634:INFO: Client 6 completed training, Avg Loss: 1.696932
+2026-09-01 21:29:46,805:INFO: Client 17 completed training, Avg Loss: 1.679174
+2026-09-01 21:29:46,805:INFO: Process 3: client_update has completed
+2026-09-01 21:29:46,830:INFO: Process 3: server_update has completed
+2026-09-01 21:29:48,182:INFO: 
+Process 3: Communication Round 53
+2026-09-01 21:29:58,255:INFO: Client 9 completed training, Avg Loss: 1.716337
+2026-09-01 21:30:04,418:INFO: Client 11 completed training, Avg Loss: 1.684900
+2026-09-01 21:30:04,418:INFO: Process 3: client_update has completed
+2026-09-01 21:30:04,445:INFO: Process 3: server_update has completed
+2026-09-01 21:30:05,826:INFO: 
+Process 3: Communication Round 54
+2026-09-01 21:30:15,858:INFO: Client 11 completed training, Avg Loss: 1.679153
+2026-09-01 21:30:22,006:INFO: Client 13 completed training, Avg Loss: 1.731179
+2026-09-01 21:30:22,006:INFO: Process 3: client_update has completed
+2026-09-01 21:30:22,031:INFO: Process 3: server_update has completed
+2026-09-01 21:30:23,413:INFO: 
+Process 3: Communication Round 55
+2026-09-01 21:30:33,507:INFO: Client 9 completed training, Avg Loss: 1.749635
+2026-09-01 21:30:39,448:INFO: Client 17 completed training, Avg Loss: 1.751901
+2026-09-01 21:30:39,448:INFO: Process 3: client_update has completed
+2026-09-01 21:30:39,522:INFO: Process 3: server_update has completed
+2026-09-01 21:30:40,838:INFO: 
+Process 3: Communication Round 56
+2026-09-01 21:30:51,339:INFO: Client 14 completed training, Avg Loss: 1.682209
+2026-09-01 21:30:57,939:INFO: Client 19 completed training, Avg Loss: 1.671075
+2026-09-01 21:30:57,939:INFO: Process 3: client_update has completed
+2026-09-01 21:30:57,964:INFO: Process 3: server_update has completed
+2026-09-01 21:30:59,332:INFO: 
+Process 3: Communication Round 57
+2026-09-01 21:31:09,355:INFO: Client 10 completed training, Avg Loss: 1.742683
+2026-09-01 21:31:15,311:INFO: Client 15 completed training, Avg Loss: 1.705445
+2026-09-01 21:31:15,312:INFO: Process 3: client_update has completed
+2026-09-01 21:31:15,336:INFO: Process 3: server_update has completed
+2026-09-01 21:31:16,650:INFO: 
+Process 3: Communication Round 58
+2026-09-01 21:31:26,696:INFO: Client 11 completed training, Avg Loss: 1.621906
+2026-09-01 21:31:32,862:INFO: Client 14 completed training, Avg Loss: 1.645018
+2026-09-01 21:31:32,862:INFO: Process 3: client_update has completed
+2026-09-01 21:31:32,887:INFO: Process 3: server_update has completed
+2026-09-01 21:31:34,235:INFO: 
+Process 3: Communication Round 59
+2026-09-01 21:31:43,292:INFO: Client 5 completed training, Avg Loss: 1.714385
+2026-09-01 21:31:49,226:INFO: Client 6 completed training, Avg Loss: 1.693192
+2026-09-01 21:31:49,226:INFO: Process 3: client_update has completed
+2026-09-01 21:31:49,301:INFO: Process 3: server_update has completed
+2026-09-01 21:31:50,696:INFO: 
+Process 3: Communication Round 60
+2026-09-01 21:31:58,043:INFO: Client 4 completed training, Avg Loss: 1.636388
+2026-09-01 21:32:04,148:INFO: Client 8 completed training, Avg Loss: 1.669221
+2026-09-01 21:32:04,148:INFO: Process 3: client_update has completed
+2026-09-01 21:32:04,465:INFO: Process 3: server_update has completed
+2026-09-01 21:32:05,811:INFO: 
+Process 3: Communication Round 61
+2026-09-01 21:32:13,152:INFO: Client 3 completed training, Avg Loss: 1.660800
+2026-09-01 21:32:19,308:INFO: Client 6 completed training, Avg Loss: 1.654540
+2026-09-01 21:32:19,308:INFO: Process 3: client_update has completed
+2026-09-01 21:32:19,573:INFO: Process 3: server_update has completed
+2026-09-01 21:32:20,992:INFO: 
+Process 3: Communication Round 62
+2026-09-01 21:32:30,929:INFO: Client 6 completed training, Avg Loss: 1.637867
+2026-09-01 21:32:37,087:INFO: Client 10 completed training, Avg Loss: 1.635342
+2026-09-01 21:32:37,087:INFO: Process 3: client_update has completed
+2026-09-01 21:32:37,113:INFO: Process 3: server_update has completed
+2026-09-01 21:32:38,461:INFO: 
+Process 3: Communication Round 63
+2026-09-01 21:32:48,503:INFO: Client 9 completed training, Avg Loss: 1.649561
+2026-09-01 21:32:54,663:INFO: Client 13 completed training, Avg Loss: 1.666481
+2026-09-01 21:32:54,663:INFO: Process 3: client_update has completed
+2026-09-01 21:32:54,690:INFO: Process 3: server_update has completed
+2026-09-01 21:32:56,036:INFO: 
+Process 3: Communication Round 64
+2026-09-01 21:33:06,065:INFO: Client 9 completed training, Avg Loss: 1.609548
+2026-09-01 21:33:12,163:INFO: Client 11 completed training, Avg Loss: 1.576134
+2026-09-01 21:33:12,163:INFO: Process 3: client_update has completed
+2026-09-01 21:33:12,219:INFO: Process 3: server_update has completed
+2026-09-01 21:33:13,598:INFO: 
+Process 3: Communication Round 65
+2026-09-01 21:33:24,185:INFO: Client 8 completed training, Avg Loss: 1.761599
+2026-09-01 21:33:30,747:INFO: Client 19 completed training, Avg Loss: 1.699519
+2026-09-01 21:33:30,747:INFO: Process 3: client_update has completed
+2026-09-01 21:33:30,772:INFO: Process 3: server_update has completed
+2026-09-01 21:33:32,163:INFO: 
+Process 3: Communication Round 66
+2026-09-01 21:33:42,202:INFO: Client 7 completed training, Avg Loss: 1.706282
+2026-09-01 21:33:48,306:INFO: Client 8 completed training, Avg Loss: 1.679468
+2026-09-01 21:33:48,306:INFO: Process 3: client_update has completed
+2026-09-01 21:33:48,364:INFO: Process 3: server_update has completed
+2026-09-01 21:33:49,771:INFO: 
+Process 3: Communication Round 67
+2026-09-01 21:33:59,812:INFO: Client 6 completed training, Avg Loss: 1.654083
+2026-09-01 21:34:05,976:INFO: Client 17 completed training, Avg Loss: 1.623974
+2026-09-01 21:34:05,976:INFO: Process 3: client_update has completed
+2026-09-01 21:34:06,001:INFO: Process 3: server_update has completed
+2026-09-01 21:34:07,359:INFO: 
+Process 3: Communication Round 68
+2026-09-01 21:34:17,386:INFO: Client 7 completed training, Avg Loss: 1.702088
+2026-09-01 21:34:23,476:INFO: Client 12 completed training, Avg Loss: 1.673348
+2026-09-01 21:34:23,476:INFO: Process 3: client_update has completed
+2026-09-01 21:34:23,534:INFO: Process 3: server_update has completed
+2026-09-01 21:34:24,893:INFO: 
+Process 3: Communication Round 69
+2026-09-01 21:34:34,970:INFO: Client 12 completed training, Avg Loss: 1.687553
+2026-09-01 21:34:41,130:INFO: Client 17 completed training, Avg Loss: 1.681681
+2026-09-01 21:34:41,130:INFO: Process 3: client_update has completed
+2026-09-01 21:34:41,155:INFO: Process 3: server_update has completed
+2026-09-01 21:34:42,452:INFO: 
+Process 3: Communication Round 70
+2026-09-01 21:34:51,607:INFO: Client 5 completed training, Avg Loss: 1.683468
+2026-09-01 21:34:57,766:INFO: Client 17 completed training, Avg Loss: 1.637845
+2026-09-01 21:34:57,766:INFO: Process 3: client_update has completed
+2026-09-01 21:34:57,791:INFO: Process 3: server_update has completed
+2026-09-01 21:34:59,178:INFO: 
+Process 3: Communication Round 71
+2026-09-01 21:35:09,641:INFO: Client 6 completed training, Avg Loss: 1.698253
+2026-09-01 21:35:16,203:INFO: Client 19 completed training, Avg Loss: 1.660425
+2026-09-01 21:35:16,203:INFO: Process 3: client_update has completed
+2026-09-01 21:35:16,267:INFO: Process 3: server_update has completed
+2026-09-01 21:35:17,685:INFO: 
+Process 3: Communication Round 72
+2026-09-01 21:35:24,893:INFO: Client 2 completed training, Avg Loss: 1.601653
+2026-09-01 21:35:30,986:INFO: Client 10 completed training, Avg Loss: 1.606649
+2026-09-01 21:35:30,986:INFO: Process 3: client_update has completed
+2026-09-01 21:35:31,302:INFO: Process 3: server_update has completed
+2026-09-01 21:35:32,646:INFO: 
+Process 3: Communication Round 73
+2026-09-01 21:35:42,740:INFO: Client 8 completed training, Avg Loss: 1.623624
+2026-09-01 21:35:48,806:INFO: Client 11 completed training, Avg Loss: 1.532150
+2026-09-01 21:35:48,806:INFO: Process 3: client_update has completed
+2026-09-01 21:35:48,830:INFO: Process 3: server_update has completed
+2026-09-01 21:35:50,170:INFO: 
+Process 3: Communication Round 74
+2026-09-01 21:36:00,243:INFO: Client 9 completed training, Avg Loss: 1.585456
+2026-09-01 21:36:06,406:INFO: Client 17 completed training, Avg Loss: 1.585559
+2026-09-01 21:36:06,406:INFO: Process 3: client_update has completed
+2026-09-01 21:36:06,431:INFO: Process 3: server_update has completed
+2026-09-01 21:36:07,826:INFO: 
+Process 3: Communication Round 75
+2026-09-01 21:36:15,148:INFO: Client 0 completed training, Avg Loss: 1.614725
+2026-09-01 21:36:20,923:INFO: Client 8 completed training, Avg Loss: 1.710868
+2026-09-01 21:36:20,924:INFO: Process 3: client_update has completed
+2026-09-01 21:36:21,290:INFO: Process 3: server_update has completed
+2026-09-01 21:36:22,639:INFO: 
+Process 3: Communication Round 76
+2026-09-01 21:36:30,046:INFO: Client 3 completed training, Avg Loss: 1.669471
+2026-09-01 21:36:36,149:INFO: Client 12 completed training, Avg Loss: 1.675990
+2026-09-01 21:36:36,149:INFO: Process 3: client_update has completed
+2026-09-01 21:36:36,467:INFO: Process 3: server_update has completed
+2026-09-01 21:36:37,888:INFO: 
+Process 3: Communication Round 77
+2026-09-01 21:36:45,241:INFO: Client 3 completed training, Avg Loss: 1.632336
+2026-09-01 21:36:51,356:INFO: Client 7 completed training, Avg Loss: 1.661374
+2026-09-01 21:36:51,356:INFO: Process 3: client_update has completed
+2026-09-01 21:36:51,673:INFO: Process 3: server_update has completed
+2026-09-01 21:36:53,063:INFO: 
+Process 3: Communication Round 78
+2026-09-01 21:37:02,212:INFO: Client 5 completed training, Avg Loss: 1.671700
+2026-09-01 21:37:08,385:INFO: Client 11 completed training, Avg Loss: 1.603918
+2026-09-01 21:37:08,385:INFO: Process 3: client_update has completed
+2026-09-01 21:37:08,409:INFO: Process 3: server_update has completed
+2026-09-01 21:37:09,778:INFO: 
+Process 3: Communication Round 79
+2026-09-01 21:37:17,044:INFO: Client 2 completed training, Avg Loss: 1.641214
+2026-09-01 21:37:23,155:INFO: Client 10 completed training, Avg Loss: 1.636309
+2026-09-01 21:37:23,155:INFO: Process 3: client_update has completed
+2026-09-01 21:37:23,475:INFO: Process 3: server_update has completed
+2026-09-01 21:37:24,846:INFO: 
+Process 3: Communication Round 80
+2026-09-01 21:37:34,845:INFO: Client 8 completed training, Avg Loss: 1.660944
+2026-09-01 21:37:41,034:INFO: Client 13 completed training, Avg Loss: 1.620570
+2026-09-01 21:37:41,034:INFO: Process 3: client_update has completed
+2026-09-01 21:37:41,059:INFO: Process 3: server_update has completed
+2026-09-01 21:37:42,419:INFO: 
+Process 3: Communication Round 81
+2026-09-01 21:37:52,407:INFO: Client 9 completed training, Avg Loss: 1.622205
+2026-09-01 21:37:58,507:INFO: Client 10 completed training, Avg Loss: 1.638943
+2026-09-01 21:37:58,507:INFO: Process 3: client_update has completed
+2026-09-01 21:37:58,564:INFO: Process 3: server_update has completed
+2026-09-01 21:37:59,943:INFO: 
+Process 3: Communication Round 82
+2026-09-01 21:38:09,977:INFO: Client 9 completed training, Avg Loss: 1.565261
+2026-09-01 21:38:16,152:INFO: Client 16 completed training, Avg Loss: 1.579800
+2026-09-01 21:38:16,152:INFO: Process 3: client_update has completed
+2026-09-01 21:38:16,179:INFO: Process 3: server_update has completed
+2026-09-01 21:38:17,543:INFO: 
+Process 3: Communication Round 83
+2026-09-01 21:38:24,948:INFO: Client 3 completed training, Avg Loss: 1.582782
+2026-09-01 21:38:31,102:INFO: Client 15 completed training, Avg Loss: 1.518503
+2026-09-01 21:38:31,102:INFO: Process 3: client_update has completed
+2026-09-01 21:38:31,370:INFO: Process 3: server_update has completed
+2026-09-01 21:38:32,732:INFO: 
+Process 3: Communication Round 84
+2026-09-01 21:38:42,697:INFO: Client 6 completed training, Avg Loss: 1.553610
+2026-09-01 21:38:48,889:INFO: Client 14 completed training, Avg Loss: 1.513385
+2026-09-01 21:38:48,890:INFO: Process 3: client_update has completed
+2026-09-01 21:38:48,915:INFO: Process 3: server_update has completed
+2026-09-01 21:38:50,250:INFO: 
+Process 3: Communication Round 85
+2026-09-01 21:38:59,361:INFO: Client 5 completed training, Avg Loss: 1.595166
+2026-09-01 21:39:05,530:INFO: Client 16 completed training, Avg Loss: 1.551942
+2026-09-01 21:39:05,530:INFO: Process 3: client_update has completed
+2026-09-01 21:39:05,554:INFO: Process 3: server_update has completed
+2026-09-01 21:39:06,879:INFO: 
+Process 3: Communication Round 86
+2026-09-01 21:39:14,116:INFO: Client 2 completed training, Avg Loss: 1.669799
+2026-09-01 21:39:20,225:INFO: Client 13 completed training, Avg Loss: 1.628639
+2026-09-01 21:39:20,225:INFO: Process 3: client_update has completed
+2026-09-01 21:39:20,551:INFO: Process 3: server_update has completed
+2026-09-01 21:39:21,939:INFO: 
+Process 3: Communication Round 87
+2026-09-01 21:39:31,957:INFO: Client 6 completed training, Avg Loss: 1.576727
+2026-09-01 21:39:38,051:INFO: Client 15 completed training, Avg Loss: 1.515475
+2026-09-01 21:39:38,051:INFO: Process 3: client_update has completed
+2026-09-01 21:39:38,110:INFO: Process 3: server_update has completed
+2026-09-01 21:39:39,450:INFO: 
+Process 3: Communication Round 88
+2026-09-01 21:39:46,794:INFO: Client 0 completed training, Avg Loss: 1.465163
+2026-09-01 21:39:52,894:INFO: Client 15 completed training, Avg Loss: 1.492228
+2026-09-01 21:39:52,894:INFO: Process 3: client_update has completed
+2026-09-01 21:39:53,219:INFO: Process 3: server_update has completed
+2026-09-01 21:39:54,602:INFO: 
+Process 3: Communication Round 89
+2026-09-01 21:40:00,926:INFO: Client 2 completed training, Avg Loss: 1.554441
+2026-09-01 21:40:07,029:INFO: Client 5 completed training, Avg Loss: 1.594671
+2026-09-01 21:40:07,029:INFO: Process 3: client_update has completed
+2026-09-01 21:40:07,350:INFO: Process 3: server_update has completed
+2026-09-01 21:40:08,716:INFO: 
+Process 3: Communication Round 90
+2026-09-01 21:40:18,748:INFO: Client 10 completed training, Avg Loss: 1.541494
+2026-09-01 21:40:24,645:INFO: Client 12 completed training, Avg Loss: 1.540303
+2026-09-01 21:40:24,645:INFO: Process 3: client_update has completed
+2026-09-01 21:40:24,723:INFO: Process 3: server_update has completed
+2026-09-01 21:40:26,111:INFO: 
+Process 3: Communication Round 91
+2026-09-01 21:40:35,205:INFO: Client 5 completed training, Avg Loss: 1.586795
+2026-09-01 21:40:41,361:INFO: Client 6 completed training, Avg Loss: 1.564369
+2026-09-01 21:40:41,361:INFO: Process 3: client_update has completed
+2026-09-01 21:40:41,386:INFO: Process 3: server_update has completed
+2026-09-01 21:40:42,755:INFO: 
+Process 3: Communication Round 92
+2026-09-01 21:40:52,833:INFO: Client 11 completed training, Avg Loss: 1.511189
+2026-09-01 21:40:58,783:INFO: Client 15 completed training, Avg Loss: 1.536410
+2026-09-01 21:40:58,783:INFO: Process 3: client_update has completed
+2026-09-01 21:40:58,807:INFO: Process 3: server_update has completed
+2026-09-01 21:41:00,132:INFO: 
+Process 3: Communication Round 93
+2026-09-01 21:41:07,526:INFO: Client 1 completed training, Avg Loss: 1.574678
+2026-09-01 21:41:13,629:INFO: Client 9 completed training, Avg Loss: 1.580382
+2026-09-01 21:41:13,629:INFO: Process 3: client_update has completed
+2026-09-01 21:41:13,940:INFO: Process 3: server_update has completed
+2026-09-01 21:41:15,315:INFO: 
+Process 3: Communication Round 94
+2026-09-01 21:41:25,896:INFO: Client 9 completed training, Avg Loss: 1.567054
+2026-09-01 21:41:32,511:INFO: Client 19 completed training, Avg Loss: 1.530426
+2026-09-01 21:41:32,511:INFO: Process 3: client_update has completed
+2026-09-01 21:41:32,536:INFO: Process 3: server_update has completed
+2026-09-01 21:41:33,850:INFO: 
+Process 3: Communication Round 95
+2026-09-01 21:41:43,882:INFO: Client 7 completed training, Avg Loss: 1.744440
+2026-09-01 21:41:50,045:INFO: Client 16 completed training, Avg Loss: 1.676242
+2026-09-01 21:41:50,045:INFO: Process 3: client_update has completed
+2026-09-01 21:41:50,071:INFO: Process 3: server_update has completed
+2026-09-01 21:41:51,454:INFO: 
+Process 3: Communication Round 96
+2026-09-01 21:42:01,466:INFO: Client 6 completed training, Avg Loss: 1.585583
+2026-09-01 21:42:07,529:INFO: Client 15 completed training, Avg Loss: 1.539110
+2026-09-01 21:42:07,529:INFO: Process 3: client_update has completed
+2026-09-01 21:42:07,554:INFO: Process 3: server_update has completed
+2026-09-01 21:42:08,875:INFO: 
+Process 3: Communication Round 97
+2026-09-01 21:42:16,153:INFO: Client 2 completed training, Avg Loss: 1.560353
+2026-09-01 21:42:22,250:INFO: Client 12 completed training, Avg Loss: 1.557454
+2026-09-01 21:42:22,250:INFO: Process 3: client_update has completed
+2026-09-01 21:42:22,570:INFO: Process 3: server_update has completed
+2026-09-01 21:42:23,959:INFO: 
+Process 3: Communication Round 98
+2026-09-01 21:42:31,259:INFO: Client 4 completed training, Avg Loss: 1.540914
+2026-09-01 21:42:37,360:INFO: Client 10 completed training, Avg Loss: 1.567165
+2026-09-01 21:42:37,360:INFO: Process 3: client_update has completed
+2026-09-01 21:42:37,675:INFO: Process 3: server_update has completed
+2026-09-01 21:42:39,024:INFO: 
+Process 3: Communication Round 99
+2026-09-01 21:42:46,314:INFO: Client 0 completed training, Avg Loss: 1.547902
+2026-09-01 21:42:52,414:INFO: Client 13 completed training, Avg Loss: 1.598321
+2026-09-01 21:42:52,414:INFO: Process 3: client_update has completed
+2026-09-01 21:42:52,728:INFO: Process 3: server_update has completed
+2026-09-01 21:42:54,042:INFO: 
+Process 3: Communication Round 100
+2026-09-01 21:43:04,078:INFO: Client 10 completed training, Avg Loss: 1.640283
+2026-09-01 21:43:10,236:INFO: Client 12 completed training, Avg Loss: 1.620944
+2026-09-01 21:43:10,237:INFO: Process 3: client_update has completed
+2026-09-01 21:43:10,264:INFO: Process 3: server_update has completed
+2026-09-01 21:43:11,648:INFO: Process 3: Execution has completed

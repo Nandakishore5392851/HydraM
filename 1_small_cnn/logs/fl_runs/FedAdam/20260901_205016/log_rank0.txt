@@ -1,0 +1,307 @@
+2026-09-01 20:50:16,675:INFO: Process 0 is initializing the server
+2026-09-01 20:50:16,991:INFO: Process 0: Server is successfully initialized
+2026-09-01 20:50:19,178:INFO: Rank 0: Initialized 20 clients
+2026-09-01 20:50:19,178:INFO: Rank 0: Starting FedAdam training for 100 rounds
+2026-09-01 20:50:19,178:INFO: Starting round 1/100
+2026-09-01 20:50:33,069:INFO: Test Loss: 1146454.3099, Accuracy: 10.00%
+2026-09-01 20:50:33,069:INFO: Completed round 1/100
+2026-09-01 20:50:33,069:INFO: Starting round 2/100
+2026-09-01 20:50:49,851:INFO: Test Loss: 406.1922, Accuracy: 15.67%
+2026-09-01 20:50:49,851:INFO: Completed round 2/100
+2026-09-01 20:50:49,851:INFO: Starting round 3/100
+2026-09-01 20:51:05,724:INFO: Test Loss: 41.0718, Accuracy: 6.73%
+2026-09-01 20:51:05,724:INFO: Completed round 3/100
+2026-09-01 20:51:05,724:INFO: Starting round 4/100
+2026-09-01 20:51:20,155:INFO: Test Loss: 6.0213, Accuracy: 8.54%
+2026-09-01 20:51:20,155:INFO: Completed round 4/100
+2026-09-01 20:51:20,155:INFO: Starting round 5/100
+2026-09-01 20:51:32,880:INFO: Test Loss: 27.3389, Accuracy: 10.23%
+2026-09-01 20:51:32,880:INFO: Completed round 5/100
+2026-09-01 20:51:32,880:INFO: Starting round 6/100
+2026-09-01 20:51:44,360:INFO: Test Loss: 34.5272, Accuracy: 10.03%
+2026-09-01 20:51:44,360:INFO: Completed round 6/100
+2026-09-01 20:51:44,360:INFO: Starting round 7/100
+2026-09-01 20:52:00,235:INFO: Test Loss: 28.4311, Accuracy: 9.75%
+2026-09-01 20:52:00,235:INFO: Completed round 7/100
+2026-09-01 20:52:00,235:INFO: Starting round 8/100
+2026-09-01 20:52:17,009:INFO: Test Loss: 18.7470, Accuracy: 10.18%
+2026-09-01 20:52:17,010:INFO: Completed round 8/100
+2026-09-01 20:52:17,010:INFO: Starting round 9/100
+2026-09-01 20:52:32,939:INFO: Test Loss: 11.6151, Accuracy: 9.80%
+2026-09-01 20:52:32,939:INFO: Completed round 9/100
+2026-09-01 20:52:32,939:INFO: Starting round 10/100
+2026-09-01 20:52:46,588:INFO: Test Loss: 6.7199, Accuracy: 10.83%
+2026-09-01 20:52:46,588:INFO: Completed round 10/100
+2026-09-01 20:52:46,588:INFO: Starting round 11/100
+2026-09-01 20:53:00,001:INFO: Test Loss: 4.8453, Accuracy: 13.61%
+2026-09-01 20:53:00,001:INFO: Completed round 11/100
+2026-09-01 20:53:00,002:INFO: Starting round 12/100
+2026-09-01 20:53:13,649:INFO: Test Loss: 4.0999, Accuracy: 15.43%
+2026-09-01 20:53:13,649:INFO: Completed round 12/100
+2026-09-01 20:53:13,649:INFO: Starting round 13/100
+2026-09-01 20:53:29,554:INFO: Test Loss: 2.9134, Accuracy: 14.53%
+2026-09-01 20:53:29,554:INFO: Completed round 13/100
+2026-09-01 20:53:29,554:INFO: Starting round 14/100
+2026-09-01 20:53:44,400:INFO: Test Loss: 2.9507, Accuracy: 11.02%
+2026-09-01 20:53:44,400:INFO: Completed round 14/100
+2026-09-01 20:53:44,400:INFO: Starting round 15/100
+2026-09-01 20:54:00,225:INFO: Test Loss: 2.7387, Accuracy: 11.99%
+2026-09-01 20:54:00,225:INFO: Completed round 15/100
+2026-09-01 20:54:00,225:INFO: Starting round 16/100
+2026-09-01 20:54:16,129:INFO: Test Loss: 2.4838, Accuracy: 11.93%
+2026-09-01 20:54:16,129:INFO: Completed round 16/100
+2026-09-01 20:54:16,129:INFO: Starting round 17/100
+2026-09-01 20:54:31,974:INFO: Test Loss: 2.3967, Accuracy: 12.17%
+2026-09-01 20:54:31,974:INFO: Completed round 17/100
+2026-09-01 20:54:31,975:INFO: Starting round 18/100
+2026-09-01 20:54:45,641:INFO: Test Loss: 2.4837, Accuracy: 10.95%
+2026-09-01 20:54:45,642:INFO: Completed round 18/100
+2026-09-01 20:54:45,642:INFO: Starting round 19/100
+2026-09-01 20:55:01,536:INFO: Test Loss: 2.4329, Accuracy: 10.78%
+2026-09-01 20:55:01,536:INFO: Completed round 19/100
+2026-09-01 20:55:01,536:INFO: Starting round 20/100
+2026-09-01 20:55:15,154:INFO: Test Loss: 2.3539, Accuracy: 12.59%
+2026-09-01 20:55:15,154:INFO: Completed round 20/100
+2026-09-01 20:55:15,154:INFO: Starting round 21/100
+2026-09-01 20:55:31,007:INFO: Test Loss: 2.3236, Accuracy: 12.66%
+2026-09-01 20:55:31,007:INFO: Completed round 21/100
+2026-09-01 20:55:31,007:INFO: Starting round 22/100
+2026-09-01 20:55:45,350:INFO: Test Loss: 2.2844, Accuracy: 13.95%
+2026-09-01 20:55:45,350:INFO: Completed round 22/100
+2026-09-01 20:55:45,350:INFO: Starting round 23/100
+2026-09-01 20:55:58,967:INFO: Test Loss: 2.2551, Accuracy: 15.71%
+2026-09-01 20:55:58,967:INFO: Completed round 23/100
+2026-09-01 20:55:58,967:INFO: Starting round 24/100
+2026-09-01 20:56:12,634:INFO: Test Loss: 2.3053, Accuracy: 15.69%
+2026-09-01 20:56:12,634:INFO: Completed round 24/100
+2026-09-01 20:56:12,634:INFO: Starting round 25/100
+2026-09-01 20:56:29,313:INFO: Test Loss: 2.2379, Accuracy: 15.07%
+2026-09-01 20:56:29,313:INFO: Completed round 25/100
+2026-09-01 20:56:29,313:INFO: Starting round 26/100
+2026-09-01 20:56:44,041:INFO: Test Loss: 2.2297, Accuracy: 15.69%
+2026-09-01 20:56:44,041:INFO: Completed round 26/100
+2026-09-01 20:56:44,041:INFO: Starting round 27/100
+2026-09-01 20:56:59,080:INFO: Test Loss: 2.2083, Accuracy: 17.12%
+2026-09-01 20:56:59,080:INFO: Completed round 27/100
+2026-09-01 20:56:59,080:INFO: Starting round 28/100
+2026-09-01 20:57:14,137:INFO: Test Loss: 2.1954, Accuracy: 17.51%
+2026-09-01 20:57:14,137:INFO: Completed round 28/100
+2026-09-01 20:57:14,137:INFO: Starting round 29/100
+2026-09-01 20:57:29,110:INFO: Test Loss: 2.1879, Accuracy: 17.84%
+2026-09-01 20:57:29,111:INFO: Completed round 29/100
+2026-09-01 20:57:29,111:INFO: Starting round 30/100
+2026-09-01 20:57:45,764:INFO: Test Loss: 2.1896, Accuracy: 16.68%
+2026-09-01 20:57:45,764:INFO: Completed round 30/100
+2026-09-01 20:57:45,764:INFO: Starting round 31/100
+2026-09-01 20:57:59,405:INFO: Test Loss: 2.1800, Accuracy: 17.24%
+2026-09-01 20:57:59,405:INFO: Completed round 31/100
+2026-09-01 20:57:59,406:INFO: Starting round 32/100
+2026-09-01 20:58:16,157:INFO: Test Loss: 2.1893, Accuracy: 17.33%
+2026-09-01 20:58:16,157:INFO: Completed round 32/100
+2026-09-01 20:58:16,157:INFO: Starting round 33/100
+2026-09-01 20:58:31,741:INFO: Test Loss: 2.1756, Accuracy: 18.57%
+2026-09-01 20:58:31,742:INFO: Completed round 33/100
+2026-09-01 20:58:31,742:INFO: Starting round 34/100
+2026-09-01 20:58:47,543:INFO: Test Loss: 2.1617, Accuracy: 19.04%
+2026-09-01 20:58:47,543:INFO: Completed round 34/100
+2026-09-01 20:58:47,543:INFO: Starting round 35/100
+2026-09-01 20:59:04,323:INFO: Test Loss: 2.1498, Accuracy: 19.79%
+2026-09-01 20:59:04,323:INFO: Completed round 35/100
+2026-09-01 20:59:04,323:INFO: Starting round 36/100
+2026-09-01 20:59:20,220:INFO: Test Loss: 2.1622, Accuracy: 19.53%
+2026-09-01 20:59:20,220:INFO: Completed round 36/100
+2026-09-01 20:59:20,220:INFO: Starting round 37/100
+2026-09-01 20:59:35,825:INFO: Test Loss: 2.1233, Accuracy: 20.67%
+2026-09-01 20:59:35,825:INFO: Completed round 37/100
+2026-09-01 20:59:35,825:INFO: Starting round 38/100
+2026-09-01 20:59:49,433:INFO: Test Loss: 2.1627, Accuracy: 19.24%
+2026-09-01 20:59:49,433:INFO: Completed round 38/100
+2026-09-01 20:59:49,433:INFO: Starting round 39/100
+2026-09-01 21:00:03,128:INFO: Test Loss: 2.1320, Accuracy: 19.80%
+2026-09-01 21:00:03,128:INFO: Completed round 39/100
+2026-09-01 21:00:03,128:INFO: Starting round 40/100
+2026-09-01 21:00:16,766:INFO: Test Loss: 2.1242, Accuracy: 19.52%
+2026-09-01 21:00:16,766:INFO: Completed round 40/100
+2026-09-01 21:00:16,766:INFO: Starting round 41/100
+2026-09-01 21:00:32,374:INFO: Test Loss: 2.1173, Accuracy: 20.52%
+2026-09-01 21:00:32,374:INFO: Completed round 41/100
+2026-09-01 21:00:32,374:INFO: Starting round 42/100
+2026-09-01 21:00:48,301:INFO: Test Loss: 2.1122, Accuracy: 20.50%
+2026-09-01 21:00:48,301:INFO: Completed round 42/100
+2026-09-01 21:00:48,301:INFO: Starting round 43/100
+2026-09-01 21:01:01,893:INFO: Test Loss: 2.1259, Accuracy: 20.73%
+2026-09-01 21:01:01,893:INFO: Completed round 43/100
+2026-09-01 21:01:01,893:INFO: Starting round 44/100
+2026-09-01 21:01:17,784:INFO: Test Loss: 2.1286, Accuracy: 19.88%
+2026-09-01 21:01:17,785:INFO: Completed round 44/100
+2026-09-01 21:01:17,785:INFO: Starting round 45/100
+2026-09-01 21:01:31,404:INFO: Test Loss: 2.1130, Accuracy: 20.01%
+2026-09-01 21:01:31,404:INFO: Completed round 45/100
+2026-09-01 21:01:31,404:INFO: Starting round 46/100
+2026-09-01 21:01:45,035:INFO: Test Loss: 2.1216, Accuracy: 20.19%
+2026-09-01 21:01:45,035:INFO: Completed round 46/100
+2026-09-01 21:01:45,035:INFO: Starting round 47/100
+2026-09-01 21:02:01,771:INFO: Test Loss: 2.1031, Accuracy: 20.81%
+2026-09-01 21:02:01,771:INFO: Completed round 47/100
+2026-09-01 21:02:01,771:INFO: Starting round 48/100
+2026-09-01 21:02:17,403:INFO: Test Loss: 2.1141, Accuracy: 19.96%
+2026-09-01 21:02:17,403:INFO: Completed round 48/100
+2026-09-01 21:02:17,403:INFO: Starting round 49/100
+2026-09-01 21:02:30,936:INFO: Test Loss: 2.1224, Accuracy: 20.23%
+2026-09-01 21:02:30,936:INFO: Completed round 49/100
+2026-09-01 21:02:30,936:INFO: Starting round 50/100
+2026-09-01 21:02:44,527:INFO: Test Loss: 2.1106, Accuracy: 20.64%
+2026-09-01 21:02:44,527:INFO: Completed round 50/100
+2026-09-01 21:02:44,527:INFO: Starting round 51/100
+2026-09-01 21:02:58,166:INFO: Test Loss: 2.1130, Accuracy: 20.63%
+2026-09-01 21:02:58,166:INFO: Completed round 51/100
+2026-09-01 21:02:58,166:INFO: Starting round 52/100
+2026-09-01 21:03:13,821:INFO: Test Loss: 2.1003, Accuracy: 21.18%
+2026-09-01 21:03:13,821:INFO: Completed round 52/100
+2026-09-01 21:03:13,821:INFO: Starting round 53/100
+2026-09-01 21:03:29,747:INFO: Test Loss: 2.0974, Accuracy: 20.93%
+2026-09-01 21:03:29,747:INFO: Completed round 53/100
+2026-09-01 21:03:29,747:INFO: Starting round 54/100
+2026-09-01 21:03:45,681:INFO: Test Loss: 2.1030, Accuracy: 20.19%
+2026-09-01 21:03:45,682:INFO: Completed round 54/100
+2026-09-01 21:03:45,682:INFO: Starting round 55/100
+2026-09-01 21:04:01,636:INFO: Test Loss: 2.1094, Accuracy: 20.44%
+2026-09-01 21:04:01,636:INFO: Completed round 55/100
+2026-09-01 21:04:01,636:INFO: Starting round 56/100
+2026-09-01 21:04:18,324:INFO: Test Loss: 2.1188, Accuracy: 20.43%
+2026-09-01 21:04:18,324:INFO: Completed round 56/100
+2026-09-01 21:04:18,324:INFO: Starting round 57/100
+2026-09-01 21:04:34,262:INFO: Test Loss: 2.0949, Accuracy: 21.76%
+2026-09-01 21:04:34,262:INFO: Completed round 57/100
+2026-09-01 21:04:34,262:INFO: Starting round 58/100
+2026-09-01 21:04:50,196:INFO: Test Loss: 2.0916, Accuracy: 21.45%
+2026-09-01 21:04:50,196:INFO: Completed round 58/100
+2026-09-01 21:04:50,196:INFO: Starting round 59/100
+2026-09-01 21:05:05,250:INFO: Test Loss: 2.0782, Accuracy: 21.91%
+2026-09-01 21:05:05,250:INFO: Completed round 59/100
+2026-09-01 21:05:05,250:INFO: Starting round 60/100
+2026-09-01 21:05:18,893:INFO: Test Loss: 2.0818, Accuracy: 21.18%
+2026-09-01 21:05:18,893:INFO: Completed round 60/100
+2026-09-01 21:05:18,893:INFO: Starting round 61/100
+2026-09-01 21:05:32,538:INFO: Test Loss: 2.0739, Accuracy: 22.09%
+2026-09-01 21:05:32,538:INFO: Completed round 61/100
+2026-09-01 21:05:32,539:INFO: Starting round 62/100
+2026-09-01 21:05:48,408:INFO: Test Loss: 2.0783, Accuracy: 21.97%
+2026-09-01 21:05:48,408:INFO: Completed round 62/100
+2026-09-01 21:05:48,408:INFO: Starting round 63/100
+2026-09-01 21:06:04,068:INFO: Test Loss: 2.0848, Accuracy: 21.91%
+2026-09-01 21:06:04,068:INFO: Completed round 63/100
+2026-09-01 21:06:04,068:INFO: Starting round 64/100
+2026-09-01 21:06:20,014:INFO: Test Loss: 2.0763, Accuracy: 21.79%
+2026-09-01 21:06:20,014:INFO: Completed round 64/100
+2026-09-01 21:06:20,014:INFO: Starting round 65/100
+2026-09-01 21:06:36,816:INFO: Test Loss: 2.0933, Accuracy: 20.68%
+2026-09-01 21:06:36,816:INFO: Completed round 65/100
+2026-09-01 21:06:36,816:INFO: Starting round 66/100
+2026-09-01 21:06:52,721:INFO: Test Loss: 2.0748, Accuracy: 22.43%
+2026-09-01 21:06:52,721:INFO: Completed round 66/100
+2026-09-01 21:06:52,721:INFO: Starting round 67/100
+2026-09-01 21:07:08,280:INFO: Test Loss: 2.0889, Accuracy: 22.47%
+2026-09-01 21:07:08,280:INFO: Completed round 67/100
+2026-09-01 21:07:08,280:INFO: Starting round 68/100
+2026-09-01 21:07:24,196:INFO: Test Loss: 2.0699, Accuracy: 23.05%
+2026-09-01 21:07:24,196:INFO: Completed round 68/100
+2026-09-01 21:07:24,196:INFO: Starting round 69/100
+2026-09-01 21:07:40,138:INFO: Test Loss: 2.0626, Accuracy: 22.90%
+2026-09-01 21:07:40,138:INFO: Completed round 69/100
+2026-09-01 21:07:40,138:INFO: Starting round 70/100
+2026-09-01 21:07:55,218:INFO: Test Loss: 2.0480, Accuracy: 23.81%
+2026-09-01 21:07:55,218:INFO: Completed round 70/100
+2026-09-01 21:07:55,219:INFO: Starting round 71/100
+2026-09-01 21:08:12,027:INFO: Test Loss: 2.0646, Accuracy: 22.79%
+2026-09-01 21:08:12,027:INFO: Completed round 71/100
+2026-09-01 21:08:12,027:INFO: Starting round 72/100
+2026-09-01 21:08:25,765:INFO: Test Loss: 2.0448, Accuracy: 23.45%
+2026-09-01 21:08:25,765:INFO: Completed round 72/100
+2026-09-01 21:08:25,765:INFO: Starting round 73/100
+2026-09-01 21:08:41,787:INFO: Test Loss: 2.0464, Accuracy: 23.31%
+2026-09-01 21:08:41,787:INFO: Completed round 73/100
+2026-09-01 21:08:41,787:INFO: Starting round 74/100
+2026-09-01 21:08:57,801:INFO: Test Loss: 2.0522, Accuracy: 23.11%
+2026-09-01 21:08:57,801:INFO: Completed round 74/100
+2026-09-01 21:08:57,801:INFO: Starting round 75/100
+2026-09-01 21:09:11,587:INFO: Test Loss: 2.0630, Accuracy: 23.13%
+2026-09-01 21:09:11,587:INFO: Completed round 75/100
+2026-09-01 21:09:11,587:INFO: Starting round 76/100
+2026-09-01 21:09:25,386:INFO: Test Loss: 2.0602, Accuracy: 22.94%
+2026-09-01 21:09:25,386:INFO: Completed round 76/100
+2026-09-01 21:09:25,386:INFO: Starting round 77/100
+2026-09-01 21:09:39,153:INFO: Test Loss: 2.0827, Accuracy: 21.36%
+2026-09-01 21:09:39,153:INFO: Completed round 77/100
+2026-09-01 21:09:39,153:INFO: Starting round 78/100
+2026-09-01 21:09:54,109:INFO: Test Loss: 2.0835, Accuracy: 22.75%
+2026-09-01 21:09:54,109:INFO: Completed round 78/100
+2026-09-01 21:09:54,109:INFO: Starting round 79/100
+2026-09-01 21:10:07,824:INFO: Test Loss: 2.0831, Accuracy: 22.14%
+2026-09-01 21:10:07,824:INFO: Completed round 79/100
+2026-09-01 21:10:07,824:INFO: Starting round 80/100
+2026-09-01 21:10:23,992:INFO: Test Loss: 2.0790, Accuracy: 22.08%
+2026-09-01 21:10:23,992:INFO: Completed round 80/100
+2026-09-01 21:10:23,992:INFO: Starting round 81/100
+2026-09-01 21:10:40,007:INFO: Test Loss: 2.0680, Accuracy: 22.46%
+2026-09-01 21:10:40,007:INFO: Completed round 81/100
+2026-09-01 21:10:40,007:INFO: Starting round 82/100
+2026-09-01 21:10:55,714:INFO: Test Loss: 2.0631, Accuracy: 22.98%
+2026-09-01 21:10:55,714:INFO: Completed round 82/100
+2026-09-01 21:10:55,714:INFO: Starting round 83/100
+2026-09-01 21:11:09,428:INFO: Test Loss: 2.0762, Accuracy: 22.49%
+2026-09-01 21:11:09,428:INFO: Completed round 83/100
+2026-09-01 21:11:09,428:INFO: Starting round 84/100
+2026-09-01 21:11:25,420:INFO: Test Loss: 2.0615, Accuracy: 23.70%
+2026-09-01 21:11:25,420:INFO: Completed round 84/100
+2026-09-01 21:11:25,420:INFO: Starting round 85/100
+2026-09-01 21:11:40,566:INFO: Test Loss: 2.0635, Accuracy: 22.93%
+2026-09-01 21:11:40,566:INFO: Completed round 85/100
+2026-09-01 21:11:40,566:INFO: Starting round 86/100
+2026-09-01 21:11:54,007:INFO: Test Loss: 2.0715, Accuracy: 23.15%
+2026-09-01 21:11:54,007:INFO: Completed round 86/100
+2026-09-01 21:11:54,007:INFO: Starting round 87/100
+2026-09-01 21:12:09,918:INFO: Test Loss: 2.0732, Accuracy: 23.23%
+2026-09-01 21:12:09,918:INFO: Completed round 87/100
+2026-09-01 21:12:09,918:INFO: Starting round 88/100
+2026-09-01 21:12:23,678:INFO: Test Loss: 2.0911, Accuracy: 22.80%
+2026-09-01 21:12:23,678:INFO: Completed round 88/100
+2026-09-01 21:12:23,678:INFO: Starting round 89/100
+2026-09-01 21:12:36,548:INFO: Test Loss: 2.0428, Accuracy: 23.61%
+2026-09-01 21:12:36,548:INFO: Completed round 89/100
+2026-09-01 21:12:36,548:INFO: Starting round 90/100
+2026-09-01 21:12:52,443:INFO: Test Loss: 2.0490, Accuracy: 22.60%
+2026-09-01 21:12:52,443:INFO: Completed round 90/100
+2026-09-01 21:12:52,443:INFO: Starting round 91/100
+2026-09-01 21:13:07,318:INFO: Test Loss: 2.0698, Accuracy: 23.21%
+2026-09-01 21:13:07,318:INFO: Completed round 91/100
+2026-09-01 21:13:07,318:INFO: Starting round 92/100
+2026-09-01 21:13:23,348:INFO: Test Loss: 2.0654, Accuracy: 23.43%
+2026-09-01 21:13:23,348:INFO: Completed round 92/100
+2026-09-01 21:13:23,348:INFO: Starting round 93/100
+2026-09-01 21:13:37,169:INFO: Test Loss: 2.0387, Accuracy: 24.30%
+2026-09-01 21:13:37,169:INFO: Completed round 93/100
+2026-09-01 21:13:37,169:INFO: Starting round 94/100
+2026-09-01 21:13:54,077:INFO: Test Loss: 2.0437, Accuracy: 23.14%
+2026-09-01 21:13:54,077:INFO: Completed round 94/100
+2026-09-01 21:13:54,077:INFO: Starting round 95/100
+2026-09-01 21:14:10,202:INFO: Test Loss: 2.0683, Accuracy: 22.96%
+2026-09-01 21:14:10,202:INFO: Completed round 95/100
+2026-09-01 21:14:10,202:INFO: Starting round 96/100
+2026-09-01 21:14:26,209:INFO: Test Loss: 2.0246, Accuracy: 23.93%
+2026-09-01 21:14:26,209:INFO: Completed round 96/100
+2026-09-01 21:14:26,209:INFO: Starting round 97/100
+2026-09-01 21:14:39,767:INFO: Test Loss: 2.0194, Accuracy: 24.42%
+2026-09-01 21:14:39,767:INFO: Completed round 97/100
+2026-09-01 21:14:39,767:INFO: Starting round 98/100
+2026-09-01 21:14:53,455:INFO: Test Loss: 2.0367, Accuracy: 23.62%
+2026-09-01 21:14:53,455:INFO: Completed round 98/100
+2026-09-01 21:14:53,455:INFO: Starting round 99/100
+2026-09-01 21:15:07,064:INFO: Test Loss: 2.0564, Accuracy: 23.91%
+2026-09-01 21:15:07,065:INFO: Completed round 99/100
+2026-09-01 21:15:07,065:INFO: Starting round 100/100
+2026-09-01 21:15:22,951:INFO: Test Loss: 2.0561, Accuracy: 22.69%
+2026-09-01 21:15:22,951:INFO: Completed round 100/100
+2026-09-01 21:15:22,951:INFO: Rank 0: Training completed
+2026-09-01 21:15:23,172:INFO: Plots saved successfully
+2026-09-01 21:15:23,172:INFO: Process 0: Execution has completed

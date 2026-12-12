@@ -1,0 +1,6 @@
+S0_fl_lr0.03_a0.1_s42 --mode fl --algo FedAvg --alpha 0.1 --lr 0.03 --seed 42 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9
+S0_seq_layer1_lr0.03_a0.1_s42 --mode split --server_update seq --cut layer1 --alpha 0.1 --lr 0.03 --server_lr_split 0.03 --seed 42 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9
+S0_fl_lr0.05_a0.1_s42 --mode fl --algo FedAvg --alpha 0.1 --lr 0.05 --seed 42 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9
+S0_seq_layer1_lr0.05_a0.1_s42 --mode split --server_update seq --cut layer1 --alpha 0.1 --lr 0.05 --server_lr_split 0.05 --seed 42 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9
+S0_fl_lr0.1_a0.1_s42 --mode fl --algo FedAvg --alpha 0.1 --lr 0.1 --seed 42 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9
+S0_seq_layer1_lr0.1_a0.1_s42 --mode split --server_update seq --cut layer1 --alpha 0.1 --lr 0.1 --server_lr_split 0.1 --seed 42 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9

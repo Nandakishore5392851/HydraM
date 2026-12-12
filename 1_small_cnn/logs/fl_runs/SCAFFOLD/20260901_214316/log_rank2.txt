@@ -1,0 +1,404 @@
+2026-09-01 21:43:16,125:INFO: Process 2 is initializing the server
+2026-09-01 21:43:16,438:INFO: Process 2: Server is successfully initialized
+2026-09-01 21:43:18,516:INFO: Process 2: Clients are successfully initialized
+2026-09-01 21:43:18,516:INFO: 
+Process 2: Communication Round 1
+2026-09-01 21:43:24,133:INFO: Process 2: client_update has completed
+2026-09-01 21:43:31,172:INFO: Process 2: server_update has completed
+2026-09-01 21:43:32,634:INFO: 
+Process 2: Communication Round 2
+2026-09-01 21:43:43,293:INFO: Process 2: client_update has completed
+2026-09-01 21:43:48,026:INFO: Process 2: server_update has completed
+2026-09-01 21:43:49,444:INFO: 
+Process 2: Communication Round 3
+2026-09-01 21:43:57,502:INFO: Process 2: client_update has completed
+2026-09-01 21:44:03,916:INFO: Process 2: server_update has completed
+2026-09-01 21:44:05,350:INFO: 
+Process 2: Communication Round 4
+2026-09-01 21:44:13,420:INFO: Process 2: client_update has completed
+2026-09-01 21:44:18,624:INFO: Process 2: server_update has completed
+2026-09-01 21:44:19,993:INFO: 
+Process 2: Communication Round 5
+2026-09-01 21:44:22,923:INFO: Process 2: client_update has completed
+2026-09-01 21:44:31,514:INFO: Process 2: server_update has completed
+2026-09-01 21:44:32,938:INFO: 
+Process 2: Communication Round 6
+2026-09-01 21:44:35,964:INFO: Process 2: client_update has completed
+2026-09-01 21:44:43,230:INFO: Process 2: server_update has completed
+2026-09-01 21:44:44,600:INFO: 
+Process 2: Communication Round 7
+2026-09-01 21:44:52,653:INFO: Process 2: client_update has completed
+2026-09-01 21:44:59,183:INFO: Process 2: server_update has completed
+2026-09-01 21:45:00,575:INFO: 
+Process 2: Communication Round 8
+2026-09-01 21:45:11,237:INFO: Process 2: client_update has completed
+2026-09-01 21:45:16,082:INFO: Process 2: server_update has completed
+2026-09-01 21:45:17,477:INFO: 
+Process 2: Communication Round 9
+2026-09-01 21:45:25,686:INFO: Process 2: client_update has completed
+2026-09-01 21:45:32,212:INFO: Process 2: server_update has completed
+2026-09-01 21:45:33,620:INFO: 
+Process 2: Communication Round 10
+2026-09-01 21:45:39,275:INFO: Process 2: client_update has completed
+2026-09-01 21:45:46,106:INFO: Process 2: server_update has completed
+2026-09-01 21:45:47,479:INFO: 
+Process 2: Communication Round 11
+2026-09-01 21:45:53,023:INFO: Process 2: client_update has completed
+2026-09-01 21:45:59,875:INFO: Process 2: server_update has completed
+2026-09-01 21:46:01,232:INFO: 
+Process 2: Communication Round 12
+2026-09-01 21:46:06,827:INFO: Process 2: client_update has completed
+2026-09-01 21:46:13,673:INFO: Process 2: server_update has completed
+2026-09-01 21:46:15,086:INFO: 
+Process 2: Communication Round 13
+2026-09-01 21:46:23,288:INFO: Process 2: client_update has completed
+2026-09-01 21:46:29,589:INFO: Process 2: server_update has completed
+2026-09-01 21:46:30,986:INFO: 
+Process 2: Communication Round 14
+2026-09-01 21:46:36,637:INFO: Process 2: client_update has completed
+2026-09-01 21:46:44,748:INFO: Process 2: server_update has completed
+2026-09-01 21:46:46,119:INFO: 
+Process 2: Communication Round 15
+2026-09-01 21:46:54,158:INFO: Process 2: client_update has completed
+2026-09-01 21:47:00,649:INFO: Process 2: server_update has completed
+2026-09-01 21:47:02,050:INFO: 
+Process 2: Communication Round 16
+2026-09-01 21:47:10,248:INFO: Process 2: client_update has completed
+2026-09-01 21:47:16,674:INFO: Process 2: server_update has completed
+2026-09-01 21:47:18,106:INFO: 
+Process 2: Communication Round 17
+2026-09-01 21:47:26,203:INFO: Process 2: client_update has completed
+2026-09-01 21:47:32,617:INFO: Process 2: server_update has completed
+2026-09-01 21:47:33,981:INFO: 
+Process 2: Communication Round 18
+2026-09-01 21:47:39,558:INFO: Process 2: client_update has completed
+2026-09-01 21:47:46,451:INFO: Process 2: server_update has completed
+2026-09-01 21:47:47,849:INFO: 
+Process 2: Communication Round 19
+2026-09-01 21:47:56,006:INFO: Process 2: client_update has completed
+2026-09-01 21:48:02,476:INFO: Process 2: server_update has completed
+2026-09-01 21:48:03,858:INFO: 
+Process 2: Communication Round 20
+2026-09-01 21:48:09,478:INFO: Process 2: client_update has completed
+2026-09-01 21:48:16,281:INFO: Process 2: server_update has completed
+2026-09-01 21:48:17,643:INFO: 
+Process 2: Communication Round 21
+2026-09-01 21:48:25,744:INFO: Process 2: client_update has completed
+2026-09-01 21:48:32,233:INFO: Process 2: server_update has completed
+2026-09-01 21:48:33,594:INFO: 
+Process 2: Communication Round 22
+2026-09-01 21:48:41,696:INFO: Process 2: client_update has completed
+2026-09-01 21:48:46,895:INFO: Process 2: server_update has completed
+2026-09-01 21:48:48,354:INFO: 
+Process 2: Communication Round 23
+2026-09-01 21:48:53,842:INFO: Process 2: client_update has completed
+2026-09-01 21:49:00,742:INFO: Process 2: server_update has completed
+2026-09-01 21:49:02,107:INFO: 
+Process 2: Communication Round 24
+2026-09-01 21:49:07,729:INFO: Process 2: client_update has completed
+2026-09-01 21:49:14,586:INFO: Process 2: server_update has completed
+2026-09-01 21:49:15,981:INFO: 
+Process 2: Communication Round 25
+2026-09-01 21:49:26,619:INFO: Process 2: client_update has completed
+2026-09-01 21:49:31,479:INFO: Process 2: server_update has completed
+2026-09-01 21:49:32,847:INFO: 
+Process 2: Communication Round 26
+2026-09-01 21:49:38,420:INFO: Process 2: client_update has completed
+2026-09-01 21:49:46,495:INFO: Process 2: server_update has completed
+2026-09-01 21:49:47,892:INFO: 
+Process 2: Communication Round 27
+2026-09-01 21:49:53,465:INFO: Process 2: client_update has completed
+2026-09-01 21:50:01,756:INFO: Process 2: server_update has completed
+2026-09-01 21:50:03,157:INFO: 
+Process 2: Communication Round 28
+2026-09-01 21:50:08,789:INFO: Process 2: client_update has completed
+2026-09-01 21:50:16,877:INFO: Process 2: server_update has completed
+2026-09-01 21:50:18,284:INFO: 
+Process 2: Communication Round 29
+2026-09-01 21:50:23,926:INFO: Process 2: client_update has completed
+2026-09-01 21:50:31,956:INFO: Process 2: server_update has completed
+2026-09-01 21:50:33,381:INFO: 
+Process 2: Communication Round 30
+2026-09-01 21:50:44,061:INFO: Process 2: client_update has completed
+2026-09-01 21:50:48,832:INFO: Process 2: server_update has completed
+2026-09-01 21:50:50,245:INFO: 
+Process 2: Communication Round 31
+2026-09-01 21:50:55,839:INFO: Process 2: client_update has completed
+2026-09-01 21:51:02,725:INFO: Process 2: server_update has completed
+2026-09-01 21:51:04,176:INFO: 
+Process 2: Communication Round 32
+2026-09-01 21:51:14,878:INFO: Process 2: client_update has completed
+2026-09-01 21:51:19,643:INFO: Process 2: server_update has completed
+2026-09-01 21:51:21,064:INFO: 
+Process 2: Communication Round 33
+2026-09-01 21:51:29,166:INFO: Process 2: client_update has completed
+2026-09-01 21:51:35,550:INFO: Process 2: server_update has completed
+2026-09-01 21:51:36,945:INFO: 
+Process 2: Communication Round 34
+2026-09-01 21:51:45,054:INFO: Process 2: client_update has completed
+2026-09-01 21:51:51,437:INFO: Process 2: server_update has completed
+2026-09-01 21:51:52,800:INFO: 
+Process 2: Communication Round 35
+2026-09-01 21:52:03,461:INFO: Process 2: client_update has completed
+2026-09-01 21:52:08,282:INFO: Process 2: server_update has completed
+2026-09-01 21:52:09,960:INFO: 
+Process 2: Communication Round 36
+2026-09-01 21:52:18,112:INFO: Process 2: client_update has completed
+2026-09-01 21:52:24,521:INFO: Process 2: server_update has completed
+2026-09-01 21:52:25,933:INFO: 
+Process 2: Communication Round 37
+2026-09-01 21:52:34,059:INFO: Process 2: client_update has completed
+2026-09-01 21:52:40,518:INFO: Process 2: server_update has completed
+2026-09-01 21:52:41,924:INFO: 
+Process 2: Communication Round 38
+2026-09-01 21:52:47,503:INFO: Process 2: client_update has completed
+2026-09-01 21:52:54,347:INFO: Process 2: server_update has completed
+2026-09-01 21:52:55,721:INFO: 
+Process 2: Communication Round 39
+2026-09-01 21:53:01,297:INFO: Process 2: client_update has completed
+2026-09-01 21:53:08,180:INFO: Process 2: server_update has completed
+2026-09-01 21:53:09,559:INFO: 
+Process 2: Communication Round 40
+2026-09-01 21:53:15,186:INFO: Process 2: client_update has completed
+2026-09-01 21:53:22,044:INFO: Process 2: server_update has completed
+2026-09-01 21:53:23,528:INFO: 
+Process 2: Communication Round 41
+2026-09-01 21:53:31,714:INFO: Process 2: client_update has completed
+2026-09-01 21:53:38,042:INFO: Process 2: server_update has completed
+2026-09-01 21:53:39,415:INFO: 
+Process 2: Communication Round 42
+2026-09-01 21:53:47,625:INFO: Process 2: client_update has completed
+2026-09-01 21:53:54,075:INFO: Process 2: server_update has completed
+2026-09-01 21:53:55,432:INFO: 
+Process 2: Communication Round 43
+2026-09-01 21:54:01,057:INFO: Process 2: client_update has completed
+2026-09-01 21:54:07,839:INFO: Process 2: server_update has completed
+2026-09-01 21:54:09,276:INFO: 
+Process 2: Communication Round 44
+2026-09-01 21:54:17,484:INFO: Process 2: client_update has completed
+2026-09-01 21:54:23,876:INFO: Process 2: server_update has completed
+2026-09-01 21:54:25,245:INFO: 
+Process 2: Communication Round 45
+2026-09-01 21:54:30,886:INFO: Process 2: client_update has completed
+2026-09-01 21:54:37,718:INFO: Process 2: server_update has completed
+2026-09-01 21:54:39,217:INFO: 
+Process 2: Communication Round 46
+2026-09-01 21:54:44,834:INFO: Process 2: client_update has completed
+2026-09-01 21:54:51,757:INFO: Process 2: server_update has completed
+2026-09-01 21:54:53,313:INFO: 
+Process 2: Communication Round 47
+2026-09-01 21:55:04,101:INFO: Process 2: client_update has completed
+2026-09-01 21:55:08,624:INFO: Process 2: server_update has completed
+2026-09-01 21:55:10,063:INFO: 
+Process 2: Communication Round 48
+2026-09-01 21:55:18,261:INFO: Process 2: client_update has completed
+2026-09-01 21:55:24,814:INFO: Process 2: server_update has completed
+2026-09-01 21:55:26,269:INFO: 
+Process 2: Communication Round 49
+2026-09-01 21:55:31,901:INFO: Process 2: client_update has completed
+2026-09-01 21:55:38,781:INFO: Process 2: server_update has completed
+2026-09-01 21:55:40,270:INFO: 
+Process 2: Communication Round 50
+2026-09-01 21:55:45,847:INFO: Process 2: client_update has completed
+2026-09-01 21:55:52,706:INFO: Process 2: server_update has completed
+2026-09-01 21:55:54,135:INFO: 
+Process 2: Communication Round 51
+2026-09-01 21:55:59,815:INFO: Process 2: client_update has completed
+2026-09-01 21:56:06,636:INFO: Process 2: server_update has completed
+2026-09-01 21:56:08,059:INFO: 
+Process 2: Communication Round 52
+2026-09-01 21:56:16,306:INFO: Process 2: client_update has completed
+2026-09-01 21:56:22,703:INFO: Process 2: server_update has completed
+2026-09-01 21:56:24,151:INFO: 
+Process 2: Communication Round 53
+2026-09-01 21:56:32,390:INFO: Process 2: client_update has completed
+2026-09-01 21:56:38,775:INFO: Process 2: server_update has completed
+2026-09-01 21:56:40,271:INFO: 
+Process 2: Communication Round 54
+2026-09-01 21:56:48,448:INFO: Process 2: client_update has completed
+2026-09-01 21:56:54,940:INFO: Process 2: server_update has completed
+2026-09-01 21:56:56,418:INFO: 
+Process 2: Communication Round 55
+2026-09-01 21:57:04,683:INFO: Process 2: client_update has completed
+2026-09-01 21:57:11,115:INFO: Process 2: server_update has completed
+2026-09-01 21:57:12,580:INFO: 
+Process 2: Communication Round 56
+2026-09-01 21:57:23,336:INFO: Process 2: client_update has completed
+2026-09-01 21:57:28,090:INFO: Process 2: server_update has completed
+2026-09-01 21:57:29,592:INFO: 
+Process 2: Communication Round 57
+2026-09-01 21:57:37,757:INFO: Process 2: client_update has completed
+2026-09-01 21:57:44,175:INFO: Process 2: server_update has completed
+2026-09-01 21:57:45,667:INFO: 
+Process 2: Communication Round 58
+2026-09-01 21:57:53,905:INFO: Process 2: client_update has completed
+2026-09-01 21:58:00,267:INFO: Process 2: server_update has completed
+2026-09-01 21:58:01,747:INFO: 
+Process 2: Communication Round 59
+2026-09-01 21:58:07,401:INFO: Process 2: client_update has completed
+2026-09-01 21:58:15,484:INFO: Process 2: server_update has completed
+2026-09-01 21:58:16,937:INFO: 
+Process 2: Communication Round 60
+2026-09-01 21:58:22,654:INFO: Process 2: client_update has completed
+2026-09-01 21:58:29,528:INFO: Process 2: server_update has completed
+2026-09-01 21:58:31,044:INFO: 
+Process 2: Communication Round 61
+2026-09-01 21:58:36,711:INFO: Process 2: client_update has completed
+2026-09-01 21:58:43,630:INFO: Process 2: server_update has completed
+2026-09-01 21:58:45,084:INFO: 
+Process 2: Communication Round 62
+2026-09-01 21:58:53,230:INFO: Process 2: client_update has completed
+2026-09-01 21:58:59,684:INFO: Process 2: server_update has completed
+2026-09-01 21:59:01,122:INFO: 
+Process 2: Communication Round 63
+2026-09-01 21:59:09,352:INFO: Process 2: client_update has completed
+2026-09-01 21:59:15,798:INFO: Process 2: server_update has completed
+2026-09-01 21:59:17,202:INFO: 
+Process 2: Communication Round 64
+2026-09-01 21:59:25,475:INFO: Process 2: client_update has completed
+2026-09-01 21:59:31,946:INFO: Process 2: server_update has completed
+2026-09-01 21:59:33,371:INFO: 
+Process 2: Communication Round 65
+2026-09-01 21:59:44,169:INFO: Process 2: client_update has completed
+2026-09-01 21:59:48,906:INFO: Process 2: server_update has completed
+2026-09-01 21:59:50,388:INFO: 
+Process 2: Communication Round 66
+2026-09-01 21:59:58,584:INFO: Process 2: client_update has completed
+2026-09-01 22:00:04,936:INFO: Process 2: server_update has completed
+2026-09-01 22:00:06,435:INFO: 
+Process 2: Communication Round 67
+2026-09-01 22:00:14,655:INFO: Process 2: client_update has completed
+2026-09-01 22:00:20,734:INFO: Process 2: server_update has completed
+2026-09-01 22:00:22,157:INFO: 
+Process 2: Communication Round 68
+2026-09-01 22:00:30,358:INFO: Process 2: client_update has completed
+2026-09-01 22:00:36,824:INFO: Process 2: server_update has completed
+2026-09-01 22:00:38,250:INFO: 
+Process 2: Communication Round 69
+2026-09-01 22:00:46,495:INFO: Process 2: client_update has completed
+2026-09-01 22:00:52,894:INFO: Process 2: server_update has completed
+2026-09-01 22:00:54,297:INFO: 
+Process 2: Communication Round 70
+2026-09-01 22:00:59,982:INFO: Process 2: client_update has completed
+2026-09-01 22:01:08,116:INFO: Process 2: server_update has completed
+2026-09-01 22:01:09,578:INFO: 
+Process 2: Communication Round 71
+2026-09-01 22:01:20,338:INFO: Process 2: client_update has completed
+2026-09-01 22:01:25,092:INFO: Process 2: server_update has completed
+2026-09-01 22:01:26,511:INFO: 
+Process 2: Communication Round 72
+2026-09-01 22:01:31,983:INFO: Process 2: client_update has completed
+2026-09-01 22:01:38,891:INFO: Process 2: server_update has completed
+2026-09-01 22:01:40,347:INFO: 
+Process 2: Communication Round 73
+2026-09-01 22:01:48,575:INFO: Process 2: client_update has completed
+2026-09-01 22:01:54,872:INFO: Process 2: server_update has completed
+2026-09-01 22:01:56,282:INFO: 
+Process 2: Communication Round 74
+2026-09-01 22:02:04,501:INFO: Process 2: client_update has completed
+2026-09-01 22:02:10,975:INFO: Process 2: server_update has completed
+2026-09-01 22:02:12,420:INFO: 
+Process 2: Communication Round 75
+2026-09-01 22:02:18,100:INFO: Process 2: client_update has completed
+2026-09-01 22:02:25,002:INFO: Process 2: server_update has completed
+2026-09-01 22:02:26,344:INFO: 
+Process 2: Communication Round 76
+2026-09-01 22:02:32,029:INFO: Process 2: client_update has completed
+2026-09-01 22:02:38,892:INFO: Process 2: server_update has completed
+2026-09-01 22:02:40,377:INFO: 
+Process 2: Communication Round 77
+2026-09-01 22:02:45,977:INFO: Process 2: client_update has completed
+2026-09-01 22:02:52,888:INFO: Process 2: server_update has completed
+2026-09-01 22:02:54,402:INFO: 
+Process 2: Communication Round 78
+2026-09-01 22:03:00,080:INFO: Process 2: client_update has completed
+2026-09-01 22:03:08,080:INFO: Process 2: server_update has completed
+2026-09-01 22:03:09,510:INFO: 
+Process 2: Communication Round 79
+2026-09-01 22:03:15,030:INFO: Process 2: client_update has completed
+2026-09-01 22:03:21,935:INFO: Process 2: server_update has completed
+2026-09-01 22:03:23,381:INFO: 
+Process 2: Communication Round 80
+2026-09-01 22:03:31,588:INFO: Process 2: client_update has completed
+2026-09-01 22:03:37,850:INFO: Process 2: server_update has completed
+2026-09-01 22:03:39,283:INFO: 
+Process 2: Communication Round 81
+2026-09-01 22:03:47,476:INFO: Process 2: client_update has completed
+2026-09-01 22:03:54,063:INFO: Process 2: server_update has completed
+2026-09-01 22:03:55,479:INFO: 
+Process 2: Communication Round 82
+2026-09-01 22:04:03,687:INFO: Process 2: client_update has completed
+2026-09-01 22:04:10,175:INFO: Process 2: server_update has completed
+2026-09-01 22:04:11,686:INFO: 
+Process 2: Communication Round 83
+2026-09-01 22:04:17,365:INFO: Process 2: client_update has completed
+2026-09-01 22:04:24,221:INFO: Process 2: server_update has completed
+2026-09-01 22:04:25,683:INFO: 
+Process 2: Communication Round 84
+2026-09-01 22:04:33,876:INFO: Process 2: client_update has completed
+2026-09-01 22:04:40,277:INFO: Process 2: server_update has completed
+2026-09-01 22:04:41,676:INFO: 
+Process 2: Communication Round 85
+2026-09-01 22:04:47,282:INFO: Process 2: client_update has completed
+2026-09-01 22:04:55,465:INFO: Process 2: server_update has completed
+2026-09-01 22:04:56,923:INFO: 
+Process 2: Communication Round 86
+2026-09-01 22:05:02,420:INFO: Process 2: client_update has completed
+2026-09-01 22:05:09,329:INFO: Process 2: server_update has completed
+2026-09-01 22:05:10,704:INFO: 
+Process 2: Communication Round 87
+2026-09-01 22:05:18,951:INFO: Process 2: client_update has completed
+2026-09-01 22:05:25,394:INFO: Process 2: server_update has completed
+2026-09-01 22:05:26,822:INFO: 
+Process 2: Communication Round 88
+2026-09-01 22:05:32,504:INFO: Process 2: client_update has completed
+2026-09-01 22:05:39,342:INFO: Process 2: server_update has completed
+2026-09-01 22:05:40,763:INFO: 
+Process 2: Communication Round 89
+2026-09-01 22:05:43,707:INFO: Process 2: client_update has completed
+2026-09-01 22:05:52,155:INFO: Process 2: server_update has completed
+2026-09-01 22:05:53,665:INFO: 
+Process 2: Communication Round 90
+2026-09-01 22:06:01,838:INFO: Process 2: client_update has completed
+2026-09-01 22:06:08,294:INFO: Process 2: server_update has completed
+2026-09-01 22:06:09,779:INFO: 
+Process 2: Communication Round 91
+2026-09-01 22:06:15,432:INFO: Process 2: client_update has completed
+2026-09-01 22:06:23,527:INFO: Process 2: server_update has completed
+2026-09-01 22:06:24,949:INFO: 
+Process 2: Communication Round 92
+2026-09-01 22:06:33,223:INFO: Process 2: client_update has completed
+2026-09-01 22:06:39,664:INFO: Process 2: server_update has completed
+2026-09-01 22:06:41,101:INFO: 
+Process 2: Communication Round 93
+2026-09-01 22:06:46,782:INFO: Process 2: client_update has completed
+2026-09-01 22:06:53,695:INFO: Process 2: server_update has completed
+2026-09-01 22:06:55,141:INFO: 
+Process 2: Communication Round 94
+2026-09-01 22:07:05,903:INFO: Process 2: client_update has completed
+2026-09-01 22:07:10,720:INFO: Process 2: server_update has completed
+2026-09-01 22:07:12,161:INFO: 
+Process 2: Communication Round 95
+2026-09-01 22:07:20,282:INFO: Process 2: client_update has completed
+2026-09-01 22:07:26,763:INFO: Process 2: server_update has completed
+2026-09-01 22:07:28,183:INFO: 
+Process 2: Communication Round 96
+2026-09-01 22:07:36,405:INFO: Process 2: client_update has completed
+2026-09-01 22:07:42,799:INFO: Process 2: server_update has completed
+2026-09-01 22:07:44,216:INFO: 
+Process 2: Communication Round 97
+2026-09-01 22:07:49,793:INFO: Process 2: client_update has completed
+2026-09-01 22:07:56,658:INFO: Process 2: server_update has completed
+2026-09-01 22:07:58,071:INFO: 
+Process 2: Communication Round 98
+2026-09-01 22:08:03,667:INFO: Process 2: client_update has completed
+2026-09-01 22:08:10,528:INFO: Process 2: server_update has completed
+2026-09-01 22:08:11,950:INFO: 
+Process 2: Communication Round 99
+2026-09-01 22:08:17,551:INFO: Process 2: client_update has completed
+2026-09-01 22:08:24,410:INFO: Process 2: server_update has completed
+2026-09-01 22:08:25,835:INFO: 
+Process 2: Communication Round 100
+2026-09-01 22:08:34,003:INFO: Process 2: client_update has completed
+2026-09-01 22:08:40,471:INFO: Process 2: server_update has completed
+2026-09-01 22:08:41,883:INFO: Process 2: Execution has completed

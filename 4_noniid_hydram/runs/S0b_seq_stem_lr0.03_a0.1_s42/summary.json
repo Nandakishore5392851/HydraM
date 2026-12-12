@@ -1,0 +1,19 @@
+{
+ "final_round": 100,
+ "final_val_acc": 80.48,
+ "final_test_acc": 80.57,
+ "best_val_acc": 80.48,
+ "final_val_pc_min": 64.42308044433594,
+ "final_val_pc_gap": 28.338821411132812,
+ "final_test_pc_min": 61.5,
+ "final_test_pc_gap": 30.5,
+ "wall_sec": 2250.4069917201996,
+ "stats": {
+  "server_clip_fired": 0,
+  "server_steps": 0,
+  "client_clip_fired": 0,
+  "client_steps": 0,
+  "client_drift_mean": 0.17581728165688898,
+  "rounds_counted": 100
+ }
+}

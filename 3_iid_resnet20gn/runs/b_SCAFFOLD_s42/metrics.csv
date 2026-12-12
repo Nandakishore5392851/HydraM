@@ -1,0 +1,2 @@
+round,val_loss,val_acc,test_loss,test_acc,sec
+5,79.068434375,9.66,80.4303125,10.0,18.277027130126953

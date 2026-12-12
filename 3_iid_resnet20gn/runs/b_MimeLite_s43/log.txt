@@ -1,0 +1,8 @@
+2026-10-13 19:33:47,681: config: {"name": "b_MimeLite_s43", "out_root": "/home/rilgpu/Documents/Nandakishore/08_TrackB_v2/v2/../runs", "mode": "fl", "algo": "MimeLite", "seed": 43, "rounds": 100, "num_clients": 20, "fraction": 0.75, "local_epochs": 3, "batch_size": 64, "alpha": 0.0, "lr": 0.1, "momentum": 0.9, "wd": 0.0005, "schedule": "cosine", "local_opt": "sgd", "no_aug": false, "server_lr": 1.0, "server_momentum": 0.9, "beta1": 0.9, "beta2": 0.99, "adam_eps": 0.001, "adam_bias_correction": false, "mime_beta": 0.9, "server_update": "step", "client_loss_scale": "per_client", "server_lr_split": 0.05, "server_momentum_split": 0.9, "server_clip": 0.0, "client_clip": 0.0, "eval_every": 5, "val_size": 5000, "data_dir": "/home/rilgpu/Fed-Agg/Data/CIFAR10", "synthetic": false, "device": "cuda", "force": false, "torch": "2.13.0+cu130"}
+2026-10-13 19:35:28,563: Round 5/100  val 14.54%  test 14.06%  loss 2.2914  (20.6s)
+2026-10-13 19:37:09,628: Round 10/100  val 17.76%  test 18.00%  loss 2.2236  (20.6s)
+2026-10-13 19:38:50,677: Round 15/100  val 19.16%  test 19.09%  loss 2.4403  (20.6s)
+2026-10-13 19:40:31,508: Round 20/100  val 15.90%  test 16.68%  loss 8.2678  (20.5s)
+2026-10-13 19:42:12,949: Round 25/100  val 11.24%  test 11.33%  loss 51.6805  (20.7s)
+2026-10-13 19:42:12,949: diverged (NaN / loss>50); stopping early
+2026-10-13 19:42:12,949: DONE {"final_round": 25, "final_val_acc": 11.24, "final_test_acc": 11.33, "best_val_acc": 19.16, "wall_sec": 505.26791977882385, "stats": {}}

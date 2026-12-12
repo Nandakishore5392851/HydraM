@@ -1,0 +1,9 @@
+| config | n | seeds | final val % | final TEST % | best val % | worst-class TEST % | class gap TEST |
+|---|--:|---|--:|--:|--:|--:|--:|
+| mode=fl, server_update=step, cut=layer1, hydra_groups=0, client_agg=FedAvg, client_loss_scale=per_client, alpha=0.1, lr=0.1, algo=FedAvg | 3 | 100,101,102 | 74.75 ± 4.14 | 75.16 ± 3.52 | 74.93 ± 4.17 | 43.37 ± 21.51 | 48.60 ± 22.08 |
+| mode=split, server_update=seq, cut=layer2, hydra_groups=5, client_agg=FedAvgM, client_loss_scale=per_client, alpha=0.1, lr=0.03, algo=FedAvg | 3 | 100,101,102 | 78.33 ± 4.90 | 78.45 ± 4.27 | 78.33 ± 4.90 | 44.57 ± 26.07 | 47.83 ± 25.00 |
+| mode=split, server_update=seq, cut=stem, hydra_groups=5, client_agg=FedAvgM, client_loss_scale=per_client, alpha=0.1, lr=0.03, algo=FedAvg | 3 | 100,101,102 | 79.55 ± 4.65 | 80.02 ± 4.33 | 79.74 ± 4.42 | 45.73 ± 28.04 | 46.73 ± 27.90 |
+| mode=split, server_update=seq, cut=layer2, hydra_groups=0, client_agg=FedAvg, client_loss_scale=per_client, alpha=0.1, lr=0.03, algo=FedAvg | 3 | 100,101,102 | 75.01 ± 3.87 | 75.38 ± 4.05 | 75.49 ± 3.97 | 36.20 ± 27.71 | 54.37 ± 27.09 |
+| mode=split, server_update=seq, cut=stem, hydra_groups=0, client_agg=FedAvg, client_loss_scale=per_client, alpha=0.1, lr=0.03, algo=FedAvg | 3 | 100,101,102 | 78.93 ± 4.81 | 79.70 ± 4.13 | 79.31 ± 4.99 | 42.37 ± 26.18 | 50.93 ± 25.13 |
+| mode=split, server_update=step, cut=layer2, hydra_groups=0, client_agg=FedAvg, client_loss_scale=per_client, alpha=0.1, lr=0.03, algo=FedAvg | 3 | 100,101,102 | 73.91 ± 2.99 | 74.58 ± 2.91 | 74.20 ± 2.93 | 37.00 ± 21.63 | 52.93 ± 21.93 |
+| mode=split, server_update=step, cut=stem, hydra_groups=0, client_agg=FedAvg, client_loss_scale=per_client, alpha=0.1, lr=0.03, algo=FedAvg | 3 | 100,101,102 | 76.94 ± 5.13 | 77.01 ± 4.34 | 77.37 ± 5.08 | 37.50 ± 29.17 | 55.37 ± 27.65 |

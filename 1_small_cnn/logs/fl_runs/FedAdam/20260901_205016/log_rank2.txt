@@ -1,0 +1,6 @@
+2026-09-01 20:50:16,675:INFO: Process 2 is initializing the server
+2026-09-01 20:50:16,971:INFO: Process 2: Server is successfully initialized
+2026-09-01 20:50:19,205:INFO: Rank 2: Initialized 20 clients
+2026-09-01 20:50:19,205:INFO: Rank 2: Starting FedAdam training for 100 rounds
+2026-09-01 21:15:21,761:INFO: Rank 2: Training completed
+2026-09-01 21:15:21,761:INFO: Process 2: Execution has completed

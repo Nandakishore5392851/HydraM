@@ -1,0 +1,2126 @@
+Process 2 is initializing the server
+Process 4 is initializing the server
+Process 1 is initializing the server
+Process 0 is initializing the server
+Process 3 is initializing the server
+Process 4: Server is successfully initialized
+Process 0: Server is successfully initialized
+Process 3: Server is successfully initialized
+
+Preparing Data
+Process 1: Server is successfully initialized
+Process 2: Server is successfully initialized
+
+Dividing the data among clients
+[46, 12, 7, 5, 5, 5, 5, 5, 5, 5]
+Process 1: Clients are successfully initialized
+
+Process 1: Communication Round 1
+Process 2: Clients are successfully initialized
+
+Process 2: Communication Round 1
+Process 0: Clients are successfully initialized
+
+Process 0: Communication Round 1
+Process 3: Clients are successfully initialized
+
+Process 3: Communication Round 1
+Process 4: Clients are successfully initialized
+
+Process 4: Communication Round 1
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 2
+
+Process 2: Communication Round 2
+
+Process 4: Communication Round 2
+
+Process 1: Communication Round 2
+	Loss: 4.8011   Accuracy: 11.33%
+
+Process 0: Communication Round 2
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 3
+
+Process 3: Communication Round 3
+
+Process 1: Communication Round 3
+
+Process 4: Communication Round 3
+	Loss: 2.2720   Accuracy: 15.63%
+
+Process 0: Communication Round 3
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 4
+
+Process 2: Communication Round 4
+
+Process 1: Communication Round 4
+
+Process 4: Communication Round 4
+	Loss: 2.1379   Accuracy: 19.02%
+
+Process 0: Communication Round 4
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 5
+
+Process 2: Communication Round 5
+
+Process 1: Communication Round 5
+
+Process 4: Communication Round 5
+	Loss: 2.0742   Accuracy: 20.92%
+
+Process 0: Communication Round 5
+Process 2: client_update has completed
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 6
+
+Process 3: Communication Round 6
+
+Process 1: Communication Round 6
+
+Process 4: Communication Round 6
+	Loss: 2.0313   Accuracy: 23.51%
+
+Process 0: Communication Round 6
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 1: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 7
+
+Process 1: Communication Round 7
+
+Process 3: Communication Round 7
+
+Process 2: Communication Round 7
+	Loss: 1.9955   Accuracy: 24.47%
+
+Process 0: Communication Round 7
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 8
+
+Process 3: Communication Round 8
+
+Process 4: Communication Round 8
+
+Process 1: Communication Round 8
+	Loss: 1.9806   Accuracy: 27.17%
+
+Process 0: Communication Round 8
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 9
+
+Process 3: Communication Round 9
+
+Process 4: Communication Round 9
+
+Process 1: Communication Round 9
+	Loss: 2.0275   Accuracy: 24.56%
+
+Process 0: Communication Round 9
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 10
+
+Process 3: Communication Round 10
+
+Process 4: Communication Round 10
+
+Process 1: Communication Round 10
+	Loss: 2.1478   Accuracy: 25.04%
+
+Process 0: Communication Round 10
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 11
+
+Process 2: Communication Round 11
+
+Process 4: Communication Round 11
+
+Process 1: Communication Round 11
+	Loss: 2.1047   Accuracy: 25.46%
+
+Process 0: Communication Round 11
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 12
+
+Process 4: Communication Round 12
+
+Process 2: Communication Round 12
+
+Process 1: Communication Round 12
+	Loss: 2.2247   Accuracy: 25.78%
+
+Process 0: Communication Round 12
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 13
+
+Process 2: Communication Round 13
+
+Process 4: Communication Round 13
+
+Process 1: Communication Round 13
+	Loss: 2.2247   Accuracy: 26.20%
+
+Process 0: Communication Round 13
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 14
+
+Process 1: Communication Round 14
+
+Process 3: Communication Round 14
+
+Process 2: Communication Round 14
+	Loss: 2.2837   Accuracy: 26.02%
+
+Process 0: Communication Round 14
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 15
+
+Process 2: Communication Round 15
+
+Process 4: Communication Round 15
+
+Process 1: Communication Round 15
+	Loss: 2.2626   Accuracy: 28.20%
+
+Process 0: Communication Round 15
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 1: Communication Round 16
+
+Process 3: Communication Round 16
+
+Process 2: Communication Round 16
+
+Process 4: Communication Round 16
+	Loss: 2.2739   Accuracy: 26.36%
+
+Process 0: Communication Round 16
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 17
+
+Process 3: Communication Round 17
+
+Process 4: Communication Round 17
+
+Process 1: Communication Round 17
+	Loss: 2.3932   Accuracy: 27.75%
+
+Process 0: Communication Round 17
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 18
+
+Process 2: Communication Round 18
+
+Process 3: Communication Round 18
+
+Process 1: Communication Round 18
+	Loss: 2.3963   Accuracy: 26.37%
+
+Process 0: Communication Round 18
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 19
+
+Process 1: Communication Round 19
+
+Process 2: Communication Round 19
+
+Process 3: Communication Round 19
+	Loss: 2.5788   Accuracy: 28.10%
+
+Process 0: Communication Round 19
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 20
+
+Process 2: Communication Round 20
+
+Process 1: Communication Round 20
+
+Process 4: Communication Round 20
+	Loss: 2.4660   Accuracy: 26.82%
+
+Process 0: Communication Round 20
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 2: Communication Round 21
+
+Process 3: Communication Round 21
+
+Process 4: Communication Round 21
+
+Process 1: Communication Round 21
+	Loss: 2.7529   Accuracy: 27.25%
+
+Process 0: Communication Round 21
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 4: server_update has completed
+
+Process 3: Communication Round 22
+
+Process 1: Communication Round 22
+
+Process 4: Communication Round 22
+
+Process 2: Communication Round 22
+	Loss: 2.4003   Accuracy: 27.82%
+
+Process 0: Communication Round 22
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 23
+
+Process 3: Communication Round 23
+
+Process 2: Communication Round 23
+
+Process 1: Communication Round 23
+	Loss: 2.8462   Accuracy: 27.97%
+
+Process 0: Communication Round 23
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 24
+
+Process 2: Communication Round 24
+
+Process 3: Communication Round 24
+
+Process 1: Communication Round 24
+	Loss: 2.4052   Accuracy: 28.44%
+
+Process 0: Communication Round 24
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 25
+
+Process 4: Communication Round 25
+
+Process 2: Communication Round 25
+
+Process 3: Communication Round 25
+	Loss: 2.7434   Accuracy: 28.57%
+
+Process 0: Communication Round 25
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 2: server_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 26
+
+Process 2: Communication Round 26
+
+Process 1: Communication Round 26
+
+Process 4: Communication Round 26
+	Loss: 2.6250   Accuracy: 27.76%
+
+Process 0: Communication Round 26
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 27
+
+Process 3: Communication Round 27
+
+Process 1: Communication Round 27
+
+Process 4: Communication Round 27
+	Loss: 2.7582   Accuracy: 28.82%
+
+Process 0: Communication Round 27
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 28
+
+Process 2: Communication Round 28
+
+Process 4: Communication Round 28
+
+Process 1: Communication Round 28
+	Loss: 2.4754   Accuracy: 30.79%
+
+Process 0: Communication Round 28
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 1: Communication Round 29
+
+Process 4: Communication Round 29
+
+Process 3: Communication Round 29
+
+Process 2: Communication Round 29
+	Loss: 2.6195   Accuracy: 29.86%
+
+Process 0: Communication Round 29
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 30
+
+Process 2: Communication Round 30
+
+Process 4: Communication Round 30
+
+Process 1: Communication Round 30
+	Loss: 2.5862   Accuracy: 30.18%
+
+Process 0: Communication Round 30
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 31
+
+Process 2: Communication Round 31
+
+Process 1: Communication Round 31
+
+Process 4: Communication Round 31
+	Loss: 2.6398   Accuracy: 29.72%
+
+Process 0: Communication Round 31
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 32
+
+Process 2: Communication Round 32
+
+Process 1: Communication Round 32
+
+Process 4: Communication Round 32
+	Loss: 2.8611   Accuracy: 29.46%
+
+Process 0: Communication Round 32
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 33
+
+Process 2: Communication Round 33
+
+Process 1: Communication Round 33
+
+Process 4: Communication Round 33
+	Loss: 2.5811   Accuracy: 29.69%
+
+Process 0: Communication Round 33
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 34
+
+Process 2: Communication Round 34
+
+Process 4: Communication Round 34
+
+Process 1: Communication Round 34
+	Loss: 2.8741   Accuracy: 29.22%
+
+Process 0: Communication Round 34
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 35
+
+Process 2: Communication Round 35
+
+Process 4: Communication Round 35
+
+Process 1: Communication Round 35
+	Loss: 2.6723   Accuracy: 29.50%
+
+Process 0: Communication Round 35
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 36
+
+Process 2: Communication Round 36
+
+Process 1: Communication Round 36
+
+Process 4: Communication Round 36
+	Loss: 2.6076   Accuracy: 31.43%
+
+Process 0: Communication Round 36
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 37
+
+Process 2: Communication Round 37
+
+Process 1: Communication Round 37
+
+Process 4: Communication Round 37
+	Loss: 2.7359   Accuracy: 30.21%
+
+Process 0: Communication Round 37
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 38
+
+Process 2: Communication Round 38
+
+Process 4: Communication Round 38
+
+Process 1: Communication Round 38
+	Loss: 2.7846   Accuracy: 29.99%
+
+Process 0: Communication Round 38
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 39
+
+Process 2: Communication Round 39
+
+Process 4: Communication Round 39
+
+Process 1: Communication Round 39
+	Loss: 2.6167   Accuracy: 30.44%
+
+Process 0: Communication Round 39
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 40
+
+Process 2: Communication Round 40
+	Loss: 2.6753   Accuracy: 31.13%
+
+Process 3: Communication Round 40
+
+Process 1: Communication Round 40
+
+Process 0: Communication Round 40
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 41
+
+Process 2: Communication Round 41
+
+Process 1: Communication Round 41
+
+Process 4: Communication Round 41
+	Loss: 2.7605   Accuracy: 30.40%
+
+Process 0: Communication Round 41
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 42
+
+Process 2: Communication Round 42
+
+Process 4: Communication Round 42
+
+Process 1: Communication Round 42
+	Loss: 2.6704   Accuracy: 31.70%
+
+Process 0: Communication Round 42
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 43
+
+Process 2: Communication Round 43
+
+Process 4: Communication Round 43
+
+Process 1: Communication Round 43
+	Loss: 2.9377   Accuracy: 29.91%
+
+Process 0: Communication Round 43
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 44
+
+Process 3: Communication Round 44
+
+Process 2: Communication Round 44
+
+Process 1: Communication Round 44
+	Loss: 2.9991   Accuracy: 30.00%
+
+Process 0: Communication Round 44
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 45
+
+Process 4: Communication Round 45
+
+Process 1: Communication Round 45
+
+Process 2: Communication Round 45
+	Loss: 2.8714   Accuracy: 29.40%
+
+Process 0: Communication Round 45
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 46
+
+Process 3: Communication Round 46
+
+Process 2: Communication Round 46
+
+Process 1: Communication Round 46
+	Loss: 3.1227   Accuracy: 29.43%
+
+Process 0: Communication Round 46
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 47
+
+Process 2: Communication Round 47
+
+Process 4: Communication Round 47
+
+Process 1: Communication Round 47
+	Loss: 2.8686   Accuracy: 30.88%
+
+Process 0: Communication Round 47
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 48
+
+Process 2: Communication Round 48
+
+Process 1: Communication Round 48
+
+Process 4: Communication Round 48
+	Loss: 2.7464   Accuracy: 30.58%
+
+Process 0: Communication Round 48
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 49
+
+Process 2: Communication Round 49
+
+Process 4: Communication Round 49
+
+Process 1: Communication Round 49
+	Loss: 2.7557   Accuracy: 31.61%
+
+Process 0: Communication Round 49
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 50
+
+Process 3: Communication Round 50
+
+Process 2: Communication Round 50
+
+Process 1: Communication Round 50
+	Loss: 3.0748   Accuracy: 30.39%
+
+Process 0: Communication Round 50
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 51
+
+Process 2: Communication Round 51
+
+Process 4: Communication Round 51
+
+Process 1: Communication Round 51
+	Loss: 2.8193   Accuracy: 30.20%
+
+Process 0: Communication Round 51
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 52
+
+Process 2: Communication Round 52
+
+Process 3: Communication Round 52
+
+Process 1: Communication Round 52
+	Loss: 3.2819   Accuracy: 30.29%
+
+Process 0: Communication Round 52
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 53
+
+Process 3: Communication Round 53
+
+Process 4: Communication Round 53
+
+Process 1: Communication Round 53
+	Loss: 2.7477   Accuracy: 29.95%
+
+Process 0: Communication Round 53
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 54
+
+Process 2: Communication Round 54
+
+Process 1: Communication Round 54
+
+Process 4: Communication Round 54
+	Loss: 3.2029   Accuracy: 30.88%
+
+Process 0: Communication Round 54
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 55
+
+Process 3: Communication Round 55
+
+Process 2: Communication Round 55
+
+Process 1: Communication Round 55
+	Loss: 2.8941   Accuracy: 30.13%
+
+Process 0: Communication Round 55
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 2: Communication Round 56
+
+Process 3: Communication Round 56
+
+Process 4: Communication Round 56
+
+Process 1: Communication Round 56
+	Loss: 3.3223   Accuracy: 30.11%
+
+Process 0: Communication Round 56
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 57
+
+Process 2: Communication Round 57
+
+Process 4: Communication Round 57
+
+Process 1: Communication Round 57
+	Loss: 2.8926   Accuracy: 29.77%
+
+Process 0: Communication Round 57
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 58
+
+Process 2: Communication Round 58
+
+Process 4: Communication Round 58
+
+Process 1: Communication Round 58
+	Loss: 3.1307   Accuracy: 30.74%
+
+Process 0: Communication Round 58
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 59
+
+Process 2: Communication Round 59
+
+Process 3: Communication Round 59
+
+Process 1: Communication Round 59
+	Loss: 3.0263   Accuracy: 30.51%
+
+Process 0: Communication Round 59
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 60
+
+Process 2: Communication Round 60
+
+Process 1: Communication Round 60
+
+Process 4: Communication Round 60
+	Loss: 2.9302   Accuracy: 32.07%
+
+Process 0: Communication Round 60
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 61
+
+Process 2: Communication Round 61
+
+Process 4: Communication Round 61
+
+Process 1: Communication Round 61
+	Loss: 2.8515   Accuracy: 30.36%
+
+Process 0: Communication Round 61
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 62
+
+Process 2: Communication Round 62
+
+Process 4: Communication Round 62
+
+Process 1: Communication Round 62
+	Loss: 3.2132   Accuracy: 30.53%
+
+Process 0: Communication Round 62
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 63
+
+Process 2: Communication Round 63
+
+Process 4: Communication Round 63
+
+Process 1: Communication Round 63
+	Loss: 3.2500   Accuracy: 30.07%
+
+Process 0: Communication Round 63
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 64
+
+Process 3: Communication Round 64
+
+Process 2: Communication Round 64
+
+Process 1: Communication Round 64
+	Loss: 3.2297   Accuracy: 30.33%
+
+Process 0: Communication Round 64
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 65
+
+Process 2: Communication Round 65
+
+Process 1: Communication Round 65
+
+Process 4: Communication Round 65
+	Loss: 3.1699   Accuracy: 31.50%
+
+Process 0: Communication Round 65
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 66
+
+Process 3: Communication Round 66
+
+Process 2: Communication Round 66
+
+Process 1: Communication Round 66
+	Loss: 3.0203   Accuracy: 30.16%
+
+Process 0: Communication Round 66
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 2: server_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 67
+
+Process 2: Communication Round 67
+
+Process 4: Communication Round 67
+
+Process 1: Communication Round 67
+	Loss: 3.1379   Accuracy: 31.75%
+
+Process 0: Communication Round 67
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 68
+
+Process 2: Communication Round 68
+
+Process 4: Communication Round 68
+
+Process 1: Communication Round 68
+	Loss: 3.1694   Accuracy: 30.45%
+
+Process 0: Communication Round 68
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 69
+
+Process 3: Communication Round 69
+
+Process 2: Communication Round 69
+
+Process 1: Communication Round 69
+	Loss: 3.1265   Accuracy: 31.31%
+
+Process 0: Communication Round 69
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 70
+
+Process 3: Communication Round 70
+
+Process 4: Communication Round 70
+
+Process 1: Communication Round 70
+	Loss: 3.1949   Accuracy: 30.93%
+
+Process 0: Communication Round 70
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 71
+
+Process 3: Communication Round 71
+
+Process 2: Communication Round 71
+
+Process 1: Communication Round 71
+	Loss: 3.1964   Accuracy: 31.76%
+
+Process 0: Communication Round 71
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 3: server_update has completed
+Process 1: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+
+Process 3: Communication Round 72
+
+Process 2: Communication Round 72
+
+Process 4: Communication Round 72
+
+Process 1: Communication Round 72
+	Loss: 3.3733   Accuracy: 29.88%
+
+Process 0: Communication Round 72
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 73
+
+Process 2: Communication Round 73
+
+Process 4: Communication Round 73
+
+Process 1: Communication Round 73
+	Loss: 3.4598   Accuracy: 30.56%
+
+Process 0: Communication Round 73
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 74
+
+Process 2: Communication Round 74
+
+Process 4: Communication Round 74
+
+Process 1: Communication Round 74
+	Loss: 3.2707   Accuracy: 29.94%
+
+Process 0: Communication Round 74
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 75
+
+Process 2: Communication Round 75
+
+Process 4: Communication Round 75
+
+Process 1: Communication Round 75
+	Loss: 3.6438   Accuracy: 30.21%
+
+Process 0: Communication Round 75
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 76
+
+Process 3: Communication Round 76
+
+Process 2: Communication Round 76
+
+Process 1: Communication Round 76
+	Loss: 3.3761   Accuracy: 30.50%
+
+Process 0: Communication Round 76
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 3: Communication Round 77
+
+Process 2: Communication Round 77
+
+Process 4: Communication Round 77
+
+Process 1: Communication Round 77
+	Loss: 3.7665   Accuracy: 29.20%
+
+Process 0: Communication Round 77
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 78
+
+Process 3: Communication Round 78
+
+Process 2: Communication Round 78
+
+Process 1: Communication Round 78
+	Loss: 3.2699   Accuracy: 29.87%
+
+Process 0: Communication Round 78
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 79
+
+Process 3: Communication Round 79
+
+Process 4: Communication Round 79
+
+Process 1: Communication Round 79
+	Loss: 3.3278   Accuracy: 32.20%
+
+Process 0: Communication Round 79
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 80
+
+Process 3: Communication Round 80
+
+Process 4: Communication Round 80
+
+Process 1: Communication Round 80
+	Loss: 3.7764   Accuracy: 29.87%
+
+Process 0: Communication Round 80
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 81
+
+Process 4: Communication Round 81
+
+Process 1: Communication Round 81
+
+Process 2: Communication Round 81
+	Loss: 3.3446   Accuracy: 29.37%
+
+Process 0: Communication Round 81
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 82
+
+Process 3: Communication Round 82
+
+Process 4: Communication Round 82
+
+Process 1: Communication Round 82
+	Loss: 3.7694   Accuracy: 30.68%
+
+Process 0: Communication Round 82
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 83
+
+Process 2: Communication Round 83
+
+Process 4: Communication Round 83
+
+Process 1: Communication Round 83
+	Loss: 3.3629   Accuracy: 30.35%
+
+Process 0: Communication Round 83
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 84
+
+Process 2: Communication Round 84
+
+Process 4: Communication Round 84
+
+Process 1: Communication Round 84
+	Loss: 3.5311   Accuracy: 31.59%
+
+Process 0: Communication Round 84
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 85
+
+Process 3: Communication Round 85
+
+Process 1: Communication Round 85
+
+Process 4: Communication Round 85
+	Loss: 3.1740   Accuracy: 30.51%
+
+Process 0: Communication Round 85
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 86
+
+Process 2: Communication Round 86
+
+Process 4: Communication Round 86
+
+Process 1: Communication Round 86
+	Loss: 3.5815   Accuracy: 31.49%
+
+Process 0: Communication Round 86
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 2: server_update has completed
+Process 3: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 87
+
+Process 2: Communication Round 87
+
+Process 1: Communication Round 87
+
+Process 4: Communication Round 87
+	Loss: 3.5980   Accuracy: 29.20%
+
+Process 0: Communication Round 87
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 88
+
+Process 2: Communication Round 88
+
+Process 4: Communication Round 88
+
+Process 1: Communication Round 88
+	Loss: 3.5599   Accuracy: 30.72%
+
+Process 0: Communication Round 88
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 2: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+
+Process 4: Communication Round 89
+
+Process 3: Communication Round 89
+
+Process 2: Communication Round 89
+
+Process 1: Communication Round 89
+	Loss: 3.6423   Accuracy: 30.35%
+
+Process 0: Communication Round 89
+Process 2: client_update has completed
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 90
+
+Process 2: Communication Round 90
+
+Process 4: Communication Round 90
+
+Process 1: Communication Round 90
+	Loss: 3.3352   Accuracy: 32.20%
+
+Process 0: Communication Round 90
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 91
+
+Process 2: Communication Round 91
+
+Process 4: Communication Round 91
+
+Process 1: Communication Round 91
+	Loss: 3.2641   Accuracy: 31.13%
+
+Process 0: Communication Round 91
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 92
+
+Process 3: Communication Round 92
+
+Process 2: Communication Round 92
+
+Process 1: Communication Round 92
+	Loss: 3.3420   Accuracy: 31.65%
+
+Process 0: Communication Round 92
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 93
+
+Process 2: Communication Round 93
+
+Process 1: Communication Round 93
+
+Process 4: Communication Round 93
+	Loss: 3.7101   Accuracy: 30.73%
+
+Process 0: Communication Round 93
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 94
+
+Process 3: Communication Round 94
+
+Process 2: Communication Round 94
+
+Process 1: Communication Round 94
+	Loss: 3.1643   Accuracy: 31.50%
+
+Process 0: Communication Round 94
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 95
+
+Process 2: Communication Round 95
+
+Process 4: Communication Round 95
+
+Process 1: Communication Round 95
+	Loss: 3.3632   Accuracy: 31.09%
+
+Process 0: Communication Round 95
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 2: Communication Round 96
+
+Process 3: Communication Round 96
+
+Process 4: Communication Round 96
+
+Process 1: Communication Round 96
+	Loss: 3.5603   Accuracy: 31.63%
+
+Process 0: Communication Round 96
+Process 1: client_update has completed
+Process 0: client_update has completed
+Process 2: client_update has completed
+Process 4: client_update has completed
+Process 3: client_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 97
+
+Process 1: Communication Round 97
+
+Process 3: Communication Round 97
+
+Process 2: Communication Round 97
+	Loss: 3.6381   Accuracy: 30.43%
+
+Process 0: Communication Round 97
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 4: Communication Round 98
+
+Process 2: Communication Round 98
+
+Process 3: Communication Round 98
+
+Process 1: Communication Round 98
+	Loss: 3.6397   Accuracy: 31.29%
+
+Process 0: Communication Round 98
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 1: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+
+Process 4: Communication Round 99
+
+Process 3: Communication Round 99
+
+Process 2: Communication Round 99
+
+Process 1: Communication Round 99
+	Loss: 3.1823   Accuracy: 31.74%
+
+Process 0: Communication Round 99
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+
+Process 3: Communication Round 100
+	Loss: 3.7215   Accuracy: 30.63%
+
+Process 0: Communication Round 100
+
+Process 1: Communication Round 100
+
+Process 2: Communication Round 100
+
+Process 4: Communication Round 100
+Process 0: client_update has completed
+Process 1: client_update has completed
+Process 2: client_update has completed
+Process 3: client_update has completed
+Process 4: client_update has completed
+Process 4: server_update has completed
+Process 0: server_update has completed
+Process 3: server_update has completed
+Process 2: server_update has completed
+Process 1: server_update has completed
+Process 4: Execution has completed
+Process 3: Execution has completed
+Process 2: Execution has completed
+Process 1: Execution has completed
+	Loss: 3.4154   Accuracy: 30.75%
+Plots saved successfully
+Process 0: Execution has completed
