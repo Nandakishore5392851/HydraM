@@ -107,3 +107,31 @@ Run folders are named `<stage>_<method>_<cut>_a<alpha>_s<seed>`; in S3, `method`
 and `step` are the two SplitFed baselines and `fl` is conventional FL. `code/pairs.txt` lists the
 paired comparisons; a difference counts as significant only if all three per-seed differences have
 the same sign and the two-sided paired t-test gives p < 0.05.
+
+### Running HydraM with a different seed
+
+Run `run.py` from `4_noniid_hydram/code` with the seed you want. The settings below are the final
+HydraM settings used in the paper; change `--seed` and give the run its own `--name`:
+
+```bash
+cd 4_noniid_hydram/code
+python run.py --name hydram_stem_s7 --seed 7 --mode split --server_update seq --cut stem --alpha 0.1 --lr 0.03 --server_lr_split 0.03 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9 --hydra_groups 5 --hydra_head_units 2 --client_agg FedAvgM --server_lr 1.0 --server_momentum 0.5
+```
+
+Use `--cut layer2` for the Layer2 cut. The run is saved in `runs/hydram_stem_s7/`: the final test
+accuracy is `final_test_acc` in `summary.json`, and the per-round values are in `metrics.csv`.
+If CIFAR-10 is not in `data/` at the top of the repository, add `--data_dir /path/to/folder`.
+
+The seed also sets the data partition, the initialization and the client sampling, so baselines
+run with the same seed can be compared directly with HydraM:
+
+```bash
+# Sequential SplitFed
+python run.py --name seq_stem_s7 --seed 7 --mode split --server_update seq --cut stem --alpha 0.1 --lr 0.03 --server_lr_split 0.03 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9
+
+# Conventional FL
+python run.py --name fl_s7 --seed 7 --mode fl --algo FedAvg --alpha 0.1 --lr 0.1 --rounds 100 --momentum 0.9 --wd 5e-4 --schedule cosine --client_loss_scale per_client --server_momentum_split 0.9
+
+# Table of the three runs
+python aggregate.py ../runs --filter "_s7$" --by mode,cut,hydra_groups,seed
+```
